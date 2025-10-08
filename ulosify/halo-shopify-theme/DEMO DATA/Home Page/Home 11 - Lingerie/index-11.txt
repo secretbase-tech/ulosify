@@ -1,0 +1,584 @@
+{
+  "sections": {
+    "165483014836f60afa": {
+      "type": "halo-slideshow-with-simple-effect",
+      "blocks": {
+        "6518b4d1-1e6f-420e-8a91-a32475e977ef": {
+          "type": "video",
+          "settings": {
+            "video": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/89f1c74a274d4c7bb1c2d8458221dfbc.mp4",
+            "mobile_video": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/fb4199a7d35442c882c6ba8f5956c681.mp4",
+            "video_height": 800,
+            "title": "Cosmo Milance",
+            "subtitle": "New Collection",
+            "text": "Nulla cursus hendrerit facilisis duis mattis amet neque de condimentum aliquam deratorum volutpat scelerisque de lorem.",
+            "btn": "2",
+            "btn_text": "Shop Now",
+            "link": "shopify:\/\/collections\/all",
+            "position": "center",
+            "alignment": "center",
+            "show_slideshow_style": true,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 80,
+            "title_mobile_font_size": 40,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "1654830147fc351e9f-0": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-11-slideshow-1.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/home-11-slideshow-1-mobile.jpg",
+            "title": "Cosmo Milance",
+            "subtitle": "New Collection",
+            "text": "Nulla cursus hendrerit facilisis duis mattis amet neque de condimentum aliquam deratorum volutpat scelerisque de lorem.",
+            "btn": "2",
+            "btn_text": "Shop Now",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 80,
+            "title_mobile_font_size": 40,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "2f1d8412-2205-4865-a5e1-757f8be24ff0": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-11-slideshow-2.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/home-11-slideshow-2-mobile.jpg",
+            "title": "Image banner",
+            "subtitle": "New Collection",
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "btn": "2",
+            "btn_text": "Button Label",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": true,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 80,
+            "title_mobile_font_size": 40,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "6518b4d1-1e6f-420e-8a91-a32475e977ef",
+        "1654830147fc351e9f-0",
+        "2f1d8412-2205-4865-a5e1-757f8be24ff0"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_autoplay": false,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "#fff",
+        "block_dots_color": "",
+        "block_dots_border": "#ffffff",
+        "block_arrows": false,
+        "block_arrows_bg": "linear-gradient(89deg, rgba(128, 4, 5, 1) 7%, rgba(220, 173, 173, 1) 94%)",
+        "block_arrows_color": "#ffffff",
+        "block_arrows_border": "rgba(0,0,0,0)"
+      }
+    },
+    "16547410128e673ed3": {
+      "type": "halo-featured-collection-5",
+      "blocks": {
+        "1654741012c8afe48f-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-11-featured-collection-1.jpg",
+            "title": "Must Have",
+            "text": "Pellentesque scelerisque eget lectus vitae congue phasellus de laoreet purus. Proin accumsan commodo venenatis.",
+            "btn": "link",
+            "btn_text": "SHOP MUST  HAVE",
+            "image_1": "shopify:\/\/shop_images\/taisiia-shestopal-VRB94a2A4Lk-unsplash.jpg"
+          }
+        },
+        "1654741012c8afe48f-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-11-featured-collection-2.jpg",
+            "title": "Panties",
+            "text": "Nam viverra auctor purus vel viverra. Suspendisse rhoncus nisl vitae dui porta, eget bibendum lorem pretium.",
+            "btn": "link",
+            "btn_text": "SHOP PANTIES",
+            "image_1": "shopify:\/\/shop_images\/1_933153de-e24a-42a9-b2d0-b53774aaffa6.jpg",
+            "image_2": "shopify:\/\/shop_images\/2_25bef8d8-8d31-46e7-bcf1-243d9c9e0274.jpg",
+            "image_3": "shopify:\/\/shop_images\/3.jpg",
+            "image_4": "shopify:\/\/shop_images\/4.jpg"
+          }
+        },
+        "1654741012c8afe48f-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-11-featured-collection-3.jpg",
+            "title": "Night Essentials",
+            "text": "Pellentesque scelerisque eget lectus vitae congue phasellus de laoreet purus. Proin accumsan commodo venenatis",
+            "btn": "link",
+            "btn_text": "SHOP NIGHT ESSENTIALS",
+            "image_1": "shopify:\/\/shop_images\/dainis-graveris-04qxvvRE8Mo-unsplash.jpg",
+            "image_2": "shopify:\/\/shop_images\/artem-labunsky-NV4yuniRcyw-unsplash.jpg"
+          }
+        },
+        "1654741012c8afe48f-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-11-featured-collection-4.jpg",
+            "title": "Bras",
+            "text": "Nam viverra auctor purus vel viverra. Suspendisse rhoncus nisl vitae dui porta, eget bibendum lorem pretium.",
+            "btn": "link",
+            "btn_text": "SHOP BRAS",
+            "image_1": "shopify:\/\/shop_images\/1_3958dc30-89d5-4da6-8a58-dc8f800a0f78.webp",
+            "image_2": "shopify:\/\/shop_images\/2_4360b877-4d59-41f4-8325-2db1fadbfbce.webp"
+          }
+        },
+        "1654741012c8afe48f-4": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-11-featured-collection-5.jpg",
+            "title": "Accessories",
+            "text": "Pellentesque scelerisque eget lectus vitae congue phasellus de laoreet purus. Proin accumsan commodo venenatis",
+            "btn": "link",
+            "btn_text": "SHOP ACCESSORIES",
+            "image_1": "shopify:\/\/shop_images\/4.webp",
+            "image_2": "shopify:\/\/shop_images\/3.webp",
+            "image_3": "shopify:\/\/shop_images\/2.webp",
+            "image_4": "shopify:\/\/shop_images\/1.webp"
+          }
+        }
+      },
+      "block_order": [
+        "1654741012c8afe48f-0",
+        "1654741012c8afe48f-1",
+        "1654741012c8afe48f-2",
+        "1654741012c8afe48f-3",
+        "1654741012c8afe48f-4"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "#7d1933",
+        "padding_top": 50,
+        "padding_bottom": 56,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 46,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 36,
+        "block_title": "Shop by Categories",
+        "block_text": "",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "show_featured_collection_style": true,
+        "transparent_button": false,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 30,
+        "title_mobile_font_size": 24,
+        "title_font_weight": "400",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "165467177802370ed0": {
+      "type": "halo-fixed-banner-7",
+      "blocks": {
+        "165467177898fa9e9d-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-11-fixed-banner-1.jpg",
+            "link": "",
+            "subtitle": "New Collection",
+            "title": "Metropolis",
+            "content": "Nulla cursus hendrerit facilisis duis mattis amet neque de condimentum aliquam deratorum volutpat scelerisque de lorem.",
+            "btn": "1",
+            "btn_text": "Shop Now",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "165467177898fa9e9d-0"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "full",
+        "block_bg": "#f3e4f4",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "content_layout": "2",
+        "text_color": "#2d2d2d",
+        "title_color": "#2d2d2d",
+        "transparent_button": true,
+        "title_font": "font_2",
+        "title_font_size": 80,
+        "title_mobile_font_size": 40,
+        "title_font_weight": "400",
+        "title_text_transform": "capitalize",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "16551136761b610c31": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "padding_top": 49,
+        "padding_bottom": 100,
+        "padding_top_tablet": 49,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 50,
+        "block_title": "New Products",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-11-new-products",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "1654678511b3168d32": {
+      "type": "halo-fixed-banner-7",
+      "blocks": {
+        "1654678511aee47fe8-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-11-fixed-banner-2.jpg",
+            "link": "",
+            "subtitle": "New Collection",
+            "title": "Cosmopolis",
+            "content": "Nulla cursus hendrerit facilisis duis mattis amet neque de condimentum aliquam deratorum volutpat scelerisque de lorem.",
+            "btn": "1",
+            "btn_text": "Shop Now",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1654678511aee47fe8-0"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "full",
+        "block_bg": "#efdecf",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "content_layout": "1",
+        "text_color": "#2d2d2d",
+        "title_color": "#2d2d2d",
+        "transparent_button": true,
+        "title_font": "font_2",
+        "title_font_size": 80,
+        "title_mobile_font_size": 40,
+        "title_font_weight": "400",
+        "title_text_transform": "capitalize",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "1655169200f3c4f7a1": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "padding_top": 49,
+        "padding_bottom": 100,
+        "padding_top_tablet": 49,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 50,
+        "block_title": "Featured Products",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-11-featured-products",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "1654678666c553891a": {
+      "type": "halo-fixed-banner-7",
+      "blocks": {
+        "1654678666f5d4c986-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-11-fixed-banner-3.jpg",
+            "link": "",
+            "subtitle": "New Collection",
+            "title": "Nor Dapboe",
+            "content": "Nulla cursus hendrerit facilisis duis mattis amet neque de condimentum aliquam deratorum volutpat scelerisque de lorem.",
+            "btn": "1",
+            "btn_text": "Shop Now",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1654678666f5d4c986-0"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "full",
+        "block_bg": "#faddd4",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "content_layout": "2",
+        "text_color": "#2d2d2d",
+        "title_color": "#2d2d2d",
+        "transparent_button": true,
+        "title_font": "font_2",
+        "title_font_size": 80,
+        "title_mobile_font_size": 40,
+        "title_font_weight": "400",
+        "title_text_transform": "capitalize",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "1655171923d20f6c38": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "padding_top": 49,
+        "padding_bottom": 100,
+        "padding_top_tablet": 49,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 50,
+        "block_title": "Editor's Pick",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-11-editors-pick",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "165424657176a1ba86": {
+      "type": "halo-featured-article-5",
+      "blocks": {
+        "165424657053460aaa-0": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-11\/easy-to-creating-your-own-article"
+          }
+        },
+        "165424657053460aaa-1": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-11\/welcome-new-store-to-the-halo-family"
+          }
+        },
+        "165424657053460aaa-2": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-11\/summer-is-here-and-sale-is-everywhere"
+          }
+        }
+      },
+      "block_order": [
+        "165424657053460aaa-0",
+        "165424657053460aaa-1",
+        "165424657053460aaa-2"
+      ],
+      "settings": {
+        "show_featured_article": true,
+        "block_bg": "#efdecf",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "content_layout": "1",
+        "image_ratio": "portrait",
+        "portrait_aspect_ratio": 86,
+        "show_subtitle": true,
+        "show_summary": true,
+        "show_author": true,
+        "show_date": true,
+        "show_read_more": true,
+        "btn": "4",
+        "transparent_button": true,
+        "text_align": "left",
+        "text_color": "#2d2d2d",
+        "title_color": "#2d2d2d",
+        "title_font": "font_2",
+        "title_font_size": 80,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "capitalize",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "capitalize"
+      }
+    },
+    "16545937670e0975b7": {
+      "type": "halo-subscription-form",
+      "settings": {
+        "show_subscription_form": true,
+        "block_bg": "#ddafde",
+        "container": "full",
+        "padding_top": 75,
+        "padding_bottom": 100,
+        "padding_top_tablet": 55,
+        "padding_bottom_tablet": 80,
+        "padding_top_mobile": 45,
+        "padding_bottom_mobile": 70,
+        "block_title": "Join Our Mailing List",
+        "block_text": "Receive early access, wishlist on discount and more.",
+        "block_title_align": "center",
+        "text_color": "#2d2d2d",
+        "border_color": "#2d2d2d"
+      }
+    },
+    "1654574000e5b7d356": {
+      "type": "halo-testimonial-3",
+      "blocks": {
+        "16545740000c5a4434-0": {
+          "type": "testimonial",
+          "settings": {
+            "name": "ANNIE LE, @annie",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        },
+        "16545740000c5a4434-1": {
+          "type": "testimonial",
+          "settings": {
+            "name": "KATHY VO, @kathy",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        },
+        "16545740000c5a4434-2": {
+          "type": "testimonial",
+          "settings": {
+            "name": "JOHN SMITH, @johnsmith",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        }
+      },
+      "block_order": [
+        "16545740000c5a4434-0",
+        "16545740000c5a4434-1",
+        "16545740000c5a4434-2"
+      ],
+      "settings": {
+        "show_testimonial": true,
+        "container": "1770",
+        "padding_top": 45,
+        "padding_bottom": 45,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 35,
+        "block_title": "Customer Reviews",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_show": "3",
+        "block_dots": true,
+        "block_arrows": false,
+        "text_font": "font_2",
+        "text_font_size": 24,
+        "text_mobile_font_size": 18,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "text_color": "#2d2d2d"
+      }
+    }
+  },
+  "order": [
+    "165483014836f60afa",
+    "16547410128e673ed3",
+    "165467177802370ed0",
+    "16551136761b610c31",
+    "1654678511b3168d32",
+    "1655169200f3c4f7a1",
+    "1654678666c553891a",
+    "1655171923d20f6c38",
+    "165424657176a1ba86",
+    "16545937670e0975b7",
+    "1654574000e5b7d356"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "b2ea7748-018c-4989-9d45-3dc4b72ad635": {
+      "type": "footer-11",
+      "blocks": {
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop by",
+            "menu": "footer"
+          }
+        },
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Information",
+            "menu": "information"
+          }
+        },
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-2": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Customer Service",
+            "menu": "customer-service"
+          }
+        },
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-3": {
+          "type": "newsletter",
+          "settings": {
+            "show_social": true,
+            "heading_social": "fOLLOW us",
+            "social_color": "#ffffff",
+            "social_color_hover": "#000000",
+            "heading": "SIGN UP FOR OUR NEWSLETTER",
+            "subtext": "<p>*Sign up to receive Halo emails and get first dibs on <br>  new arrivals, sales, exclusive content, events and more!<\/p>",
+            "newsletter_bg": "transparent",
+            "newsletter_color": "#ffffff",
+            "newsletter_border": "#ffffff",
+            "newsletter_btn_bg": "#ffffff",
+            "newsletter_btn_color": "#000000",
+            "newsletter_btn_border": "#ffffff"
+          }
+        },
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-4": {
+          "type": "footer_bottom",
+          "settings": {
+            "show_footer_bottom": true,
+            "show_copyright": true,
+            "copyright_link": "",
+            "copyright": "Shopify Themes & Templates by HaloThemes.Com.",
+            "show_payment": true,
+            "payment_type": "custom",
+            "show_payment_visa": true,
+            "show_payment_master": true,
+            "show_payment_maestro": false,
+            "show_payment_american_express": true,
+            "show_payment_apple_pay": true,
+            "show_payment_bitcoin": false,
+            "show_payment_dankort": false,
+            "show_payment_diners_club": false,
+            "show_payment_discover": true,
+            "show_payment_paypal": true,
+            "show_payment_dogecoin": false,
+            "show_payment_dwolla": false,
+            "show_payment_forbrugsforeningen": false,
+            "show_payment_jcb": false,
+            "show_payment_litecoin": false,
+            "show_payment_afterpay": false,
+            "show_payment_google_pay": false,
+            "show_payment_ideal": false,
+            "show_payment_klarna": false,
+            "show_payment_klarna-pay-later": false,
+            "show_payment_shopify_pay": false,
+            "show_payment_sofort": true
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-0",
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-1",
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-2",
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-3",
+        "sections--15387180990600__b2ea7748-018c-4989-9d45-3dc4b72ad635-1680056410c6978614-4"
+      ],
+      "settings": {
+        "show_footer_top": true,
+        "footer_top_bg": "#c38961",
+        "footer_top_color": "#ffffff",
+        "show_footer_middle": true,
+        "footer_middle_container": "1570",
+        "footer_middle_text_align": "left",
+        "heading_font": "font_1",
+        "heading_font_size": 17,
+        "heading_font_weight": "600",
+        "heading_text_transform": "uppercase",
+        "link_font": "font_1",
+        "link_font_size": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "footer_middle_bg": "#f3f3f3",
+        "link_color": "#313131",
+        "heading_color": "#000000",
+        "link_color_hover": "#202020"
+      }
+    }
+  },
+  "order": [
+    "b2ea7748-018c-4989-9d45-3dc4b72ad635"
+  ]
+}

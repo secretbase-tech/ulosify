@@ -1,0 +1,969 @@
+{
+  "sections": {
+    "16442843970ba3fe6d": {
+      "type": "halo-icon-with-text",
+      "blocks": {
+        "16442843971aa26a20-0": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 50 50\" aria-hidden=\"true\" focusable=\"false\" role=\"presentation\">\n\t<path d=\"M 17 2 C 16.606 2 16.248891 2.2317969 16.087891 2.5917969 C 15.926891 2.9497969 15.991906 3.3700625 16.253906 3.6640625 L 24.253906 12.664062 C 24.442906 12.878062 24.715 13 25 13 C 25.285 13 25.557094 12.878063 25.746094 12.664062 L 33.746094 3.6640625 C 34.008094 3.3700625 34.073109 2.9497969 33.912109 2.5917969 C 33.751109 2.2317969 33.394 2 33 2 L 17 2 z M 5 16 C 4.447 16 4 16.447 4 17 L 4 47 C 4 47.553 4.447 48 5 48 L 45 48 C 45.553 48 46 47.553 46 47 L 46 17 C 46 16.447 45.553 16 45 16 L 5 16 z M 19 22 L 31 22 C 31.553 22 32 22.447 32 23 C 32 23.553 31.553 24 31 24 L 19 24 C 18.447 24 18 23.553 18 23 C 18 22.447 18.447 22 19 22 z M 9 31 L 13.388672 31 C 15.684672 31 17.097656 32.341297 17.097656 34.529297 C 17.097656 35.932297 16.402219 37.151297 15.199219 37.654297 L 17.400391 42 L 14.923828 42 L 12.976562 38.013672 L 11.1875 38.013672 L 11.1875 42 L 9 42 L 9 31 z M 19.5 31 L 22.0625 31 L 24.935547 38.394531 L 25.064453 38.394531 L 27.943359 31 L 30.5 31 L 30.5 42 L 28.5 42 L 28.5 34.642578 L 28.369141 34.642578 L 25.726562 41.367188 L 24.279297 41.367188 L 21.630859 34.642578 L 21.5 34.642578 L 21.5 42 L 19.5 42 L 19.5 31 z M 35.800781 31 L 38.371094 31 L 42 42 L 39.630859 42 L 38.841797 39.376953 L 35.169922 39.376953 L 34.365234 42 L 32.171875 42 L 35.800781 31 z M 11.1875 32.859375 L 11.1875 36.244141 L 13.105469 36.244141 C 14.206469 36.244141 14.851562 35.619547 14.851562 34.560547 C 14.852562 33.515547 14.171938 32.859375 13.085938 32.859375 L 11.1875 32.859375 z M 36.951172 33.287109 L 35.640625 37.601562 L 38.378906 37.601562 L 37.082031 33.287109 L 36.951172 33.287109 z\"></path>\n</svg>",
+            "heading": "",
+            "sub_heading": "Free Return in 30 days",
+            "link_title": "",
+            "link": ""
+          }
+        },
+        "16442843971aa26a20-1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" role=\"presentation\">\n\t<path d=\"M 0 5 L 0 18 L 4 18 C 4 19.657 5.343 21 7 21 C 8.657 21 10 19.657 10 18 L 16 18 C 16 19.657 17.343 21 19 21 C 20.657 21 22 19.657 22 18 L 24 18 L 24 13 L 20.998047 7 L 17 7 L 17 5 L 0 5 z M 17 8.75 L 19.917969 8.75 L 22.042969 13 L 17 13 L 17 8.75 z M 3 9 L 5 9 L 5 10 L 4 10 L 4 11 L 5 11 L 5 12 L 4 12 L 4 14 L 3 14 L 3 9 z M 6 9 L 8 9 L 8 10 L 7 10 L 7 14 L 6 14 L 6 9 z M 9 9 L 11 9 L 11 10 L 10 10 L 10 11 L 11 11 L 11 12 L 10 12 L 10 13 L 11 13 L 11 14 L 9 14 L 9 9 z M 12 9 L 14 9 L 14 10 L 13 10 L 13 11 L 14 11 L 14 12 L 13 12 L 13 13 L 14 13 L 14 14 L 13 14 L 12 14 L 12 9 z M 7 16.75 C 7.689 16.75 8.25 17.311 8.25 18 C 8.25 18.689 7.689 19.25 7 19.25 C 6.311 19.25 5.75 18.689 5.75 18 C 5.75 17.311 6.311 16.75 7 16.75 z M 19 16.75 C 19.689 16.75 20.25 17.311 20.25 18 C 20.25 18.689 19.689 19.25 19 19.25 C 18.311 19.25 17.75 18.689 17.75 18 C 17.75 17.311 18.311 16.75 19 16.75 z\"></path>\n</svg>",
+            "heading": "",
+            "sub_heading": "Free shipping over the world",
+            "link_title": "",
+            "link": ""
+          }
+        },
+        "16442843971aa26a20-2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 30 30\" aria-hidden=\"true\" focusable=\"false\" role=\"presentation\">\n\t<path d=\"M 13 2 C 11.35503 2 10 3.3550302 10 5 C 10 5.3518425 10.07394 5.6851085 10.1875 6 L 5 6 C 3.895 6 3 6.895 3 8 L 3 10 L 27 10 L 27 8 C 27 6.895 26.105 6 25 6 L 19.8125 6 C 19.92606 5.6851085 20 5.3518425 20 5 C 20 3.3550302 18.64497 2 17 2 C 16.231416 2 15.533353 2.3041249 15 2.7871094 C 14.466647 2.3041249 13.768584 2 13 2 z M 13 4 C 13.56503 4 14 4.4349698 14 5 L 14 6 L 13 6 C 12.43497 6 12 5.5650302 12 5 C 12 4.4349698 12.43497 4 13 4 z M 17 4 C 17.56503 4 18 4.4349698 18 5 C 18 5.5650302 17.56503 6 17 6 L 16 6 L 16 5 C 16 4.4349698 16.43497 4 17 4 z M 4 12 L 4 25 C 4 26.105 4.895 27 6 27 L 14 27 L 14 12 L 4 12 z M 16 12 L 16 27 L 24 27 C 25.105 27 26 26.105 26 25 L 26 12 L 16 12 z\"></path>\n</svg>",
+            "heading": "",
+            "sub_heading": "gift packaging on your ideas",
+            "link_title": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "16442843971aa26a20-0",
+        "16442843971aa26a20-1",
+        "16442843971aa26a20-2"
+      ],
+      "settings": {
+        "show_icon_with_text": true,
+        "container": "full",
+        "padding_top": 14,
+        "padding_bottom": 14,
+        "padding_top_tablet": 10,
+        "padding_bottom_tablet": 10,
+        "padding_top_mobile": 7,
+        "padding_bottom_mobile": 7,
+        "block_layout": "grid",
+        "block_mobile_layout": "swipe",
+        "col": "wide",
+        "alignment": "center",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "layout_style": "1",
+        "content_style": "2",
+        "enable_border": true,
+        "background_color": "#1E1D1D",
+        "text_color": "#dbdbdb",
+        "svg_color": "#dbdbdb",
+        "title_color": "#dbdbdb",
+        "title_font": "font_1",
+        "title_font_size": 40,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "uppercase",
+        "show_bg_img": false,
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "scroll",
+        "block_bg_size": "cover"
+      }
+    },
+    "666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "template--15383610589320__666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c-16855819926fd979df-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_18_1.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_18_1_mobile.jpg",
+            "title": "YOUR PREMIER SOURCE FOR BASKETBALL GEAR",
+            "subtitle": "Hoops Have",
+            "text": "",
+            "btn": "2",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-new-arrivals",
+            "container_content": "1770",
+            "position": "left",
+            "position_y": "bottom",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "block_content_bg": "#1E1D1D",
+            "background_overlay": "#000000",
+            "text_color": "#d5d5d5",
+            "title_color": "#ffffff",
+            "title_font": "font_1",
+            "title_font_size": 50,
+            "title_mobile_font_size": 33,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 20,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "image_wh3BWG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_18_2.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_18_2_mobile.jpg",
+            "title": "ELEVATE YOUR GAME, ELEVATE YOUR STYLE",
+            "subtitle": "Baller's Paradise:",
+            "text": "",
+            "btn": "2",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-new-arrivals",
+            "container_content": "1770",
+            "position": "left",
+            "position_y": "bottom",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "block_content_bg": "#1E1D1D",
+            "background_overlay": "#000000",
+            "text_color": "#d5d5d5",
+            "title_color": "#ffffff",
+            "title_font": "font_1",
+            "title_font_size": 50,
+            "title_mobile_font_size": 33,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 20,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "image_mUp3Tm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_18_3.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_18_3_mobile.jpg",
+            "title": "Swish Central: Your One-Stop Shop for Basketball Essentials",
+            "subtitle": "",
+            "text": "Elevate Your Game with Top-Quality Equipment and Apparel for Hoop Enthusiasts\"",
+            "btn": "2",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-new-arrivals",
+            "container_content": "1770",
+            "position": "center",
+            "position_y": "middle",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "block_content_bg": "#1E1D1D",
+            "background_overlay": "#000000",
+            "text_color": "#d5d5d5",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 24,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--15383610589320__666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c-16855819926fd979df-0",
+        "image_wh3BWG",
+        "image_mUp3Tm"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "relative",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": false,
+        "block_autoplay_time": 15,
+        "block_dots": false,
+        "block_dots_bg": "#FFCACA",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": false,
+        "block_arrows_bg": "#000000",
+        "block_arrows_color": "#ffffff",
+        "block_arrows_border": "#000000",
+        "lookbook_style": "1"
+      }
+    },
+    "16512002306f5d168f": {
+      "type": "halo-featured-collection-4",
+      "blocks": {
+        "16512002305ed2a630-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-18-collection",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_18_1.jpg",
+            "subtitle": "",
+            "title": "BASKETBALL CLOTHING",
+            "text": "",
+            "btn": "1",
+            "btn_text": ""
+          }
+        },
+        "collection_rdGgrU": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-18-best-sellers",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_18_2.jpg",
+            "subtitle": "",
+            "title": "BASKETBALL SHOES",
+            "text": "",
+            "btn": "1",
+            "btn_text": ""
+          }
+        },
+        "collection_k4Dw7f": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-18-bestselling",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_18_3.jpg",
+            "subtitle": "",
+            "title": "EQUIPMENT",
+            "text": "",
+            "btn": "1",
+            "btn_text": ""
+          }
+        },
+        "collection_ycnHpz": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-18-new-arrivals",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_18_4.jpg",
+            "subtitle": "",
+            "title": "ASSESSORIES",
+            "text": "",
+            "btn": "1",
+            "btn_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "16512002305ed2a630-0",
+        "collection_rdGgrU",
+        "collection_k4Dw7f",
+        "collection_ycnHpz"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1770",
+        "padding_top": 100,
+        "padding_bottom": 40,
+        "padding_top_tablet": 75,
+        "padding_bottom_tablet": 30,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 20,
+        "block_title": "",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "strait",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": false,
+        "block_dots_mobi": true,
+        "block_arrows_mobi": false,
+        "transparent_button": true,
+        "align": "center",
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 30,
+        "title_mobile_font_size": 25,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "700",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "halo_product_block_4_Nx6U49": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "boxed_container": false,
+        "padding_top": 60,
+        "padding_bottom": 100,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 75,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 50,
+        "block_title": "NEW ARRIVALS",
+        "block_title_align": "left",
+        "col": "narrow",
+        "block_collection": "home-18-new-arrivals",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "style_arrows": "1"
+      }
+    },
+    "halo_custom_banner_UXfgbj": {
+      "type": "halo-custom-banner",
+      "blocks": {
+        "image_gQQwLi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Custom_Banner_-_Home_18_1.jpg",
+            "title": "Courtside Classics: Timeless Basketball Gear",
+            "text": "Explore Iconic Jerseys, Shoes, and Equipment for the True Baller",
+            "btn": "link",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-collection",
+            "align": "right",
+            "position": "right"
+          }
+        },
+        "image_GKYzKP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Custom_Banner_-_Home_18_2.jpg",
+            "title": "Hoops HQ: Premium Basketball Essentials",
+            "text": "Discover Top-Quality Gear and Accessories for Your Game",
+            "btn": "link",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-best-sellers",
+            "align": "right",
+            "position": "right"
+          }
+        }
+      },
+      "block_order": [
+        "image_gQQwLi",
+        "image_GKYzKP"
+      ],
+      "settings": {
+        "show_custom_banner": true,
+        "background_color_section": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "container": "full",
+        "column": "2",
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_mobile_layout": "grid",
+        "style": "1",
+        "col": "no-distance",
+        "show_custom_banner_style": true,
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 24,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_mobile_font_size": 14,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "show_hoverImage_1": false,
+        "show_hoverImage_2": true
+      }
+    },
+    "16454280579762073b": {
+      "type": "halo-custom-product-banner",
+      "settings": {
+        "show_product_block": true,
+        "background_color": "",
+        "container": "1770",
+        "padding_top": 100,
+        "padding_bottom": 40,
+        "padding_top_tablet": 75,
+        "padding_bottom_tablet": 30,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 20,
+        "block_title": "BESTSELLING",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "show_border_top": false,
+        "block_collection": "home-18-bestselling",
+        "style": "4",
+        "block_layout": "grid",
+        "block_per_row": "2",
+        "block_limit": 4,
+        "block_image_ratio": "portrait",
+        "portrait_aspect_ratio": 150,
+        "show_add_to_cart": true,
+        "show_custom_width": false,
+        "block_dots": false,
+        "block_arrows": true,
+        "image": "shopify://shop_images/Custom_Product_With_Banner_-_Home_18_1.jpg",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 105,
+        "banner_position": "left",
+        "align": "left",
+        "title": "",
+        "text": "",
+        "btn": "5",
+        "btn_text": "",
+        "link": "shopify://collections/home-18-bestselling",
+        "show_countdown": false,
+        "countdown_time": "Dec 31, 2021 18:00:00",
+        "countdown_background_color": "",
+        "countdown_text_color": "#ffffff",
+        "color_text": "#ffffff",
+        "color_title": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 30,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 20,
+        "text_font_weight": "400",
+        "text_text_transform": "capitalize",
+        "lookbook": false,
+        "lookbook_style": "1",
+        "product_1": "",
+        "point_x_1": 10,
+        "point_y_1": 10,
+        "product_2": "",
+        "point_x_2": 10,
+        "point_y_2": 10,
+        "product_3": "",
+        "point_x_3": 10,
+        "point_y_3": 10
+      }
+    },
+    "halo_featured_brand_3_RnbQex": {
+      "type": "halo-featured-brand-3",
+      "blocks": {
+        "brand_EQk4Dg": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_1.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_pQwrGN": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_2.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_QFJtGV": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_3.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_EzMXe4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_4.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_hqWVnR": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_5.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_wHJJqX": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_6.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_CmXgjg": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_7.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_hxA9i4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_8.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_YbTRYm": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_9.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_EJbbRL": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_10.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_fmPMPB": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_11.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_aeHxke": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_12.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_jtegxJ": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_13.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_HxmdhT": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_14.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_dTX3xy": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_18_15.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "brand_EQk4Dg",
+        "brand_pQwrGN",
+        "brand_QFJtGV",
+        "brand_EzMXe4",
+        "brand_hqWVnR",
+        "brand_wHJJqX",
+        "brand_CmXgjg",
+        "brand_hxA9i4",
+        "brand_YbTRYm",
+        "brand_EJbbRL",
+        "brand_fmPMPB",
+        "brand_aeHxke",
+        "brand_jtegxJ",
+        "brand_HxmdhT",
+        "brand_dTX3xy"
+      ],
+      "settings": {
+        "show_featured_brand": true,
+        "container": "1370",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "POPULAR BRANDS",
+        "block_text": "",
+        "block_title_align": "center",
+        "col": "narrow",
+        "style": "1",
+        "block_per_row": "5",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "align": "center",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "use_background_color": false,
+        "background_color": "#F6F6F6",
+        "title_font": "font_2",
+        "title_font_size": 26,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "e0c78cfb-9f26-4f44-91ef-a4c70c67434c": {
+      "type": "halo-fullwidth-banner-2",
+      "blocks": {
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-0": {
+          "type": "title",
+          "settings": {
+            "title": "Hoops HQ: Premium Basketball Essentials",
+            "padding_top": 0,
+            "padding_bottom": 7
+          }
+        },
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-1": {
+          "type": "text",
+          "settings": {
+            "text": "Discover Top-Quality Gear and Accessories for Your Game",
+            "padding_top": 7,
+            "padding_bottom": 24
+          }
+        },
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-2": {
+          "type": "button",
+          "settings": {
+            "btn": "2",
+            "btn_text": "SHOP NOW",
+            "link": "shopify://collections/home-18-best-sellers"
+          }
+        }
+      },
+      "block_order": [
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-0",
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-1",
+        "template--15317584183432__e0c78cfb-9f26-4f44-91ef-a4c70c67434c-1670469662f95e29eb-2"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "layout_style": "2",
+        "container": "full",
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 0,
+        "padding_top_section": 20,
+        "image": "shopify://shop_images/Full_Width_Banner_2_-_Home_18_1.jpg",
+        "mobile_image": "shopify://shop_images/Full_Width_Banner_2_-_Home_18_1_mobile.jpg",
+        "image_behavior": "ambient",
+        "position": "center",
+        "align": "center",
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 24,
+        "title_tablet_font_size": 20,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "countdown_background_color": "",
+        "countdown_text_color": "#ffffff",
+        "countdown_font": "font_2",
+        "countdown_font_size": 24,
+        "countdown_font_weight": "500",
+        "countdown_text_transform": "uppercase",
+        "marquee_position": "absolute",
+        "marquee_background_color": "#092124",
+        "marquee_text_color": "#ffffff",
+        "marquee_font": "font_2",
+        "marquee_font_size": 24,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "700",
+        "marquee_font_style": "italic",
+        "marquee_text_transform": "none"
+      }
+    },
+    "165632044077b7bdce": {
+      "type": "halo-image-gallery",
+      "blocks": {
+        "16563204400da04309-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_18_1.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "16563204400da04309-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_18_2.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "16563204400da04309-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_18_3.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "16563204400da04309-3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_18_4.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "image_MDc7dr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_18_5.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "16563204400da04309-0",
+        "16563204400da04309-1",
+        "16563204400da04309-2",
+        "16563204400da04309-3",
+        "image_MDc7dr"
+      ],
+      "settings": {
+        "show_image_gallery": true,
+        "container": "full",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "#Style Gallery",
+        "block_text": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "block_mobile_layout": "swipe",
+        "col": "strait",
+        "col_border": 0,
+        "block_action": "popup",
+        "block_btn": "2",
+        "block_view_btn": "1",
+        "block_view_btn_text": "",
+        "block_view_btn_link": "",
+        "block_per_row": "5",
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "16563246350d4c525c": {
+      "type": "halo-icon-with-text-2",
+      "blocks": {
+        "1656324635d0c37294-0": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"81\" height=\"80\" viewbox=\"0 0 81 80\" fill=\"none\">\n<rect x=\"0.5\" width=\"80\" height=\"79.999\" rx=\"39.9995\" fill=\"white\"></rect>\n<path d=\"M29.1944 33.9255C29.4978 33.9255 29.6884 33.9255 29.8789 33.9255C31.7794 33.9255 33.6823 33.9134 35.5828 33.9304C36.9846 33.9426 37.7843 35.0404 37.3915 36.3671C37.1987 37.0171 36.4954 37.5332 35.6298 37.538C32.2192 37.5575 28.8087 37.5624 25.3981 37.538C24.2526 37.5307 23.5235 36.8418 23.5164 35.7318C23.4906 32.0608 23.4976 28.3899 23.5211 24.7165C23.5258 23.8085 24.095 23.2024 24.9371 23.0442C25.6851 22.903 26.4566 23.2949 26.76 24.0471C26.8917 24.3709 26.9223 24.7555 26.9246 25.1133C26.9411 26.7151 26.9317 28.3193 26.9317 29.9211C26.9317 30.1353 26.9317 30.352 26.9317 30.5662C26.9811 30.5905 27.0305 30.6149 27.0799 30.6392C27.2539 30.4761 27.4445 30.3301 27.5973 30.1475C28.8745 28.6041 30.18 27.09 31.8241 25.9507C33.8351 24.5607 36.0202 23.6065 38.4218 23.2219C43.0272 22.4867 47.2069 23.587 50.9703 26.3962C52.8096 27.7692 54.2185 29.5438 55.3475 31.574C56.7894 34.1665 57.5162 36.9733 57.4997 39.9358C57.4739 44.8507 55.7498 49.0718 52.2639 52.4506C49.8554 54.7851 46.967 56.1824 43.7258 56.7447C39.2168 57.5286 35.0982 56.494 31.3913 53.7213C30.5375 53.0835 30.3281 52.1025 30.8338 51.2676C31.3631 50.3912 32.311 50.1453 33.2401 50.749C34.489 51.5597 35.7474 52.3313 37.1657 52.772C40.9597 53.9477 44.6031 53.5607 47.9313 51.3308C52.1228 48.5216 54.2491 44.4466 53.9904 39.2615C53.7458 34.4027 51.4289 30.6684 47.3621 28.3096C42.8131 25.6708 37.1093 25.8874 32.8708 29.6923C31.5795 30.851 30.5163 32.2848 29.3497 33.5945C29.305 33.6505 29.2862 33.7308 29.1944 33.9255Z\" fill=\"black\"></path>\n</svg>",
+            "heading": "free return",
+            "desc": "On domestic (U.S.) orders"
+          }
+        },
+        "1656324635d0c37294-1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"81\" height=\"80\" viewbox=\"0 0 81 80\" fill=\"none\">\n<rect x=\"0.500198\" width=\"79.9996\" height=\"80\" rx=\"39.9998\" fill=\"white\"></rect>\n<path d=\"M56.4907 32.203C56.3133 35.9595 55.8387 38.8175 54.9215 41.5836C53.4699 45.9669 51.1759 49.8346 47.7232 52.9451C46.0899 54.4147 44.2384 55.5785 42.2759 56.5604C40.9824 57.2064 39.7232 57.1123 38.449 56.462C34.4811 54.4361 31.2678 51.6102 28.9097 47.7852C26.7932 44.3539 25.4399 40.668 24.8734 36.689C24.696 35.4397 24.5741 34.1797 24.51 32.9197C24.3966 30.7291 25.2668 29.3514 27.2914 28.4807C31.007 26.8806 34.7334 25.3018 38.4554 23.7167C40.7323 22.7476 40.2662 22.7797 42.4533 23.7017C46.2288 25.2954 50.0043 26.8956 53.7606 28.5342C55.4966 29.2958 56.6126 30.6071 56.4907 32.203ZM53.2497 33.5122C53.3074 31.8436 53.2433 31.7281 52.0076 31.1997C48.5976 29.7386 45.1706 28.316 41.7841 26.8057C40.8691 26.3971 40.076 26.2367 39.2016 26.8121C38.8809 27.0239 38.4854 27.118 38.1262 27.2699C34.975 28.6091 31.8237 29.9483 28.6724 31.2917C27.8066 31.6618 27.5949 32.0041 27.6484 32.9389C27.8301 36.0665 28.418 39.1106 29.5511 42.0392C30.3314 44.0565 31.3448 45.9562 32.6254 47.6932C34.417 50.1234 36.7259 51.9525 39.3598 53.4114C40.1615 53.8543 40.7772 53.8521 41.5725 53.4114C44.2855 51.9075 46.6756 50.025 48.4651 47.4815C51.4731 43.2115 52.9461 38.3983 53.2497 33.5122Z\" fill=\"black\"></path>\n<path d=\"M38.2804 42.3027C39.127 41.417 39.8154 40.6747 40.5273 39.9538C42.1756 38.283 43.8325 36.6187 45.4936 34.9608C46.011 34.4431 46.6118 34.1308 47.3664 34.3896C48.5914 34.8111 48.7796 36.1609 47.7555 37.1877C45.5343 39.419 43.3087 41.6459 41.0853 43.875C40.5957 44.367 40.1147 44.8676 39.6123 45.3468C38.7742 46.1512 37.9084 46.1704 37.0789 45.3639C35.7406 44.0611 34.4129 42.7455 33.1088 41.4085C32.2045 40.4822 32.3563 39.2671 33.3953 38.7173C34.011 38.3921 34.5882 38.5098 35.0714 38.9483C35.794 39.6051 36.4888 40.2939 37.1708 40.9935C37.5428 41.3742 37.8635 41.8042 38.2804 42.3027Z\" fill=\"black\"></path>\n</svg>",
+            "heading": "SAFE  & SECURE CHECKOUT",
+            "desc": "Advanced security on transactions"
+          }
+        },
+        "1656324635d0c37294-2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"81\" height=\"80\" viewbox=\"0 0 81 80\" fill=\"none\">\n<rect x=\"0.5\" width=\"80\" height=\"80\" rx=\"40\" fill=\"white\"></rect>\n<path d=\"M60.3088 48.5288C60.7174 48.5288 61.0465 48.5139 61.3734 48.5309C62.1001 48.5692 62.5065 48.9539 62.4999 49.5788C62.4933 50.2015 62.0802 50.6011 61.3602 50.6181C60.4965 50.6394 59.6329 50.6245 58.7692 50.6245C58.5704 50.6245 58.3716 50.6245 58.122 50.6245C58.0248 52.7564 57.1987 54.4993 55.4273 55.7682C54.2477 56.6142 52.9048 56.9904 51.458 56.9925C48.7146 56.9968 45.112 55.0711 44.8845 50.6628C41.9622 50.6628 39.0378 50.6628 36.2259 50.6628C35.9299 51.6405 35.7488 52.6076 35.349 53.4812C34.302 55.7704 31.4747 57.1881 28.9478 56.9798C25.9107 56.729 22.9089 54.4037 22.8824 50.565C22.8647 47.872 22.878 45.179 22.8802 42.4838C22.8802 42.3967 22.9023 42.3095 22.9199 42.1841C23.5936 42.1841 24.2629 42.1841 25.0139 42.1841C25.0139 43.3617 25.0139 44.552 25.0139 45.8528C25.2657 45.6848 25.4115 45.5913 25.5529 45.4914C28.8992 43.1619 33.7079 44.3607 35.4462 47.9804C35.6472 48.397 35.8659 48.5415 36.343 48.5373C38.9693 48.5118 41.5978 48.5245 44.2241 48.5245C44.4251 48.5245 44.6261 48.5245 44.8845 48.5245C44.8978 48.3077 44.9177 48.1207 44.9177 47.9336C44.9199 41.1639 44.9199 34.3963 44.9177 27.6265C44.9177 26.2471 44.4383 25.5095 43.3361 25.195C43.0954 25.127 42.8325 25.1078 42.5785 25.1078C37.5181 25.1057 32.4466 25.1057 27.3774 25.1099C26.0609 25.1099 25.1818 25.8241 25.0713 27.0548C25.0029 27.8051 25.0581 28.5681 25.0581 29.3886C25.3143 29.3886 25.5286 29.3886 25.7428 29.3886C28.738 29.3886 31.7332 29.3865 34.7261 29.3907C35.5787 29.3928 36.0072 29.718 36.0426 30.3621C36.0735 30.9232 35.7709 31.3207 35.2032 31.4418C35.0265 31.4801 34.8388 31.4843 34.6577 31.4843C29.7342 31.4865 24.8107 31.4865 19.8872 31.4865C19.7768 31.4865 19.6663 31.4907 19.5559 31.4801C18.8822 31.4163 18.4935 31.0231 18.5001 30.4131C18.5067 29.8243 18.8734 29.4375 19.5426 29.4013C20.2384 29.3652 20.9386 29.3886 21.6366 29.3865C22.021 29.3865 22.4053 29.3865 22.8846 29.3865C22.8846 28.7616 22.8868 28.1686 22.8846 27.5734C22.878 26.1302 23.3794 24.9038 24.5545 23.9728C25.3983 23.3033 26.3944 23.0142 27.4657 23.0121C32.482 22.9993 37.496 22.9929 42.5122 23.0121C45.1562 23.0206 47.0381 24.8591 47.0823 27.414C47.0934 28.0474 47.0845 28.6808 47.0845 29.3865C47.3407 29.3865 47.5351 29.3865 47.7295 29.3865C48.9421 29.3865 50.1548 29.3865 51.3674 29.3865C52.5359 29.3865 53.5012 29.7946 54.2632 30.6703C55.9375 32.5981 57.6118 34.5302 59.3258 36.424C60.0349 37.2062 60.3331 38.0607 60.3242 39.0894C60.2955 41.995 60.3132 44.9027 60.3132 47.8082C60.3088 48.0208 60.3088 48.2312 60.3088 48.5288ZM47.1199 45.823C47.3231 45.687 47.4689 45.5934 47.6102 45.4935C49.7771 43.9844 52.8253 43.8952 55.0716 45.2959C56.1937 45.9952 57.0132 46.9516 57.5853 48.1164C57.6714 48.2907 57.8548 48.4182 57.9939 48.5692C58.0381 48.5373 58.0823 48.5033 58.1242 48.4714C58.1242 45.6636 58.1242 42.8537 58.1242 40.0204C54.4465 40.0204 50.7998 40.0204 47.1177 40.0204C47.1199 41.9461 47.1199 43.8442 47.1199 45.823ZM55.9397 50.633C55.9353 48.3226 53.9054 46.3693 51.5154 46.3735C49.1409 46.3778 47.0801 48.3672 47.0889 50.6458C47.0978 52.9456 49.1431 54.9074 51.5287 54.9032C53.9297 54.901 55.9441 52.9498 55.9397 50.633ZM29.4625 54.9053C31.8701 54.9095 33.8691 52.9923 33.8912 50.6585C33.9133 48.3651 31.8701 46.3756 29.489 46.3714C27.1167 46.3693 25.036 48.3609 25.0426 50.6309C25.0493 52.9434 27.0725 54.901 29.4625 54.9053ZM57.7686 37.8715C57.6692 37.7376 57.6317 37.6759 57.5831 37.6249C55.8646 35.7098 54.1572 33.7841 52.41 31.8946C52.2002 31.6671 51.7827 31.5226 51.4536 31.5056C50.4088 31.4567 49.3596 31.4865 48.3126 31.4865C47.9172 31.4865 47.5219 31.4865 47.1265 31.4865C47.1265 33.6672 47.1265 35.763 47.1265 37.8715C50.6761 37.8715 54.1771 37.8715 57.7686 37.8715Z\" fill=\"black\"></path>\n</svg>",
+            "heading": "Free shipping available",
+            "desc": "On U.S. orders over 75%"
+          }
+        },
+        "6246c9f2-5816-473a-9ec8-d8e30e77c657": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"81\" height=\"80\" viewbox=\"0 0 81 80\" fill=\"none\">\n<rect x=\"0.499481\" width=\"80.001\" height=\"80\" rx=\"40\" fill=\"white\"></rect>\n<path d=\"M48.9619 42.3689C48.7201 42.7617 48.5398 43.2121 48.2279 43.5345C46.8469 44.9562 45.4531 46.3652 44.0084 47.7229C43.5205 48.1819 43.4611 48.6131 43.5714 49.2215C43.9235 51.1727 44.2418 53.1324 44.5324 55.0943C44.6979 56.2129 43.9851 57.0497 42.9477 56.9921C42.6634 56.9771 42.3707 56.8426 42.1119 56.706C40.2853 55.7454 38.463 54.7762 36.6492 53.7942C36.3204 53.617 36.0658 53.5957 35.7221 53.7835C33.9104 54.774 32.0839 55.7347 30.2595 56.7017C29.3939 57.1607 28.7809 57.0903 28.1932 56.4883C27.8262 56.1147 27.7223 55.6536 27.7986 55.1668C28.1253 53.0662 28.4626 50.9677 28.8254 48.8735C28.8933 48.4765 28.8254 48.2118 28.539 47.9321C27.071 46.4975 25.6093 45.0587 24.1731 43.5921C23.8889 43.3018 23.6237 42.9132 23.5388 42.529C23.333 41.6025 23.9504 40.9108 25.0344 40.74C27.037 40.4262 29.0397 40.1103 31.0444 39.8157C31.4835 39.7517 31.7572 39.5851 31.9587 39.1539C32.8328 37.2967 33.7556 35.4629 34.6508 33.6163C34.9648 32.9695 35.4357 32.5874 36.1719 32.5767C36.8804 32.566 37.3047 32.9417 37.606 33.5544C38.5097 35.3988 39.4474 37.2241 40.3362 39.0749C40.5632 39.5467 40.8581 39.7538 41.3672 39.8264C43.3402 40.106 45.3067 40.422 47.2733 40.7315C48.2809 40.8895 48.8537 41.4701 48.9619 42.3689Z\" fill=\"black\"></path>\n<path d=\"M50.9327 28.4694C50.8436 28.5527 50.6782 28.8195 50.4491 28.8985C49.6196 29.1867 48.771 29.4322 47.9203 29.6542C47.4663 29.7716 47.2033 29.9915 47.0866 30.4676C46.8914 31.2745 46.639 32.0687 46.4035 32.8649C46.2996 33.2214 46.1447 33.5267 45.6971 33.5246C45.2707 33.5203 45.1264 33.2214 45.0246 32.8905C44.7827 32.0943 44.5324 31.3023 44.3309 30.4953C44.2163 30.0364 43.9999 29.7738 43.5226 29.6585C42.7037 29.46 41.9018 29.1888 41.0872 28.9604C40.7372 28.8622 40.4741 28.7192 40.4699 28.2944C40.4656 27.8482 40.7499 27.6732 41.1106 27.5707C41.9231 27.338 42.7334 27.0968 43.5544 26.9004C43.9808 26.7979 44.2036 26.5844 44.3075 26.1532C44.5048 25.3463 44.7573 24.5521 44.9843 23.7537C45.0903 23.3759 45.2558 23.0065 45.6886 23.0001C46.1511 22.9916 46.3186 23.3716 46.429 23.7708C46.6347 24.5222 46.8808 25.2609 47.059 26.0187C47.1821 26.5417 47.4409 26.8171 47.9818 26.9303C48.7731 27.0968 49.5453 27.3508 50.3239 27.5771C50.6654 27.6753 50.9433 27.8482 50.9327 28.4694Z\" fill=\"black\"></path>\n<path d=\"M57.5006 37.8884C57.1675 38.1381 56.9808 38.3538 56.7453 38.437C56.1322 38.6526 55.5022 38.8255 54.87 38.9856C54.503 39.0774 54.3036 39.2546 54.2145 39.6432C54.066 40.2964 53.8878 40.9496 53.6523 41.5751C53.5717 41.7907 53.2726 42.0725 53.0901 42.0619C52.9034 42.0512 52.6552 41.7459 52.5725 41.5196C52.3391 40.8728 52.2076 40.1875 51.9679 39.5428C51.8873 39.3251 51.6348 39.1052 51.4121 39.0241C50.8011 38.8021 50.152 38.6868 49.5452 38.4562C49.3098 38.3666 49.1485 38.0805 48.9555 37.8841C49.1485 37.692 49.3098 37.4123 49.5431 37.3227C50.1668 37.0836 50.8287 36.9533 51.4566 36.7228C51.6645 36.6459 51.8915 36.4303 51.9658 36.2275C52.197 35.5978 52.3604 34.9445 52.5428 34.2977C52.6319 33.9817 52.7125 33.6508 53.1241 33.6573C53.525 33.6637 53.6226 33.9903 53.7096 34.3062C53.8857 34.936 54.0723 35.5636 54.2336 36.1955C54.3121 36.5008 54.4521 36.6673 54.7809 36.7463C55.464 36.9106 56.1407 37.1177 56.8026 37.3504C57.019 37.423 57.1866 37.6365 57.5006 37.8884Z\" fill=\"black\"></path>\n</svg>",
+            "heading": "QUALITY MATERIALS",
+            "desc": "Garments that are made to last"
+          }
+        }
+      },
+      "block_order": [
+        "1656324635d0c37294-0",
+        "1656324635d0c37294-1",
+        "1656324635d0c37294-2",
+        "6246c9f2-5816-473a-9ec8-d8e30e77c657"
+      ],
+      "settings": {
+        "show_icon_with_text": true,
+        "container": "1170",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "alignment": "center",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "btn_footer": "1",
+        "button_title": "",
+        "button_link": "",
+        "label_title": "",
+        "label_link": "",
+        "layout_style": "3",
+        "background_color": "#D8D8D8",
+        "text_color": "#000000",
+        "svg_color": "#000000",
+        "title_color": "#000000",
+        "title_font": "font_1",
+        "title_font_size": 16,
+        "title_mobile_font_size": 16,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "show_bg_img": false,
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "scroll",
+        "block_bg_size": "cover"
+      }
+    }
+  },
+  "order": [
+    "16442843970ba3fe6d",
+    "666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c",
+    "16512002306f5d168f",
+    "halo_product_block_4_Nx6U49",
+    "halo_custom_banner_UXfgbj",
+    "16454280579762073b",
+    "halo_featured_brand_3_RnbQex",
+    "e0c78cfb-9f26-4f44-91ef-a4c70c67434c",
+    "165632044077b7bdce",
+    "16563246350d4c525c"
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "sections": {
+    "16353872686c1a07b0": {
+      "type": "halo-icon-with-text",
+      "blocks": {
+        "16353872686c1a07b0-0": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "",
+            "heading": "Up to 90% OFF",
+            "sub_heading": "on all shoes & wallets.",
+            "link_title": "See detail",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "16353872686c1a07b0-1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "",
+            "heading": "Shop now, pay later",
+            "sub_heading": "with Paypal or AfterPay.",
+            "link_title": "See detail",
+            "link": "shopify:\/\/collections"
+          }
+        },
+        "16353872686c1a07b0-2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "",
+            "heading": "Purchase via app",
+            "sub_heading": "to get EXTRA 10% OFF.",
+            "link_title": "Learn more",
+            "link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "16353872686c1a07b0-0",
+        "16353872686c1a07b0-1",
+        "16353872686c1a07b0-2"
+      ],
+      "settings": {
+        "show_icon_with_text": true,
+        "container": "1770",
+        "padding_top": 31,
+        "padding_bottom": 42,
+        "padding_top_tablet": 31,
+        "padding_bottom_tablet": 42,
+        "padding_top_mobile": 31,
+        "padding_bottom_mobile": 42,
+        "block_layout": "grid",
+        "block_mobile_layout": "swipe",
+        "col": "wide",
+        "alignment": "center",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "layout_style": "1",
+        "content_style": "1",
+        "enable_border": false,
+        "background_color": "#646464",
+        "text_color": "#ffffff",
+        "svg_color": "",
+        "title_color": "#ffffff",
+        "border_color": "#404040",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "uppercase",
+        "text_font_size": 17,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "show_bg_img": true,
+        "block_bg_img": "shopify:\/\/shop_images\/banner_bg.png",
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "scroll",
+        "block_bg_size": "cover"
+      }
+    },
+    "16354065084ceeaf0e": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "16354065084ceeaf0e-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-2_d52e1e52-ad18-4ea7-b341-8070b553b4ab.png",
+            "mobile_image": "shopify:\/\/shop_images\/Banner_1.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "align": "left",
+            "show_video": true,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "mZx1B5Z0fkQ",
+            "video_mp4_link": "",
+            "show_fullwidth_banner_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "16354065084ceeaf0e-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "padding_top_tablet": 10,
+        "padding_bottom_tablet": 10,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 10,
+        "padding_top_section": 20
+      }
+    },
+    "16354067613780b3f7": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "16354067613780b3f7-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/fullwidth-banner-home-2-2.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/BANNER_2_313f8a64-a5f8-4195-9e30-be0b015206cb.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "show_fullwidth_banner_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "16354067613780b3f7-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 0,
+        "padding_bottom": 10,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 10,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 10,
+        "padding_top_section": 20
+      }
+    },
+    "16354075176c25168d": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "16354075176c25168d-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banenr-3_d927cf71-583c-49df-9022-a32eea4e35b4.png",
+            "mobile_image": "shopify:\/\/shop_images\/Banner_3-1.png",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "766c3da8-4d57-46af-8c2c-0964893dcd69": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banenr-2_49dd47db-144a-4cb7-b3f3-dd3386cc8cc3.png",
+            "mobile_image": "shopify:\/\/shop_images\/Banner_3-3.png",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "733a379c-9636-4ef0-a25d-3328ea6a1bd0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banenr-1_63eef87c-affa-4021-9d84-85eaa265e22a.png",
+            "mobile_image": "shopify:\/\/shop_images\/Banner_3-2.png",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "16354075176c25168d-0",
+        "766c3da8-4d57-46af-8c2c-0964893dcd69",
+        "733a379c-9636-4ef0-a25d-3328ea6a1bd0"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "",
+        "block_dots_color": "#f9f9f9",
+        "block_dots_border": "#f9f9f9",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "1"
+      }
+    },
+    "163540752191c723d6": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "163540752191c723d6-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-13_d6f83231-4dd7-42f1-adfb-688e85a65505.png",
+            "title": "sweaters",
+            "text": "up to 70% off widesite. use code: maxgift",
+            "btn": "3",
+            "btn_text": "see sweaters deals"
+          }
+        },
+        "163540752191c723d6-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-14.png",
+            "title": "blazers",
+            "text": "buy one get one free",
+            "btn": "3",
+            "btn_text": "see blazers deals"
+          }
+        },
+        "163540752191c723d6-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-15.png",
+            "title": "jeans",
+            "text": "up to 50% off widesite. use code: maxgift",
+            "btn": "3",
+            "btn_text": "see jeans deals"
+          }
+        }
+      },
+      "block_order": [
+        "163540752191c723d6-0",
+        "163540752191c723d6-1",
+        "163540752191c723d6-2"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "container": "1770",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "center",
+        "block_layout": "grid",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "layout_style": "1",
+        "show_featured_collection_absolute": false,
+        "show_featured_collection_style": true,
+        "transparent_button": false,
+        "show_icon_button": false,
+        "align": "center",
+        "background_color": "",
+        "text_color": "#800405",
+        "title_color": "#000000",
+        "link_color": "#808080",
+        "title_font": "font_3",
+        "title_font_size": 70,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 17,
+        "text_font_weight": "700",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "16354087090a629944": {
+      "type": "halo-product-block",
+      "settings": {
+        "display_product_block": true,
+        "container": "1770",
+        "boxed_container": false,
+        "padding_top": 12,
+        "padding_bottom": 20,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "trending now",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "trending-now-home-2",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "4",
+        "block_infinite_scroll": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "163540908641604395": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "163540908641604395-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-7_af201449-abea-42d4-8b60-345dadf14284.png",
+            "mobile_image": "shopify:\/\/shop_images\/BANNER_4.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "show_fullwidth_banner_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "163540908641604395-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 40,
+        "padding_bottom": 50,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 50,
+        "padding_top_section": 20
+      }
+    },
+    "1635409092b52efab4": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "1635409092b52efab4-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-16.png",
+            "title": "denim",
+            "text": "up to 70% off widesite. use code: maxgift",
+            "btn": "3",
+            "btn_text": "see denim deals"
+          }
+        },
+        "1635409092b52efab4-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-17.png",
+            "title": "hoodies",
+            "text": "buy one get one free",
+            "btn": "3",
+            "btn_text": "see hoodies deals"
+          }
+        },
+        "1635409092b52efab4-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-18.png",
+            "title": "shoes & Bags",
+            "text": "up to 50% off widesite. use code: maxgift",
+            "btn": "3",
+            "btn_text": "see shoes & bags deals"
+          }
+        }
+      },
+      "block_order": [
+        "1635409092b52efab4-0",
+        "1635409092b52efab4-1",
+        "1635409092b52efab4-2"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "container": "1770",
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 30,
+        "block_title": "",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "center",
+        "block_layout": "grid",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "layout_style": "1",
+        "show_featured_collection_absolute": false,
+        "show_featured_collection_style": true,
+        "transparent_button": false,
+        "show_icon_button": false,
+        "align": "center",
+        "background_color": "",
+        "text_color": "#800405",
+        "title_color": "#010101",
+        "link_color": "#808080",
+        "title_font": "font_3",
+        "title_font_size": 70,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 17,
+        "text_font_weight": "700",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "163541028275b29b95": {
+      "type": "halo-product-block",
+      "settings": {
+        "display_product_block": true,
+        "container": "1770",
+        "boxed_container": false,
+        "padding_top": 12,
+        "padding_bottom": 40,
+        "padding_top_tablet": 12,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 12,
+        "padding_bottom_mobile": 40,
+        "block_title": "New In",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "new-in-home-2",
+        "block_limit": 10,
+        "block_image_ratio": "portrait",
+        "portrait_aspect_ratio": 145,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "163541091648e8e94d": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "163541091648e8e94d-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-11_2227f06d-507e-41b0-bef2-60027077f63d.png",
+            "mobile_image": "shopify:\/\/shop_images\/BANNER_5.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "show_fullwidth_banner_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "163541091648e8e94d-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 20,
+        "padding_bottom": 58,
+        "padding_top_tablet": 20,
+        "padding_bottom_tablet": 38,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 38,
+        "padding_top_section": 20
+      }
+    },
+    "16354110701c7431f0": {
+      "type": "halo-home-product-tabs",
+      "blocks": {
+        "16354110701c7431f0-0": {
+          "type": "tab",
+          "settings": {
+            "title": "slim fit suits",
+            "collection": "slim-fit-suits-home-2"
+          }
+        },
+        "987d77b3-bd11-4928-b81b-fe2daa7d0a12": {
+          "type": "tab",
+          "settings": {
+            "title": "classic fit suits",
+            "collection": "classic-fit-suits"
+          }
+        },
+        "ef3771c7-bcc7-4d6c-a065-c84f22a5a9ce": {
+          "type": "tab",
+          "settings": {
+            "title": "modern fit suits",
+            "collection": "modern-fit-suits-home-2"
+          }
+        }
+      },
+      "block_order": [
+        "16354110701c7431f0-0",
+        "987d77b3-bd11-4928-b81b-fe2daa7d0a12",
+        "ef3771c7-bcc7-4d6c-a065-c84f22a5a9ce"
+      ],
+      "settings": {
+        "show_product_tabs_block": true,
+        "container": "1770",
+        "padding_top": 13,
+        "padding_bottom": 40,
+        "padding_top_tablet": 13,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 13,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "title_tab_font_size": 30,
+        "title_tab_font_weight": "700",
+        "title_tab_transform": "uppercase",
+        "title_color": "#808080",
+        "title_color_active": "#000000",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "1635412125e9f93ce1": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "1635412125e9f93ce1-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-12_991f135e-02e5-4a10-b31f-87d1226ce685.png",
+            "mobile_image": "shopify:\/\/shop_images\/BANNER_6.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "show_fullwidth_banner_style": false,
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "1635412125e9f93ce1-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 20,
+        "padding_bottom": 42,
+        "padding_top_tablet": 20,
+        "padding_bottom_tablet": 32,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 32,
+        "padding_top_section": 20
+      }
+    },
+    "1629470537658e335f": {
+      "type": "halo-instagram",
+      "blocks": {
+        "1629470537658e335f-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-1_33a248e8-afa8-4bea-88be-23f62e18800c.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "1629470537658e335f-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-2_9c08a0a9-a23f-45a1-9f31-d871ce38541f.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "1629470537658e335f-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-3_c9bcaecd-4fef-4be7-b9bb-f9ea5a768dca.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "1629470537658e335f-3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-4_331a9880-39a3-44ae-9a2d-09f391dc081b.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "ef8f9267-ec4c-47c4-b083-99467816748f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-5_a589f96b-5a91-49e5-8876-d857427724f2.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "44e82018-14ad-4aba-8a03-ef74bf609475": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-6.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "84a3787c-a4d2-41cb-8690-8734cefd1efe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-7_ab00443a-bc64-4eac-b8fe-31cb380c9448.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "0f46e3f5-6e44-4ffb-8d36-af0ae37ddfc4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-8_cc024c71-c9df-4fec-93f8-2ad6bb0cbd6c.png",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1629470537658e335f-0",
+        "1629470537658e335f-1",
+        "1629470537658e335f-2",
+        "1629470537658e335f-3",
+        "ef8f9267-ec4c-47c4-b083-99467816748f",
+        "44e82018-14ad-4aba-8a03-ef74bf609475",
+        "84a3787c-a4d2-41cb-8690-8734cefd1efe",
+        "0f46e3f5-6e44-4ffb-8d36-af0ae37ddfc4"
+      ],
+      "settings": {
+        "show_instagram": true,
+        "background_color": "",
+        "type": "image_gallery",
+        "container": "full",
+        "padding_top": 30,
+        "padding_bottom": 20,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 20,
+        "style": "1",
+        "block_title": "Halo’s instagram",
+        "block_icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\" role=\"presentation\">\n    <path d=\"M 16.5 5 C 10.159 5 5 10.159 5 16.5 L 5 31.5 C 5 37.841 10.159 43 16.5 43 L 31.5 43 C 37.841 43 43 37.841 43 31.5 L 43 16.5 C 43 10.159 37.841 5 31.5 5 L 16.5 5 z M 34 12 C 35.105 12 36 12.895 36 14 C 36 15.104 35.105 16 34 16 C 32.895 16 32 15.104 32 14 C 32 12.895 32.895 12 34 12 z M 24 14 C 29.514 14 34 18.486 34 24 C 34 29.514 29.514 34 24 34 C 18.486 34 14 29.514 14 24 C 14 18.486 18.486 14 24 14 z M 24 17 A 7 7 0 1 0 24 31 A 7 7 0 1 0 24 17 z\"><\/path>\n<\/svg>",
+        "block_text": "USE HASHTAG <span style=\"color: #800405\">#MAXIMASTYLE<\/span> TO SHOW HOW YOU LOOK IN YOUR CLOTHING AND WIN A CHANCE TO BE FEATUED HERE.",
+        "block_title_align": "center",
+        "block_layout": "grid",
+        "block_mobile_layout": "swipe",
+        "col": "narrow",
+        "block_app": "",
+        "block_action": "popup",
+        "block_btn": "2",
+        "block_view_btn": "1",
+        "block_view_btn_text": "",
+        "block_view_btn_link": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    }
+  },
+  "order": [
+    "16353872686c1a07b0",
+    "16354065084ceeaf0e",
+    "16354067613780b3f7",
+    "16354075176c25168d",
+    "163540752191c723d6",
+    "16354087090a629944",
+    "163540908641604395",
+    "1635409092b52efab4",
+    "163541028275b29b95",
+    "163541091648e8e94d",
+    "16354110701c7431f0",
+    "1635412125e9f93ce1",
+    "1629470537658e335f"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banenr-1_a948cdbd-a9bf-4365-9c2b-dfb07cc38b32.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "New Arrivals",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banenr-2_2db62fef-566a-4fd2-8aab-256d1408fcfb.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "trousers",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banenr-3_23b6eb38-e7e2-4245-ac1d-1aed7e86af4d.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "swimwears",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "9344b705-95a2-4905-9198-f17a8c607b33": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banenr-4_3903e67c-f95b-4947-8005-5c2705da3eba.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "coats",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banenr-5_329222bf-7e07-40d3-bf73-c8b74073dcd5.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "dresses",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/banenr-6_77d394b4-451c-4df8-90f1-8eb37edaea8e.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "jeans",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banenr-7.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "jeans",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "808eb38c-75f3-490b-ac13-086dc2c4a002": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banenr-8.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "tops",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "11c1d052-b512-4b75-86e2-fc099d9468e3": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banenr-9.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Shoes",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "0cdbe777-94b0-4cd4-b085-9da0fe5317db": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/banenr-10.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Accessories",
+            "link_title": "",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e",
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5",
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f",
+        "9344b705-95a2-4905-9198-f17a8c607b33",
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82",
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13",
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff",
+        "808eb38c-75f3-490b-ac13-086dc2c4a002",
+        "11c1d052-b512-4b75-86e2-fc099d9468e3",
+        "0cdbe777-94b0-4cd4-b085-9da0fe5317db"
+      ],
+      "settings": {
+        "colors_bg": "#f9f9f9",
+        "layout": "grid",
+        "show_breadcrumb": true,
+        "breadcrumb_alignment": "left",
+        "show_page_title": true,
+        "page_title_alignment": "center",
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "type": "custom",
+        "item_per_row": "5",
+        "masonry_col": "no-distance",
+        "grid_style": "1",
+        "sort": "alphabetical",
+        "grid_col": "no-distance",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "content_style": "3",
+        "show_collection_title": false,
+        "show_collection_product_count": false,
+        "align": "center",
+        "bg_color": "#ffffff",
+        "text_color": "#808080",
+        "title_color": "#000000",
+        "title_font": "font_1",
+        "title_font_size": 17,
+        "title_font_weight": "800",
+        "title_text_transform": "uppercase"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

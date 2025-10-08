@@ -1,0 +1,199 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "324cabc0-72be-4e8b-afa8-7f2dff83c87c": {
+      "type": "halo-newsletter",
+      "blocks": {
+        "sections--15387180990600__324cabc0-72be-4e8b-afa8-7f2dff83c87c-16801724857a9372d5-0": {
+          "type": "text",
+          "settings": {
+            "newsletter_logo": "shopify:\/\/shop_images\/LOGO_Halo_White.png",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "newsletter_heading": "",
+            "padding_top_heading": 0,
+            "padding_bottom_heading": 0,
+            "newsletter_text": "<p><em>Enter your email below to receive special offers, exclusive discounts and many more!<\/em><\/p>",
+            "padding_top_text": 50,
+            "padding_bottom_text": 20
+          }
+        },
+        "sections--15387180990600__324cabc0-72be-4e8b-afa8-7f2dff83c87c-16801724857a9372d5-1": {
+          "type": "newsletter",
+          "settings": {
+            "show_newsletter": true,
+            "layout": "9",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "newsletter_text_2": "",
+            "newsletter_bg": "#ffffff",
+            "newsletter_color": "#787878",
+            "newsletter_border": "#ffffff",
+            "newsletter_btn_bg": "#A78F6B",
+            "newsletter_btn_color": "#ffffff",
+            "newsletter_btn_border": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__324cabc0-72be-4e8b-afa8-7f2dff83c87c-16801724857a9372d5-0",
+        "sections--15387180990600__324cabc0-72be-4e8b-afa8-7f2dff83c87c-16801724857a9372d5-1"
+      ],
+      "settings": {
+        "show_newsletter": true,
+        "container": "1770",
+        "padding_top": 32,
+        "padding_bottom": 20,
+        "padding_top_tablet": 32,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 20,
+        "choose_style": "vertical",
+        "show_border": false,
+        "text_align": "center",
+        "heading_font": "font_1",
+        "heading_font_size": 25,
+        "heading_font_weight": "900",
+        "heading_text_transform": "uppercase",
+        "heading_font_style": "normal",
+        "link_font": "font_1",
+        "link_font_size": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "none",
+        "block_bg": "#172532",
+        "link_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "show_newsletter_bg_img": false,
+        "newsletter_bg_position_x": "center",
+        "newsletter_bg_position_y": "center",
+        "newsletter_bg_repeat": "no-repeat",
+        "newsletter_bg_attachment": "scroll",
+        "newsletter_bg_size": "cover"
+      }
+    },
+    "94b27d14-6b0a-49f9-9430-4e90c8445732": {
+      "type": "footer-9",
+      "blocks": {
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "home-10-shop"
+          }
+        },
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "About",
+            "menu": "home-10-about"
+          }
+        },
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-2": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Customer Service",
+            "menu": "home-10-customer-service"
+          }
+        },
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-3": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Further Info",
+            "menu": "home-10-further-info"
+          }
+        },
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-4": {
+          "type": "custom_information",
+          "settings": {
+            "heading": "Opening Hours",
+            "text_1": "Call us",
+            "content_1": "<a href=\"tel:1-888-699-8900\" class=\"footer-info-list-link\">\n                                            <span>1-888-699-8900<\/span>\n                                        <\/a>",
+            "text_2": "Hour",
+            "content_2": "Mon–Thu 9am–6pm<br>Fri 9am–3pm",
+            "text_3": "Address",
+            "content_3": "<address>1685 Market Boulevard, San Francisco, <br>\nCA 94105, United States<\/address>",
+            "text_4": "",
+            "content_4": ""
+          }
+        },
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-5": {
+          "type": "footer_bottom",
+          "settings": {
+            "show_footer_bottom": true,
+            "show_separate_line": true,
+            "separate_line_color": "#5d6770",
+            "footer_bottom_container": "1570",
+            "footer_bottom_bg": "#172532",
+            "footer_bottom_color": "#ffffff",
+            "show_copyright": true,
+            "copyright_link": "",
+            "copyright": "Shopify Themes & Templates by HaloThemes.Com.",
+            "show_social": true,
+            "social_color": "#ffffff",
+            "social_color_hover": "#ffffff",
+            "show_payment": true,
+            "payment_type": "custom",
+            "show_payment_visa": true,
+            "show_payment_master": true,
+            "show_payment_maestro": false,
+            "show_payment_american_express": true,
+            "show_payment_apple_pay": true,
+            "show_payment_bitcoin": false,
+            "show_payment_dankort": false,
+            "show_payment_diners_club": false,
+            "show_payment_discover": true,
+            "show_payment_paypal": true,
+            "show_payment_dogecoin": false,
+            "show_payment_dwolla": false,
+            "show_payment_forbrugsforeningen": false,
+            "show_payment_jcb": false,
+            "show_payment_litecoin": false,
+            "show_payment_afterpay": false,
+            "show_payment_google_pay": false,
+            "show_payment_ideal": false,
+            "show_payment_klarna": false,
+            "show_payment_klarna-pay-later": false,
+            "show_payment_shopify_pay": false,
+            "show_payment_sofort": false
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-0",
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-1",
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-2",
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-3",
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-4",
+        "sections--15387180990600__94b27d14-6b0a-49f9-9430-4e90c8445732-16800571142c449805-5"
+      ],
+      "settings": {
+        "show_footer_middle": true,
+        "footer_middle_container": "1570",
+        "footer_middle_text_align": "left",
+        "heading_font": "font_1",
+        "heading_font_size": 16,
+        "heading_font_weight": "700",
+        "heading_text_transform": "uppercase",
+        "link_font": "font_1",
+        "link_font_size": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "footer_middle_bg": "#172532",
+        "link_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "link_color_hover": "#ffffff",
+        "show_footer_middle_bg_img": false,
+        "footer_middle_bg_position_x": "center",
+        "footer_middle_bg_position_y": "center",
+        "footer_middle_bg_repeat": "no-repeat",
+        "footer_middle_bg_attachment": "fixed",
+        "footer_middle_bg_size": "contain"
+      }
+    }
+  },
+  "order": [
+    "324cabc0-72be-4e8b-afa8-7f2dff83c87c",
+    "94b27d14-6b0a-49f9-9430-4e90c8445732"
+  ]
+}

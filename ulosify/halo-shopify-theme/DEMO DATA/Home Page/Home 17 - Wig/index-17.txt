@@ -1,0 +1,666 @@
+{
+  "sections": {
+    "666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "template--15383610589320__666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c-16855819926fd979df-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_17_1.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_17_1_mobile.jpg",
+            "title": "DISCOVER YOUR PERFECT STYLE",
+            "subtitle": "",
+            "text": "The word \"Chic\" suggests elegance and trendiness, indicating that the wigs offered are modern and fashionable",
+            "btn": "1",
+            "btn_text": "DISCOVER YOUR STYLE",
+            "link": "shopify://collections/home-17-new-arrivals",
+            "container_content": "1570",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#000000",
+            "title_color": "#000000",
+            "title_font": "font_1",
+            "title_font_size": 60,
+            "title_mobile_font_size": 33,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "image_9Gyeic": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_17_2.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_17_2_mobile.jpg",
+            "title": "INDULGE IN LUXURIOUS STYLES",
+            "subtitle": "",
+            "text": "Our curated collection of wigs offers an exquisite range of styles, textures, and colors to suit every taste and occasion.",
+            "btn": "1",
+            "btn_text": "DISCOVER YOUR STYLE",
+            "link": "shopify://collections/home-17-collection",
+            "container_content": "1570",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#000000",
+            "title_color": "#000000",
+            "title_font": "font_1",
+            "title_font_size": 60,
+            "title_mobile_font_size": 33,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "image_jbtLGi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Slideshow_-_Home_17_3.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_-_Home_17_3_mobile.jpg",
+            "title": "ELEVATE THE PERFECT WIG",
+            "subtitle": "",
+            "text": "Embrace the freedom to effortlessly transition from laid-back elegance to show-stopping allure with our diverse range of styles.",
+            "btn": "1",
+            "btn_text": "DISCOVER YOUR STYLE",
+            "link": "shopify://collections/home-17-best-sellers",
+            "container_content": "1570",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#000000",
+            "title_color": "#000000",
+            "title_font": "font_1",
+            "title_font_size": 60,
+            "title_mobile_font_size": 33,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--15383610589320__666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c-16855819926fd979df-0",
+        "image_9Gyeic",
+        "image_jbtLGi"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "relative",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": false,
+        "block_dots_bg": "#FFCACA",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "#ffffff",
+        "block_arrows_color": "#000000",
+        "block_arrows_border": "#ffffff",
+        "lookbook_style": "1"
+      }
+    },
+    "halo_product_block_4_Nx6U49": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "boxed_container": true,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "NEW ARRIVALS",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-17-new-arrivals",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "style_arrows": "2"
+      }
+    },
+    "halo_fixed_banner_2_Q7XCRH": {
+      "type": "halo-fixed-banner-2",
+      "blocks": {
+        "image_ieQ8Wy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Fixed_banner_2_-_Home_17_1.jpg",
+            "link": "shopify://collections/home-17-collection",
+            "subtitle": "",
+            "title": "The Glamorous Wig Collection",
+            "content": "\"Unlock Your Beauty Potential with Luxurious Styles for Every Occasion\"",
+            "btn": "1",
+            "btn_text": "EXPLORE THE COLLECTION",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_ieQ8Wy"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "full",
+        "padding_top": 4,
+        "padding_bottom": 20,
+        "padding_top_tablet": 3,
+        "padding_bottom_tablet": 15,
+        "padding_top_mobile": 2,
+        "padding_bottom_mobile": 10,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "show_customize_width": false,
+        "customize_width": 1000,
+        "position": "left",
+        "layout": "2",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_1",
+        "title_font_size": 60,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "halo_featured_collection_4_fcykta": {
+      "type": "halo-featured-collection-4",
+      "blocks": {
+        "collection_mCiTAX": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-17-best-sellers",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_17_1.jpg",
+            "subtitle": "",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "EXPLOR YOUR WIGS"
+          }
+        },
+        "collection_hJrkrt": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-17-collection",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_17_2.jpg",
+            "subtitle": "",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "EXPLOR YOUR WIGS"
+          }
+        },
+        "collection_ew8Pcz": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-17-new-arrivals",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_17_3.jpg",
+            "subtitle": "",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "EXPLOR YOUR WIGS"
+          }
+        },
+        "collection_f9Jntf": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-17-trend-now",
+            "image": "shopify://shop_images/Featured_Collection_4_-_Home_17_4.jpg",
+            "subtitle": "",
+            "title": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "EXPLOR YOUR WIGS"
+          }
+        }
+      },
+      "block_order": [
+        "collection_mCiTAX",
+        "collection_hJrkrt",
+        "collection_ew8Pcz",
+        "collection_f9Jntf"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1170",
+        "padding_top": 30,
+        "padding_bottom": 80,
+        "padding_top_tablet": 22,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 15,
+        "padding_bottom_mobile": 40,
+        "block_title": "SHOP BY CATEGORY",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": true,
+        "block_arrows_mobi": false,
+        "transparent_button": false,
+        "align": "center",
+        "background_color": "",
+        "text_color": "#ff0033",
+        "title_color": "#010101",
+        "title_font": "font_2",
+        "title_font_size": 26,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "halo_product_block_4_U8Ybcw": {
+      "type": "halo-product-block-4",
+      "settings": {
+        "display_product_block": true,
+        "boxed_container": true,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "TREND NOW",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-17-trend-now",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "style_arrows": "2"
+      }
+    },
+    "halo_fixed_banner_2_RAVYTg": {
+      "type": "halo-fixed-banner-2",
+      "blocks": {
+        "image_RBDEmr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Fixed_banner_2_-_Home_17_2.jpg",
+            "link": "shopify://collections/home-17-best-sellers",
+            "subtitle": "",
+            "title": "ETHEREAL TRESSES WIG COLLECTION",
+            "content": "Discover Magical Styles That Captivate and Transform Your Look",
+            "btn": "1",
+            "btn_text": "EXPLORE THE COLLECTION",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_RBDEmr"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "full",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "show_customize_width": false,
+        "customize_width": 1000,
+        "position": "right",
+        "layout": "2",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_1",
+        "title_font_size": 60,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "halo_featured_brand_3_RnbQex": {
+      "type": "halo-featured-brand-3",
+      "blocks": {
+        "brand_EQk4Dg": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_17_1.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_pQwrGN": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_17_2.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_QFJtGV": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_17_3.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_EzMXe4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_17_4.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        },
+        "brand_hqWVnR": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/Featured_Brand_3_-_Home_17_5.png",
+            "link": "",
+            "title": "",
+            "btn_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "brand_EQk4Dg",
+        "brand_pQwrGN",
+        "brand_QFJtGV",
+        "brand_EzMXe4",
+        "brand_hqWVnR"
+      ],
+      "settings": {
+        "show_featured_brand": true,
+        "container": "1370",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "AS SEEN ON",
+        "block_text": "",
+        "block_title_align": "center",
+        "col": "narrow",
+        "style": "1",
+        "block_per_row": "5",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "align": "center",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "use_background_color": true,
+        "background_color": "#F6F6F6",
+        "title_font": "font_2",
+        "title_font_size": 26,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "halo_featured_article_xfNhJt": {
+      "type": "halo-featured-article",
+      "blocks": {
+        "article_DcK4gH": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-17/10-tips-for-maintaining-your-wigs-natural-shine-and-softnes",
+            "image_position": "left"
+          }
+        },
+        "article_ef3BYa": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-17/transforming-your-look-with-versatile-wig-styles",
+            "image_position": "left"
+          }
+        },
+        "article_iiyUEg": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-17/the-ultimate-guide-to-choosing-the-right-wig-color-for-your-skin-tone",
+            "image_position": "left"
+          }
+        }
+      },
+      "block_order": [
+        "article_DcK4gH",
+        "article_ef3BYa",
+        "article_iiyUEg"
+      ],
+      "settings": {
+        "show_featured_article": true,
+        "padding_top": 80,
+        "padding_bottom": 47,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 35,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 23,
+        "container": "1170",
+        "col": "wide",
+        "layout_style": "1",
+        "block_layout": "slider",
+        "block_mobile_layout": "swipe",
+        "block_title": "BLOG ARITCLES",
+        "block_text": "",
+        "block_title_align": "left",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "show_subtitle": false,
+        "show_summary": true,
+        "show_author": false,
+        "show_date": false,
+        "show_read_more": true,
+        "text_align": "left",
+        "show_featured_article_absolute": false,
+        "show_background_overlay": true,
+        "background_overlay": "#000000",
+        "background_color": "",
+        "text_color": "#565555",
+        "title_color": "#000000",
+        "title_font": "font_1",
+        "title_font_size": 30,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "halo_image_gallery_W7wrnd": {
+      "type": "halo-image-gallery",
+      "blocks": {
+        "image_9rfQyz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_17_1.jpg",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "image_9WNNXH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_17_2.jpg",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "image_qnDBDJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_17_3.jpg",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        },
+        "image_rWjG3t": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Image_Gallery_-_Home_17_4.jpg",
+            "btn_text": "Shop This Look",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_9rfQyz",
+        "image_9WNNXH",
+        "image_qnDBDJ",
+        "image_rWjG3t"
+      ],
+      "settings": {
+        "show_image_gallery": true,
+        "container": "full",
+        "padding_top": 20,
+        "padding_bottom": 77,
+        "padding_top_tablet": 15,
+        "padding_bottom_tablet": 57,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 37,
+        "block_title": "#Style Gallery",
+        "block_text": "The gallery suggests elegance and trendiness",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "block_mobile_layout": "swipe",
+        "col": "no-distance",
+        "col_border": 2,
+        "block_action": "popup",
+        "block_btn": "2",
+        "block_view_btn": "1",
+        "block_view_btn_text": "",
+        "block_view_btn_link": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    }
+  },
+  "order": [
+    "666a0ea5-3ed3-46bd-90cd-0fcfe3ff243c",
+    "halo_product_block_4_Nx6U49",
+    "halo_fixed_banner_2_Q7XCRH",
+    "halo_featured_collection_4_fcykta",
+    "halo_product_block_4_U8Ybcw",
+    "halo_fixed_banner_2_RAVYTg",
+    "halo_featured_brand_3_RnbQex",
+    "halo_featured_article_xfNhJt",
+    "halo_image_gallery_W7wrnd"
+  ]
+}

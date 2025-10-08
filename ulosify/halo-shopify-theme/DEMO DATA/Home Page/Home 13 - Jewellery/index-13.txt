@@ -1,0 +1,669 @@
+{
+  "sections": {
+    "1657503745b5334fe1": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "16575037446f7d3e1f-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Rectangle_41.jpg",
+            "title": "Jewelry That Connected Your",
+            "subtitle": "",
+            "text": "Li Europan lingues es membres del sam familie. Lor separat existentie es un myth. Por scientie, musica, sport etc, litot Europa usa li sam vocabular.",
+            "btn": "5",
+            "btn_text": "Shop now",
+            "link": "",
+            "position": "left",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 36,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "300",
+            "text_text_transform": "none"
+          }
+        },
+        "c30351f2-dc3b-4183-a637-23ae3e3faef0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-slideshow-home-13-2.jpg",
+            "title": "Birthday Collections",
+            "subtitle": "",
+            "text": "Li Europan lingues es membres del sam familie. Lor separat existentie es un myth. Por scientie, musica, sport etc, litot Europa usa li sam vocabular.",
+            "btn": "5",
+            "btn_text": "Shop now",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": true,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 36,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "300",
+            "text_text_transform": "none"
+          }
+        },
+        "e4eb2bf5-8358-4141-8266-cca3d85caa40": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-slideshow-home-13-3_0da02e97-ac7d-48f5-b076-bc12440b0c47.jpg",
+            "title": "Summer Essentials",
+            "subtitle": "",
+            "text": "Li Europan lingues es membres del sam familie. Lor separat existentie es un myth. Por scientie, musica, sport etc, litot Europa usa li sam vocabular.",
+            "btn": "5",
+            "btn_text": "Shop now",
+            "link": "",
+            "position": "left",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 36,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "300",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16575037446f7d3e1f-0",
+        "c30351f2-dc3b-4183-a637-23ae3e3faef0",
+        "e4eb2bf5-8358-4141-8266-cca3d85caa40"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": false,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "",
+        "block_dots_color": "rgba(0,0,0,0)",
+        "block_dots_border": "rgba(0,0,0,0)",
+        "block_arrows": true,
+        "block_arrows_bg": "rgba(255, 255, 255, 0)",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "1"
+      }
+    },
+    "16588187061a7e0177": {
+      "type": "halo-product-block-6",
+      "settings": {
+        "display_product_block": true,
+        "style": "2",
+        "container": "1770",
+        "padding_top": 77,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "NEW ARRIVALS",
+        "block_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-13-new-arrivals",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "show_view_all": true,
+        "view_all_text": "View All",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "165767959077082044": {
+      "type": "halo-fixed-banner-10",
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "1770",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50,
+        "transparent_button": false,
+        "block_bg": "#FFFFFF",
+        "show_block_bg_img": true,
+        "block_bg_img": "shopify:\/\/shop_images\/fixed-10-img1.png",
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "fixed",
+        "block_bg_size": "cover",
+        "image_1": "shopify:\/\/shop_images\/fixed-10-img3_a96ceead-e794-47f4-bf30-062df84262c4.png",
+        "image_ratio_1": "portrait",
+        "portrait_ratio_1": 122,
+        "title_1": "",
+        "text_1": "",
+        "btn_1": "1",
+        "btn_text_1": "",
+        "btn_url_1": "",
+        "column_reverse_1": false,
+        "image_2": "shopify:\/\/shop_images\/fixed-10-img2.png",
+        "image_ratio_2": "portrait",
+        "portrait_ratio_2": 96,
+        "title_2": "JOY. POWER. POSSIBILITY.",
+        "text_2": "Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus.",
+        "btn_2": "4",
+        "btn_text_2": "EXPLORE MORE",
+        "btn_url_2": "",
+        "column_reverse_2": true,
+        "text_align": "center",
+        "color_title": "#000000",
+        "color_text": "#000000",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "165753131722f582db": {
+      "type": "halo-featured-collection-3",
+      "blocks": {
+        "1657531317cc56ba09-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/new-collections-1_20f4f956-4857-435e-a2e6-d9de6ccb553d.png",
+            "title": "",
+            "text": "Bracelets"
+          }
+        },
+        "1657531317cc56ba09-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/new-collections-2_6fdbe292-3076-463d-a65f-bb9d53fb8501.png",
+            "title": "",
+            "text": "Rings"
+          }
+        },
+        "1657531317cc56ba09-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/new-collections-3_eec71de2-2d26-42de-ac7f-19145be93fce.png",
+            "title": "",
+            "text": "Earrings"
+          }
+        },
+        "047af014-ad5c-402a-848f-75aae2b2b048": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/new-collections-4_2cf67943-46d2-4492-95b3-8729ac785934.png",
+            "title": "",
+            "text": "Godlen rings"
+          }
+        },
+        "eedee97f-b9c3-45cc-b0d1-4a4a29329f85": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/new-collections-1_a9bac61b-c759-4ee4-b586-849bd8c62729.png",
+            "title": "",
+            "text": "bracelets"
+          }
+        }
+      },
+      "block_order": [
+        "1657531317cc56ba09-0",
+        "1657531317cc56ba09-1",
+        "1657531317cc56ba09-2",
+        "047af014-ad5c-402a-848f-75aae2b2b048",
+        "eedee97f-b9c3-45cc-b0d1-4a4a29329f85"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "container": "1570",
+        "padding_top": 55,
+        "padding_bottom": 60,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 45,
+        "padding_bottom_mobile": 50,
+        "block_title": "NEW COLLECTIONS",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "narrow",
+        "btn_footer": "3",
+        "button_title": "View all collections",
+        "button_link": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "1",
+        "show_featured_collection_style": true,
+        "align": "center",
+        "background_color": "#f4f4f4",
+        "text_color": "#202020",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 30,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "400",
+        "title_text_transform": "none",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "uppercase",
+        "image_ratio": "adapt",
+        "portrait_ratio": 112
+      }
+    },
+    "165784836040d0bbc0": {
+      "type": "halo-collage-2",
+      "blocks": {
+        "16578483601ff769aa-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/fixed-11-img2.png",
+            "image_ratio": "portrait",
+            "portrait_ratio": 45,
+            "title": "Hightest Quality",
+            "desc": "Por scientie, musica, sport etc, litot Europa usa li sam vocabular. Li lingues differe solmen in li grammatica, li pronunciation e li plu commun vocabules. At solmen va esser necessi far uniform grammatica, pronunciation e plu sommun paroles.",
+            "text_align": "center",
+            "color_title": "#000000",
+            "color_text": "#101010",
+            "title_font": "font_2",
+            "title_font_size": 40,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "439b29e7-ed09-4678-960f-ca6a33aa5891": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sabrianna-X0nNHAR-WzM-unsplash.jpg",
+            "image_ratio": "portrait",
+            "portrait_ratio": 45,
+            "title": "Fairest Price",
+            "desc": "Por scientie, musica, sport etc, litot Europa usa li sam vocabular. Li lingues differe solmen in li grammatica, li pronunciation e li plu commun vocabules. At solmen va esser necessi far uniform grammatica, pronunciation e plu sommun paroles.",
+            "text_align": "center",
+            "color_title": "#000000",
+            "color_text": "#101010",
+            "title_font": "font_2",
+            "title_font_size": 40,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "d5314b3c-cef5-4418-912d-7a755dfde795": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sabrianna-4NhfJ-t23Lo-unsplash.jpg",
+            "image_ratio": "portrait",
+            "portrait_ratio": 45,
+            "title": "Clearest Conscience",
+            "desc": "Por scientie, musica, sport etc, litot Europa usa li sam vocabular. Li lingues differe solmen in li grammatica, li pronunciation e li plu commun vocabules. At solmen va esser necessi far uniform grammatica, pronunciation e plu sommun paroles.",
+            "text_align": "center",
+            "color_title": "#000000",
+            "color_text": "#101010",
+            "title_font": "font_2",
+            "title_font_size": 40,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "16578483601ff769aa-0",
+        "439b29e7-ed09-4678-960f-ca6a33aa5891",
+        "d5314b3c-cef5-4418-912d-7a755dfde795"
+      ],
+      "settings": {
+        "show_collage": true,
+        "container": "full",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50,
+        "image": "shopify:\/\/shop_images\/fixed-11-img1.png",
+        "image_ratio": "adapt",
+        "portrait_ratio": 112,
+        "bg_content": "#f4f4f4"
+      }
+    },
+    "1658809066a87d0d45": {
+      "type": "halo-product-block-6",
+      "settings": {
+        "display_product_block": true,
+        "style": "2",
+        "container": "1770",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "EDITOR’S PICK",
+        "block_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore",
+        "block_title_align": "left",
+        "col": "wide",
+        "block_collection": "home-13-editors-pick",
+        "block_limit": 10,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "show_view_all": true,
+        "view_all_text": "View All",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    },
+    "1657600018db47330f": {
+      "type": "halo-fixed-banner-9",
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "1770",
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "left",
+        "col": "wide",
+        "align": "center",
+        "image_1": "shopify:\/\/shop_images\/fixed-banner-1.png",
+        "title_1": "REIMAGE",
+        "link_text_1": "Discover collection",
+        "link_1": "",
+        "image_2": "shopify:\/\/shop_images\/young-blonde-woman-pearl-necklace-white-v-neck-top-smiles-widely-with-closed-eyes-takes-selfie-outside.png",
+        "title_2": "KINGTONE PURE",
+        "link_text_2": "Discover collection",
+        "link_2": "",
+        "image_3": "shopify:\/\/shop_images\/joeyy-lee-s8SJ8pmxPDA-unsplash.png",
+        "title_3": "COLOI’ DE ROTI",
+        "link_text_3": "Discover collection",
+        "link_3": "",
+        "image_4": "shopify:\/\/shop_images\/fixed-banner-2.png",
+        "title_4": "XANTHOUS",
+        "link_text_4": "Discover collection",
+        "link_4": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "1657507780e050f898": {
+      "type": "halo-testimonial-4",
+      "blocks": {
+        "165750778065af94cb-0": {
+          "type": "image",
+          "settings": {
+            "text_align": "center",
+            "color_content": "#ffffff",
+            "slide_title": "our customers say",
+            "range_star": 5,
+            "slide_content_block": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.",
+            "slide_content_name": "- Lauren Ferion -",
+            "title_font": "font_2",
+            "title_font_size": 40,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 18,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "1f2bf6a9-712e-4ebc-92bf-abe9f0afbc97": {
+          "type": "image",
+          "settings": {
+            "text_align": "center",
+            "color_content": "#ffffff",
+            "slide_title": "our customers say",
+            "range_star": 5,
+            "slide_content_block": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+            "slide_content_name": "- John -",
+            "title_font": "font_2",
+            "title_font_size": 40,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 18,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "165750778065af94cb-0",
+        "1f2bf6a9-712e-4ebc-92bf-abe9f0afbc97"
+      ],
+      "settings": {
+        "show_testimonial": true,
+        "padding_top": 35,
+        "padding_bottom": 87,
+        "padding_top_tablet": 35,
+        "padding_bottom_tablet": 67,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 57,
+        "image": "shopify:\/\/shop_images\/image-testimonial-4.png",
+        "bg_content": "#c38961",
+        "opacity_bg": false,
+        "block_layout": "left",
+        "padding_textSlide": "63px 43px 92px"
+      }
+    },
+    "1657523638c4fec6a3": {
+      "type": "halo-instagram",
+      "blocks": {
+        "1657523637b15a3176-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/aramudi-4F2BPSWSvkU-unsplash.png",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1657523637b15a3176-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/kate-hliznitsova-ceSCZzjTReg-unsplash.png",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1657523637b15a3176-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pablo-escobar-lwn6NgdCyNw-unsplash.png",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1657523637b15a3176-3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/joeyy-lee-Os4R4VT2FLo-unsplash.png",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "bfe4d893-e0d8-4da5-a28b-c9293a115d56": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/kate-hliznitsova-ceSCZzjTReg-unsplash.png",
+            "btn_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1657523637b15a3176-0",
+        "1657523637b15a3176-1",
+        "1657523637b15a3176-2",
+        "1657523637b15a3176-3",
+        "bfe4d893-e0d8-4da5-a28b-c9293a115d56"
+      ],
+      "settings": {
+        "show_instagram": true,
+        "background_color": "",
+        "type": "image_gallery",
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 75,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 55,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 45,
+        "style": "1",
+        "block_title": "#Jewel Gallery",
+        "block_icon": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "no-distance",
+        "block_app": "",
+        "block_action": "popup",
+        "block_btn": "4",
+        "block_view_btn": "5",
+        "block_view_btn_text": "",
+        "block_view_btn_link": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true
+      }
+    }
+  },
+  "order": [
+    "1657503745b5334fe1",
+    "16588187061a7e0177",
+    "165767959077082044",
+    "165753131722f582db",
+    "165784836040d0bbc0",
+    "1658809066a87d0d45",
+    "1657600018db47330f",
+    "1657507780e050f898",
+    "1657523638c4fec6a3"
+  ]
+}

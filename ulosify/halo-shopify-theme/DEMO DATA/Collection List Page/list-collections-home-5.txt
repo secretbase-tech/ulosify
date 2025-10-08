@@ -1,0 +1,165 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-1_35223824-1da6-41c4-b2c7-601b6a57ef10.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "restroom",
+            "block_title": "Back to the Basic",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-2_804536f5-7877-407a-b8d4-e30e7b827baa.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "living room",
+            "block_title": "The Indohine",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banner-3_5e223d17-5e96-46e1-96cf-dfc770853dc7.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "living room",
+            "block_title": "Cozy Living",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "9344b705-95a2-4905-9198-f17a8c607b33": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banner-4_04bdb007-713c-45c5-8050-297426b840c1.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "dining room",
+            "block_title": "Woody & Basically",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-5_1c5083d9-e36e-4520-a370-971c833ce3a5.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "bed room",
+            "block_title": "A Place to Relax",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/banner-6_0ffd92f7-a4c3-4a06-85fb-3223a68e1473.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "restroom",
+            "block_title": "The Imperial Standard",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banner-7_0492afaf-b0ed-4aea-9ed3-c13b1a0db36b.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "dining room",
+            "block_title": "Fancies & Cozies Dining",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "808eb38c-75f3-490b-ac13-086dc2c4a002": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-8_63427c78-a298-455b-be2d-b01501a8b981.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "living room",
+            "block_title": "Majestic Feels",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        },
+        "11c1d052-b512-4b75-86e2-fc099d9468e3": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banner-10_00ce0e09-24a9-44cf-bd4f-b36a67ea6df4.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "music room",
+            "block_title": "The Indohine",
+            "link_title": "view this collection",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e",
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5",
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f",
+        "9344b705-95a2-4905-9198-f17a8c607b33",
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82",
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13",
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff",
+        "808eb38c-75f3-490b-ac13-086dc2c4a002",
+        "11c1d052-b512-4b75-86e2-fc099d9468e3"
+      ],
+      "settings": {
+        "colors_bg": "",
+        "layout": "grid",
+        "show_breadcrumb": false,
+        "breadcrumb_alignment": "left",
+        "show_page_title": true,
+        "page_title_alignment": "center",
+        "container": "1570",
+        "padding_top": 70,
+        "padding_bottom": 100,
+        "padding_top_tablet": 50,
+        "padding_bottom_tablet": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 70,
+        "type": "custom",
+        "item_per_row": "3",
+        "masonry_col": "wide",
+        "grid_style": "2",
+        "sort": "alphabetical",
+        "grid_col": "expand",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "content_style": "2",
+        "show_collection_title": false,
+        "show_collection_product_count": false,
+        "align": "left",
+        "bg_color": "rgba(0,0,0,0)",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 26,
+        "title_font_weight": "700",
+        "title_text_transform": "capitalize"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

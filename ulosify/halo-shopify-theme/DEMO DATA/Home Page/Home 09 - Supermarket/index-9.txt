@@ -1,0 +1,1969 @@
+{
+  "sections": {
+    "1629467810f31f52e5": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "1629467810f31f52e5-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-1_e53527f1-4e4e-4466-87fd-026d92f09ad2.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/LARGE_BANNER.png",
+            "enable_parallax": false,
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "https:\/\/demo-default.myshopify.com\/pages\/new-arrivals",
+            "position": "left",
+            "align": "left",
+            "show_video": false,
+            "video_style": "1",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "1629467810f31f52e5-0"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_section": 20,
+        "show_hoverImage": false
+      }
+    },
+    "16492112927e1c358a": {
+      "type": "halo-slideshow-with-banner",
+      "blocks": {
+        "1649211292f4473d88-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/slide-show-1.png",
+            "mobile_image": "shopify:\/\/shop_images\/banner-2_d691abbc-58e7-4604-9b3f-93c370055bfe.png",
+            "sub_image": "shopify:\/\/shop_images\/sub-image_f071ba90-3721-4595-be4a-e85035fac781.png",
+            "title": "Best price on phones",
+            "text": "Blast with lighting speed and fast deals.",
+            "btn_text": "ePhone 14",
+            "link": "shopify:\/\/collections\/all",
+            "btn_text_2": "Sunshine Galaxy S",
+            "link_2": "shopify:\/\/collections\/all",
+            "btn_text_3": "Ciao M911",
+            "link_3": "shopify:\/\/collections\/all",
+            "btn_text_4": "Razor Flip 4",
+            "link_4": "shopify:\/\/collections\/all",
+            "position": "left",
+            "alignment": "left",
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffae00",
+            "btn_back_color": "#0000a4",
+            "btn_color": "#ffffff",
+            "btn_border_color": "#0000ff",
+            "btn_box_shadow": "none",
+            "title_font": "font_1",
+            "title_font_size": 70,
+            "title_mobile_font_size": 40,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 26,
+            "text_font_weight": "300",
+            "text_text_transform": "none"
+          }
+        },
+        "cf367aee-b49d-4cee-9c89-21a58c403e17": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/slide-show-2.png",
+            "mobile_image": "shopify:\/\/shop_images\/BANNER_2.png",
+            "title": "",
+            "text": "",
+            "btn_text": "",
+            "link": "",
+            "btn_text_2": "",
+            "link_2": "",
+            "btn_text_3": "",
+            "link_3": "",
+            "btn_text_4": "",
+            "link_4": "",
+            "position": "left",
+            "alignment": "left",
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "btn_back_color": "",
+            "btn_color": "#ffffff",
+            "btn_border_color": "#0000ff",
+            "btn_box_shadow": "none",
+            "title_font": "font_1",
+            "title_font_size": 70,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "600",
+            "title_text_transform": "none",
+            "text_font_size": 26,
+            "text_font_weight": "300",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "9c1fb6fc-c97e-4f80-88a0-dcb709a4a67b": {
+          "type": "custom_image",
+          "settings": {
+            "custom_image": "shopify:\/\/shop_images\/banner-2_ad1d931b-2d87-4a74-9569-f9be6fd57011.png",
+            "custom_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "264e897b-9b77-4f8a-ae6b-18ca7b2158b3": {
+          "type": "custom_image",
+          "settings": {
+            "custom_image": "shopify:\/\/shop_images\/banner-3_0bbd4215-5723-4459-ae9c-03f1dce8eddb.png",
+            "custom_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "1123cfdb-5756-46ba-830a-aec0ccdba63b": {
+          "type": "custom_image",
+          "settings": {
+            "custom_image": "shopify:\/\/shop_images\/banner-5_ee7e0ebf-5adc-4b8e-8bc0-a17f8502a210.png",
+            "custom_link": "shopify:\/\/collections\/all"
+          }
+        },
+        "94c50977-9d75-4e5f-b5a8-8906e15adf74": {
+          "type": "custom_image",
+          "settings": {
+            "custom_image": "shopify:\/\/shop_images\/banner-4_8b2b2a5e-33f9-499c-9655-2e509624a733.png",
+            "custom_link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "1649211292f4473d88-0",
+        "cf367aee-b49d-4cee-9c89-21a58c403e17",
+        "9c1fb6fc-c97e-4f80-88a0-dcb709a4a67b",
+        "264e897b-9b77-4f8a-ae6b-18ca7b2158b3",
+        "1123cfdb-5756-46ba-830a-aec0ccdba63b",
+        "94c50977-9d75-4e5f-b5a8-8906e15adf74"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "1370",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_top_tablet": 20,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "block_layout": "5",
+        "block_content": "absolute",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "#ffffff",
+        "block_dots_border": "#ffffff",
+        "block_arrows": true,
+        "block_arrows_bg": "#ffffff",
+        "block_arrows_color": "#202020",
+        "block_arrows_border": "#ffffff"
+      }
+    },
+    "164852195347c7f2bf": {
+      "type": "halo-featured-brand-3",
+      "blocks": {
+        "16485219536fa94df0-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-1_f8dc1814-bb34-4b6a-bef3-8c5095cf7f28.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Last Sale. Check it out!"
+          }
+        },
+        "16485219536fa94df0-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-2_480835b8-0d78-4004-bbca-d17efaed4f14.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Online Gorcery. Buy fresh foods."
+          }
+        },
+        "16485219536fa94df0-2": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-3_4c3bb103-338b-4ef1-9b8b-248e2b7aec73.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Half Price Coupon. Claim it now!"
+          }
+        },
+        "16485219536fa94df0-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-4_c8ec442b-b901-4264-bd39-4a2bf156c755.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Online services. Play anything."
+          }
+        },
+        "16485219536fa94df0-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-5_6be2a0fc-bb05-41a1-9cec-658a9a42a452.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "HALO Bingo! Shop & Earn."
+          }
+        },
+        "16485219536fa94df0-5": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-6_522f1e91-ef8a-43ff-a811-246aa213c970.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Free Shipping Worldwide."
+          }
+        },
+        "3e3eb338-b957-4ecc-878a-0bbdc89a3cee": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-7_fa3fb382-d112-4a6f-a772-b04bd587a5d9.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Easy Return within 31 days."
+          }
+        },
+        "89e4fd7a-e021-42e9-b67e-b4347847e06e": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-8_ffd8c8d1-b841-4aa2-8f1e-996632228895.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "title": "",
+            "btn_text": "Track your Shipment now."
+          }
+        }
+      },
+      "block_order": [
+        "16485219536fa94df0-0",
+        "16485219536fa94df0-1",
+        "16485219536fa94df0-2",
+        "16485219536fa94df0-3",
+        "16485219536fa94df0-4",
+        "16485219536fa94df0-5",
+        "3e3eb338-b957-4ecc-878a-0bbdc89a3cee",
+        "89e4fd7a-e021-42e9-b67e-b4347847e06e"
+      ],
+      "settings": {
+        "show_featured_brand": true,
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "col": "narrow",
+        "style": "2",
+        "block_per_row": "8",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "align": "center",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 26,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "500",
+        "text_text_transform": "none"
+      }
+    },
+    "1649380570ebf53ff3": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "1649380570ab5bd45b-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-8_f2c5bf42-7774-4d9f-a225-b76b442886ef.png",
+            "mobile_image": "shopify:\/\/shop_images\/banner-9_5b89e3ed-3269-4456-9c13-fb4af05448bc.png",
+            "title": "",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "1649380570ab5bd45b-0"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 25,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": false,
+        "block_dots_bg": "",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "1"
+      }
+    },
+    "16498322082b8de74a": {
+      "type": "halo-home-product-tabs-2",
+      "blocks": {
+        "9a8e0de1-e791-459d-acad-bc508b7ec17b": {
+          "type": "tab",
+          "settings": {
+            "title": "Gorcery",
+            "tag": "Gorcery"
+          }
+        },
+        "8e671ccd-865c-47f4-879f-72718c270e8f": {
+          "type": "tab",
+          "settings": {
+            "title": "Electronics",
+            "tag": "Electronics"
+          }
+        },
+        "517e88c3-b89f-4ffb-a154-e8177489ef7e": {
+          "type": "tab",
+          "settings": {
+            "title": "Clothing & Shoes",
+            "tag": "Clothing & Shoes"
+          }
+        }
+      },
+      "block_order": [
+        "9a8e0de1-e791-459d-acad-bc508b7ec17b",
+        "8e671ccd-865c-47f4-879f-72718c270e8f",
+        "517e88c3-b89f-4ffb-a154-e8177489ef7e"
+      ],
+      "settings": {
+        "show_product_tabs_block": true,
+        "container": "1370",
+        "padding_top": 22,
+        "padding_bottom": 18,
+        "padding_top_tablet": 22,
+        "padding_bottom_tablet": 18,
+        "padding_top_mobile": 22,
+        "padding_bottom_mobile": 18,
+        "block_title": "Hot Deals",
+        "block_text": "",
+        "block_title_align": "left",
+        "col": "narrow",
+        "block_collection": "home-9-hot-deals",
+        "block_limit": 10,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "title_tab_font_size": 16,
+        "title_tab_font_weight": "500",
+        "title_tab_transform": "capitalize",
+        "title_color": "#808080",
+        "title_color_active": "#0000ff",
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "show_countdown": true,
+        "countdown": "Dec 31, 2022 18:00:00",
+        "countdown_text": "Clock is ticking!",
+        "countdown_backg": "#ff0028",
+        "countdown_color": "#808080",
+        "countdown_num_color": "#ffffff"
+      }
+    },
+    "16486033445a54080c": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "164860334467112c0e-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-20.png",
+            "title": "Decorations from $40",
+            "text": "Quis autem vel eum iure reprehenderit qui in ea voluptate.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "164860334467112c0e-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-2_62b61a8f-85c3-4d54-83b2-8155529a35ae.jpg",
+            "title": "Is everything ready?",
+            "text": "Nam libero tempore, cum soluta nobis est eligendi.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "164860334467112c0e-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-22.png",
+            "title": "50% OFF on Kitchen Set",
+            "text": "Temporibus autem quibusdam et aut officiis necessitatibus.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "164860334467112c0e-0",
+        "164860334467112c0e-1",
+        "164860334467112c0e-2"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1370",
+        "padding_top": 24,
+        "padding_bottom": 50,
+        "padding_top_tablet": 24,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 40,
+        "block_title": "Pick for You",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "block_mobile_layout": "swipe",
+        "col": "narrow",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "3",
+        "show_featured_collection_absolute": false,
+        "transparent_button": false,
+        "show_icon_button": true,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 20,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "500",
+        "text_text_transform": "none"
+      }
+    },
+    "16486910466a05e616": {
+      "type": "halo-popular-categories",
+      "blocks": {
+        "1648691046a5742e24-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-33.png",
+            "link": "",
+            "block_title": "Electronics",
+            "link_title": "",
+            "url_title": "shopify:\/\/collections\/all"
+          }
+        },
+        "1648691046a5742e24-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-34.png",
+            "link": "",
+            "block_title": "Clothing & Shoes",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "1648691046a5742e24-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-35.png",
+            "link": "",
+            "block_title": "Auto & Tires",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "1648691046a5742e24-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-36.png",
+            "link": "",
+            "block_title": "Gorcery",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "ab917ce8-2434-4199-913c-654d262ff862": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-37.png",
+            "link": "",
+            "block_title": "Patio & Garden",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "55854b03-193d-4fc7-ad73-5c30c87ba2e0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-38.png",
+            "link": "",
+            "block_title": "Toys & Video Games",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "4ccff90f-60a0-4c3e-88ad-be396f4d8822": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-39.png",
+            "link": "",
+            "block_title": "Baby & Nursery",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "f7357680-c3bf-4fa9-a13d-83ed62faeed2": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-40.png",
+            "link": "",
+            "block_title": "Household Essentials",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "4d63aa98-43da-4bc1-a143-7ec5a560a34a": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-41.png",
+            "link": "",
+            "block_title": "Pet Supplies",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "4c1a50cf-9099-41f1-820c-1a95d1388568": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-42.png",
+            "link": "",
+            "block_title": "Pharmacy",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "63897c2d-82cc-430b-80d0-67e9be7eb6f4": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/banner-43.png",
+            "link": "",
+            "block_title": "Office Supplies",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "beb13307-ab42-4f24-a335-4e818b34161b": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-45.png",
+            "link": "",
+            "block_title": "Sport & Outdoors",
+            "link_title": "",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "1648691046a5742e24-0",
+        "1648691046a5742e24-1",
+        "1648691046a5742e24-2",
+        "1648691046a5742e24-3",
+        "ab917ce8-2434-4199-913c-654d262ff862",
+        "55854b03-193d-4fc7-ad73-5c30c87ba2e0",
+        "4ccff90f-60a0-4c3e-88ad-be396f4d8822",
+        "f7357680-c3bf-4fa9-a13d-83ed62faeed2",
+        "4d63aa98-43da-4bc1-a143-7ec5a560a34a",
+        "4c1a50cf-9099-41f1-820c-1a95d1388568",
+        "63897c2d-82cc-430b-80d0-67e9be7eb6f4",
+        "beb13307-ab42-4f24-a335-4e818b34161b"
+      ],
+      "settings": {
+        "container": "1370",
+        "padding_top": 40,
+        "padding_bottom": 25,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 25,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 25,
+        "block_title": "Popular Categories",
+        "block_text": "",
+        "block_title_align": "left",
+        "grid_style": "1",
+        "grid_col": "narrow",
+        "item_per_row": "6",
+        "block_mobile_layout": "grid",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "show_collection_product_count": false,
+        "align": "center",
+        "bg_color": "#fff8f1",
+        "text_color": "#808080",
+        "title_color": "#202020",
+        "link_color": "#0000ff",
+        "title_font": "font_1",
+        "title_font_size": 16,
+        "title_font_weight": "600",
+        "title_text_transform": "normal"
+      }
+    },
+    "164938194387d90db5": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "",
+        "container": "1370",
+        "padding_top": 44,
+        "padding_bottom": 35,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 40,
+        "block_title": "Grocery",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-grocery",
+        "block_limit": 6,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 115,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": true,
+        "image": "shopify:\/\/shop_images\/banner-2_21582520-af2a-4433-8aa6-5b2d8187e2cf.png",
+        "mobile_image": "shopify:\/\/shop_images\/banner-2-mobile_f284e6c3-fa47-4efa-a8ea-58adbc58199b.png",
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1649382588e7a272ea": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "",
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 40,
+        "block_title": "Groceries under $10",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-groceries-under-10",
+        "block_limit": 6,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": false,
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1648538795451340fe": {
+      "type": "halo-custom-banner",
+      "blocks": {
+        "16485387955d4d775c-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-15_8af53763-47f0-49bb-b194-24ddf65959e8.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        },
+        "16485387955d4d775c-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-16_e06957aa-04ff-46d5-a433-1965e45bdb82.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        },
+        "be074a5d-0e8d-435c-94d0-37ee9a9c8633": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-17_8eadc266-b3b0-494f-a9fb-e3523d03914a.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "16485387955d4d775c-0",
+        "16485387955d4d775c-1",
+        "be074a5d-0e8d-435c-94d0-37ee9a9c8633"
+      ],
+      "settings": {
+        "show_custom_banner": true,
+        "background_color_section": "",
+        "padding_top": 0,
+        "padding_bottom": 19,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20,
+        "container": "1370",
+        "column": "3",
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_mobile_layout": "swipe",
+        "style": "1",
+        "col": "narrow",
+        "show_custom_banner_style": true,
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 30,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase",
+        "show_hoverImage_1": false,
+        "show_hoverImage_2": true
+      }
+    },
+    "1648716339dbab2e44": {
+      "type": "halo-popular-categories",
+      "blocks": {
+        "16487163386a8a006b-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-47.png",
+            "link": "",
+            "block_title": "Fresh Produce",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "16487163386a8a006b-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-46.png",
+            "link": "",
+            "block_title": "Meat & Seafood",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "16487163386a8a006b-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-48.png",
+            "link": "",
+            "block_title": "Bread & Bakery",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "16487163386a8a006b-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessories",
+            "image": "shopify:\/\/shop_images\/banner-49.png",
+            "link": "",
+            "block_title": "Dairy & Eggs",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "440756e3-3745-459c-8a84-d4bce97da543": {
+          "type": "collection",
+          "settings": {
+            "collection": "best-in-lingeries-home-6",
+            "image": "shopify:\/\/shop_images\/banner-50.png",
+            "link": "",
+            "block_title": "Snack & Candy",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "ec226138-e49d-4643-bd97-85453668fdd0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-51.png",
+            "link": "",
+            "block_title": "Beverages",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "8d3c7142-1572-4d23-af34-8834b2fa58ed": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-52.png",
+            "link": "",
+            "block_title": "Organic Foods",
+            "link_title": "Shop now",
+            "url_title": ""
+          }
+        },
+        "f383aa52-a453-46fd-8e31-eb0ce4ca51c4": {
+          "type": "collection",
+          "settings": {
+            "collection": "lingeries-home-7",
+            "image": "shopify:\/\/shop_images\/banner-53.png",
+            "link": "",
+            "block_title": "Gifts & Flowers",
+            "link_title": "Shop Now",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "16487163386a8a006b-0",
+        "16487163386a8a006b-1",
+        "16487163386a8a006b-2",
+        "16487163386a8a006b-3",
+        "440756e3-3745-459c-8a84-d4bce97da543",
+        "ec226138-e49d-4643-bd97-85453668fdd0",
+        "8d3c7142-1572-4d23-af34-8834b2fa58ed",
+        "f383aa52-a453-46fd-8e31-eb0ce4ca51c4"
+      ],
+      "settings": {
+        "container": "1370",
+        "padding_top": 22,
+        "padding_bottom": 20,
+        "padding_top_tablet": 22,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 22,
+        "padding_bottom_mobile": 20,
+        "block_title": "Most searches in Grocery",
+        "block_text": "",
+        "block_title_align": "left",
+        "grid_style": "2",
+        "grid_col": "narrow",
+        "item_per_row": "4",
+        "block_mobile_layout": "grid",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "show_collection_product_count": true,
+        "align": "left",
+        "bg_color": "#FFFFFF",
+        "text_color": "#808080",
+        "title_color": "#000000",
+        "link_color": "#0000ff",
+        "title_font": "font_1",
+        "title_font_size": 17,
+        "title_font_weight": "600",
+        "title_text_transform": "none"
+      }
+    },
+    "164938383984ba714c": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "#fff2f4",
+        "container": "1370",
+        "padding_top": 42,
+        "padding_bottom": 42,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 44,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 40,
+        "block_title": "Clothing & Shoes",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-clothing-and-shoes",
+        "block_limit": 6,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": true,
+        "image": "shopify:\/\/shop_images\/banner-1_1e5ea38d-50ad-498f-961a-398f53ffb1f0.png",
+        "mobile_image": "shopify:\/\/shop_images\/banner-1-mobile_07b07714-bbcd-4a2e-95aa-a63571d62e1f.png",
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "16493845720edad7b6": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "#fff2f4",
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 21,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 30,
+        "block_title": "Most popular in Clothing",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-most-popular-in-clothing",
+        "block_limit": 6,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": false,
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "16485302112c9bd314": {
+      "type": "halo-custom-banner",
+      "blocks": {
+        "1648530211431acca8-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-10_8eb1454c-673f-47aa-92e7-f1f5dc30e45a.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        },
+        "1648530211431acca8-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-11_53212e0c-fcc0-4fd9-93bb-646fb85d02a9.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1648530211431acca8-0",
+        "1648530211431acca8-1"
+      ],
+      "settings": {
+        "show_custom_banner": true,
+        "background_color_section": "#fff2f4",
+        "padding_top": 28,
+        "padding_bottom": 28,
+        "padding_top_tablet": 28,
+        "padding_bottom_tablet": 28,
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 28,
+        "container": "1370",
+        "column": "2",
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_mobile_layout": "grid",
+        "style": "1",
+        "col": "narrow",
+        "show_custom_banner_style": true,
+        "transparent_button": false,
+        "background_color": "#fff2f4",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 30,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase",
+        "show_hoverImage_1": false,
+        "show_hoverImage_2": true
+      }
+    },
+    "16493852940a0939b5": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "#fff2f4",
+        "container": "1370",
+        "padding_top": 14,
+        "padding_bottom": 50,
+        "padding_top_tablet": 14,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 14,
+        "padding_bottom_mobile": 40,
+        "block_title": "Most popular in Shoes",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-most-popular-in-shoes",
+        "block_limit": 10,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": false,
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1649385746ac2e94db": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "",
+        "container": "1370",
+        "padding_top": 42,
+        "padding_bottom": 42,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 40,
+        "block_title": "Electronics",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-new-arrives-in-electronics",
+        "block_limit": 10,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": true,
+        "image": "shopify:\/\/shop_images\/banner-3_9fa3af97-a033-4568-8b8a-018bea9de5a1.png",
+        "mobile_image": "shopify:\/\/shop_images\/banner-3-mobile_e7d1de4d-bc48-469d-83e3-6a91de897da0.png",
+        "link": "shopify:\/\/collections\/all",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1649386132f067af8f": {
+      "type": "halo-product-block-3",
+      "settings": {
+        "display_product_block": true,
+        "background_color": "",
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 25,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 30,
+        "block_title": "New arrives in Electronics",
+        "block_text": "",
+        "block_icon_title": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_collection": "home-9-most-popular-in-shoes-1",
+        "block_limit": 6,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": false,
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1649898966276388cf": {
+      "type": "halo-custom-banner",
+      "blocks": {
+        "16498989667d0584e1-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-12_cfff9b6f-f669-4df3-852b-9ebfc3ca4d1c.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        },
+        "16498989667d0584e1-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-59_1.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "align": "center",
+            "position": "center"
+          }
+        },
+        "c873d244-5eb6-4e8d-bc61-083ee5150ec1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/banner-14_b6d29068-09a4-472f-8125-6b0c4bd9fbb4.png",
+            "title": "",
+            "text": "",
+            "btn": "5",
+            "btn_text": "",
+            "link": "",
+            "align": "center",
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "16498989667d0584e1-0",
+        "16498989667d0584e1-1",
+        "c873d244-5eb6-4e8d-bc61-083ee5150ec1"
+      ],
+      "settings": {
+        "show_custom_banner": true,
+        "background_color_section": "",
+        "padding_top": 25,
+        "padding_bottom": 25,
+        "padding_top_tablet": 25,
+        "padding_bottom_tablet": 25,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "container": "1370",
+        "column": "3",
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_mobile_layout": "swipe",
+        "style": "1",
+        "col": "narrow",
+        "show_custom_banner_style": true,
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 30,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase",
+        "show_hoverImage_1": false,
+        "show_hoverImage_2": true
+      }
+    },
+    "1649386563e6e882f1": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "16493865634d9812b0-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/BANNER_3.png",
+            "mobile_image": "shopify:\/\/shop_images\/Group_4.png",
+            "title": "",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "shopify:\/\/collections\/all",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "16493865634d9812b0-0"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "1370",
+        "padding_top": 23,
+        "padding_bottom": 23,
+        "padding_top_tablet": 23,
+        "padding_bottom_tablet": 23,
+        "padding_top_mobile": 23,
+        "padding_bottom_mobile": 23,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": false,
+        "block_dots_bg": "",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "1"
+      }
+    },
+    "16493869981406729c": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "16493869989f7401b9-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-9-clothing-and-shoes",
+            "image": "shopify:\/\/shop_images\/banner-30.png",
+            "title": "Back to School Super Sale",
+            "text": "Nam libero tempore, cum soluta nobis est eligendi.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "16493869989f7401b9-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-9-hot-deals",
+            "image": "shopify:\/\/shop_images\/banner-31.png",
+            "title": "Fitness Equipments from $40",
+            "text": "Quis autem vel eum iure reprehenderit qui in ea voluptate.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "16493869989f7401b9-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-9-most-popular-in-clothing",
+            "image": "shopify:\/\/shop_images\/banner-32.png",
+            "title": "Buy One Get One on Pets",
+            "text": "Temporibus autem quibusdam et aut officiis necessitatibus.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "16493869989f7401b9-0",
+        "16493869989f7401b9-1",
+        "16493869989f7401b9-2"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1370",
+        "padding_top": 13,
+        "padding_bottom": 50,
+        "padding_top_tablet": 13,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 13,
+        "padding_bottom_mobile": 40,
+        "block_title": "More for You",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "block_mobile_layout": "swipe",
+        "col": "narrow",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "3",
+        "show_featured_collection_absolute": false,
+        "transparent_button": false,
+        "show_icon_button": true,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 20,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "500",
+        "text_text_transform": "none"
+      }
+    },
+    "1649237731d61c80f3": {
+      "type": "halo-product-block-3",
+      "blocks": {
+        "d9f22633-6e5b-45a5-856b-b74f05e37112": {
+          "type": "sub_title_link",
+          "settings": {
+            "sub_title_icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 512 512\" width=\"512px\" height=\"512px\"><path fill=\"#b70422\" d=\"M438.92,242.965L433,142.245c-29.87,0-54.56-28.85-56.321-58.67h-221.36 c-1.76,29.82-26.449,58.67-56.319,58.67l-5.92,100.72c-5.681,61.02,21.27,120.51,70.89,156.48L266,473.425l102.04-73.979 C417.65,363.476,444.599,303.985,438.92,242.965z\"><\/path><path fill=\"#3256c1\" d=\"M271,253.575H120.31c0.15-4.461,0.475-7.54,0.55-8.5l4.71-79.98 c23.311-8.92,42.78-28.96,51.99-53.66H271C271,127.118,271,237.274,271,253.575z\"><\/path><circle cx=\"456\" cy=\"73.575\" r=\"20\" fill=\"#07cc66\"><\/circle><circle cx=\"86\" cy=\"433.575\" r=\"30\" fill=\"#07cc66\"><\/circle><path fill=\"#e9efff\" d=\"M372.4,358.575l0.01,0.01c-6.26,6.7-13.191,12.84-20.731,18.311l-23.009,16.68H203.33 l-23.011-16.68c-7.54-5.471-14.47-11.61-20.73-18.311l0.01-0.01H372.4z\"><\/path><path fill=\"#e9efff\" d=\"M123.29,288.575h285.42c-2.54,12.15-6.621,23.92-12.11,35h-261.2 C129.91,312.495,125.83,300.726,123.29,288.575z\"><\/path><path fill=\"#e9efff\" d=\"M411.69,253.575H271v-0.5v-34.5h138.58l1.559,26.5l0.04,0.47 C411.429,248.225,411.599,250.905,411.69,253.575z\"><\/path><path fill=\"#e9efff\" d=\"M406.429,165.105l1.09,18.47H271v-35h108.71c0,0,0.009,0.01,0.009,0 C387.639,155.725,396.71,161.385,406.429,165.105z\"><\/path><polygon fill=\"#fb2b3a\" points=\"328.67,393.575 266,439.016 203.33,393.575\"><\/polygon><path fill=\"#fb2b3a\" d=\"M135.399,323.575h261.2c-6.28,12.72-14.42,24.54-24.19,35.01l-0.01-0.01H159.6l-0.01,0.01 C149.819,348.115,141.68,336.295,135.399,323.575z\"><\/path><path fill=\"#fb2b3a\" d=\"M411.69,253.575c0.449,11.84-0.591,23.59-2.98,35H123.29c-2.391-11.41-3.431-23.16-2.98-35H271 H411.69z\"><\/path><polygon fill=\"#fb2b3a\" points=\"407.519,183.575 409.58,218.575 271,218.575 271,183.575\"><\/polygon><path fill=\"#fb2b3a\" d=\"M379.71,148.575H271v-37.14h83.44C359.8,125.825,368.65,138.635,379.71,148.575z\"><\/path><polygon fill=\"#e9efff\" points=\"248.25,170.225 222.83,188.695 232.54,218.575 207.12,200.105 181.71,218.575 191.42,188.695 166,170.225 197.42,170.225 207.12,140.355 216.83,170.225\"><\/polygon><circle cx=\"463.5\" cy=\"131.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"463.5\" cy=\"421.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"358.5\" cy=\"461.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"173.5\" cy=\"461.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"138.5\" cy=\"46.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"68.5\" cy=\"351.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><circle cx=\"43.5\" cy=\"156.075\" r=\"7.5\" fill=\"#ffd400\"><\/circle><\/svg>",
+            "link_title": "100% Genuine Products",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "419d1b77-0fce-42e0-8c7b-6259b95e15d8": {
+          "type": "sub_title_link",
+          "settings": {
+            "sub_title_icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 512 512\" width=\"500px\" height=\"500px\"><path fill=\"#f88f19\" d=\"M430.66,423.295c-0.015-0.124-10.734-91.217-10.75-91.35c-4.186,1.307-8.603,1.657-12.916,1.077 c4.316,0.58,8.732,0.229,12.916-1.077l-5.72-48.65L396,128.705c-3.341,0-249.47,0-255,0 c-0.154,1.311-18.061,153.49-18.19,154.59l-5.49,46.7l-10.979,93.3l-5.34,45.41h335L430.66,423.295z M320.86,165.595 c9.207,0,16.76,7.461,16.76,16.75c0,9.26-7.5,16.76-16.76,16.76c-9.25,0-16.75-7.5-16.75-16.76 C304.11,173.095,311.61,165.595,320.86,165.595z M216.13,165.595c9.26,0,16.76,7.5,16.76,16.75c0,9.26-7.5,16.76-16.76,16.76 c-9.25,0-16.75-7.5-16.75-16.76C199.38,172.965,207.033,165.595,216.13,165.595z M130.236,333.285 c0.364,0.009,0.729-0.009,1.093-0.012C130.964,333.276,130.6,333.294,130.236,333.285z M132.458,333.261 c0.252-0.013,0.504-0.046,0.757-0.064C132.962,333.215,132.71,333.248,132.458,333.261z M134.672,333.072 c0.195-0.024,0.389-0.065,0.583-0.094C135.061,333.007,134.867,333.048,134.672,333.072z M136.871,332.72 c0.119-0.023,0.236-0.06,0.354-0.084C137.107,332.66,136.99,332.696,136.871,332.72z M139.045,332.202 c0.016-0.004,0.033-0.011,0.049-0.016C139.078,332.191,139.061,332.198,139.045,332.202z M153.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C153.82,327.885,153.504,327.666,153.193,327.435z M154.335,328.241 c0.377,0.253,0.76,0.496,1.145,0.73C155.095,328.737,154.713,328.494,154.335,328.241z M155.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C162.951,332.479,159.054,331.135,155.506,328.987z M166.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C167.719,333.117,167.339,333.077,166.96,333.025z M168.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C168.979,333.227,168.637,333.207,168.296,333.176z M169.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C170.165,333.279,169.9,333.278,169.636,333.267z M170.98,333.297 c0.175,0,0.35-0.008,0.525-0.011C171.329,333.289,171.154,333.297,170.98,333.297z M172.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C172.521,333.254,172.422,333.264,172.323,333.268z M173.663,333.179 c0.049-0.004,0.099-0.012,0.148-0.017C173.762,333.167,173.713,333.175,173.663,333.179z M186.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C186.601,328.914,186.54,328.957,186.475,328.996z M188.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C189.386,326.989,189.094,327.221,188.796,327.44z M189.915,326.572 c0.367-0.299,0.729-0.608,1.085-0.928C190.644,325.964,190.282,326.273,189.915,326.572z M193.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C193.82,327.885,193.504,327.666,193.193,327.435z M194.335,328.241 c0.377,0.253,0.76,0.496,1.145,0.73C195.095,328.737,194.713,328.494,194.335,328.241z M195.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C202.951,332.479,199.054,331.135,195.506,328.987z M206.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C207.719,333.117,207.339,333.077,206.96,333.025z M208.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C208.979,333.227,208.637,333.207,208.296,333.176z M209.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C210.165,333.279,209.9,333.278,209.636,333.267z M210.98,333.297 c0.175,0,0.35-0.008,0.525-0.011C211.329,333.289,211.154,333.297,210.98,333.297z M212.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C212.521,333.254,212.422,333.264,212.323,333.268z M213.663,333.179 c0.049-0.004,0.099-0.012,0.148-0.017C213.762,333.167,213.713,333.175,213.663,333.179z M226.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C226.601,328.914,226.54,328.957,226.475,328.996z M228.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C229.386,326.989,229.094,327.221,228.796,327.44z M229.915,326.572 c0.367-0.299,0.729-0.608,1.085-0.928C230.644,325.964,230.282,326.273,229.915,326.572z M233.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C233.82,327.885,233.504,327.666,233.193,327.435z M234.335,328.241 c0.377,0.253,0.76,0.496,1.145,0.73C235.095,328.737,234.713,328.494,234.335,328.241z M235.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C242.951,332.479,239.054,331.135,235.506,328.987z M246.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C247.719,333.117,247.339,333.077,246.96,333.025z M248.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C248.979,333.227,248.637,333.207,248.296,333.176z M249.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C250.165,333.279,249.9,333.278,249.636,333.267z M250.98,333.297 c0.175,0,0.35-0.008,0.525-0.011C251.329,333.289,251.154,333.297,250.98,333.297z M252.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C252.521,333.254,252.422,333.264,252.323,333.268z M253.663,333.179 c0.049-0.004,0.099-0.012,0.148-0.017C253.762,333.167,253.713,333.175,253.663,333.179z M266.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C266.601,328.914,266.539,328.957,266.475,328.996z M268.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C269.386,326.989,269.094,327.221,268.796,327.44z M269.914,326.572 c0.367-0.299,0.729-0.608,1.086-0.928C270.644,325.964,270.282,326.273,269.914,326.572z M273.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C273.82,327.885,273.504,327.666,273.193,327.435z M274.335,328.241 c0.377,0.253,0.76,0.496,1.146,0.73C275.095,328.737,274.713,328.494,274.335,328.241z M275.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C282.951,332.479,279.054,331.135,275.506,328.987z M286.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C287.719,333.117,287.339,333.077,286.96,333.025z M288.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C288.979,333.227,288.637,333.207,288.296,333.176z M289.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C290.165,333.279,289.9,333.278,289.636,333.267z M290.979,333.297 c0.175,0,0.35-0.008,0.525-0.011C291.329,333.289,291.154,333.297,290.979,333.297z M292.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C292.521,333.254,292.422,333.264,292.323,333.268z M293.664,333.179 c0.049-0.004,0.099-0.012,0.147-0.017C293.762,333.167,293.713,333.175,293.664,333.179z M306.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C306.601,328.914,306.539,328.957,306.475,328.996z M308.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C309.386,326.989,309.094,327.221,308.796,327.44z M309.914,326.572 c0.367-0.299,0.729-0.608,1.086-0.928C310.644,325.964,310.282,326.273,309.914,326.572z M313.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C313.82,327.885,313.504,327.666,313.193,327.435z M314.335,328.241 c0.377,0.253,0.76,0.496,1.146,0.73C315.095,328.737,314.713,328.494,314.335,328.241z M315.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C322.951,332.479,319.054,331.135,315.506,328.987z M326.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C327.719,333.117,327.339,333.077,326.96,333.025z M328.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C328.979,333.227,328.637,333.207,328.296,333.176z M329.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C330.165,333.279,329.9,333.278,329.636,333.267z M330.979,333.297 c0.175,0,0.35-0.008,0.525-0.011C331.329,333.289,331.154,333.297,330.979,333.297z M332.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C332.521,333.254,332.422,333.264,332.323,333.268z M333.664,333.179 c0.049-0.004,0.099-0.012,0.147-0.017C333.762,333.167,333.713,333.175,333.664,333.179z M346.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C346.601,328.914,346.539,328.957,346.475,328.996z M348.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C349.386,326.989,349.094,327.221,348.796,327.44z M349.914,326.572 c0.367-0.299,0.729-0.608,1.086-0.928C350.644,325.964,350.282,326.273,349.914,326.572z M353.193,327.435 c0.311,0.23,0.627,0.449,0.944,0.666C353.82,327.885,353.504,327.666,353.193,327.435z M354.335,328.241 c0.377,0.253,0.76,0.496,1.146,0.73C355.095,328.737,354.713,328.494,354.335,328.241z M355.506,328.987 c3.547,2.146,7.445,3.492,11.433,4.035C362.951,332.479,359.054,331.135,355.506,328.987z M366.96,333.025 c0.379,0.052,0.759,0.092,1.139,0.128C367.719,333.117,367.339,333.077,366.96,333.025z M368.296,333.176 c0.341,0.031,0.683,0.051,1.025,0.069C368.979,333.227,368.637,333.207,368.296,333.176z M369.636,333.267 c0.264,0.012,0.529,0.013,0.794,0.018C370.165,333.279,369.9,333.278,369.636,333.267z M370.979,333.297 c0.175,0,0.35-0.008,0.525-0.011C371.329,333.289,371.154,333.297,370.979,333.297z M372.323,333.268 c0.099-0.004,0.198-0.014,0.297-0.02C372.521,333.254,372.422,333.264,372.323,333.268z M373.664,333.179 c0.049-0.004,0.099-0.012,0.147-0.017C373.762,333.167,373.713,333.175,373.664,333.179z M386.475,328.996 c0.064-0.039,0.126-0.082,0.189-0.121C386.601,328.914,386.539,328.957,386.475,328.996z M388.796,327.44 c0.298-0.22,0.59-0.451,0.882-0.685C389.386,326.989,389.094,327.221,388.796,327.44z M389.914,326.572 c0.367-0.299,0.729-0.608,1.086-0.928c0.503,0.452,1.017,0.884,1.543,1.296c-0.526-0.412-1.041-0.844-1.543-1.296 C390.644,325.964,390.282,326.273,389.914,326.572z M405.301,332.741c0.461,0.089,0.922,0.179,1.385,0.246 C406.222,332.92,405.762,332.83,405.301,332.741z M393.155,327.388c0.331,0.246,0.658,0.498,0.995,0.728 C393.813,327.886,393.486,327.634,393.155,327.388z M395.179,328.768c0.213,0.133,0.421,0.277,0.637,0.404 C395.6,329.045,395.392,328.9,395.179,328.768z M396.945,329.787c0.197,0.104,0.39,0.221,0.589,0.32 C397.334,330.008,397.142,329.892,396.945,329.787z M398.685,330.641c0.205,0.093,0.406,0.196,0.612,0.283 C399.091,330.837,398.889,330.733,398.685,330.641z M400.383,331.344c0.24,0.091,0.475,0.192,0.717,0.277 C400.859,331.536,400.624,331.435,400.383,331.344z M402.048,331.918c0.297,0.093,0.59,0.195,0.89,0.279 C402.639,332.113,402.345,332.011,402.048,331.918z M403.675,332.377c0.375,0.095,0.749,0.196,1.127,0.275 C404.424,332.573,404.05,332.472,403.675,332.377z M122.849,332.146c-0.457-0.129-0.915-0.25-1.366-0.4 C121.934,331.896,122.392,332.017,122.849,332.146z M129.441,333.234c-0.475-0.025-0.949-0.042-1.423-0.089 C128.492,333.192,128.966,333.21,129.441,333.234z M127.29,333.045c-0.493-0.061-0.986-0.117-1.477-0.203 C126.304,332.928,126.797,332.983,127.29,333.045z M124.972,332.662c-0.447-0.092-0.896-0.175-1.34-0.287 C124.076,332.487,124.525,332.57,124.972,332.662z M121.057,331.585c-0.564-0.198-1.127-0.4-1.682-0.634 C119.93,331.185,120.493,331.387,121.057,331.585z\"><\/path><circle cx=\"451\" cy=\"83.295\" r=\"25\" fill=\"#3aaaff\"><\/circle><circle cx=\"66\" cy=\"253.295\" r=\"30\" fill=\"#3aaaff\"><\/circle><polygon fill=\"#f06000\" points=\"430.66,423.295 436,468.705 101,468.705 106.34,423.295\"><\/polygon><path fill=\"#f06000\" d=\"M414.19,283.295l5.72,48.65c-9.787,3.054-20.855,0.935-28.91-6.301 c-11.403,10.224-28.663,10.184-40,0c-11.403,10.224-28.663,10.184-40,0c-11.403,10.224-28.663,10.184-40,0 c-11.403,10.224-28.663,10.184-40,0c-11.403,10.224-28.663,10.184-40,0c-11.403,10.224-28.663,10.184-40,0 c-9.45,8.474-22.874,9.885-33.68,4.351l5.49-46.7C139.651,283.295,399.633,283.295,414.19,283.295z\"><\/path><circle cx=\"458.5\" cy=\"195.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"458.5\" cy=\"375.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"373.5\" cy=\"65.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"153.5\" cy=\"55.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"78.5\" cy=\"350.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"73.5\" cy=\"130.795\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><path fill=\"#3f4751\" d=\"M332.16,174.99c-2.761,0-5-2.233-5-4.995v-0.01c0-1.021,0.313-2.018,0.896-2.855 c7.922-11.385,12.382-24.736,12.898-38.61c0.027-0.886,0.046-1.805,0.046-2.724c0-39.977-32.524-72.5-72.5-72.5 c-39.977,0-72.5,32.523-72.5,72.5c0,0.919,0.019,1.836,0.047,2.754c0.516,13.858,4.976,27.209,12.895,38.578 c0.584,0.838,0.898,1.836,0.898,2.858c0,2.761-2.239,5.005-5,5.005c-1.787,0-3.355-0.934-4.239-2.343 c-8.932-12.902-13.962-28.027-14.548-43.756c-0.032-1.052-0.053-2.074-0.053-3.096c0-45.491,37.009-82.5,82.5-82.5 c45.491,0,82.5,37.009,82.5,82.5c0,1.021-0.021,2.042-0.052,3.063c-0.588,15.784-5.64,30.943-14.613,43.881 C335.44,174.095,333.904,174.99,332.16,174.99z\"><\/path><path fill=\"none\" d=\"M320.86,165.595c-9.25,0-16.75,7.5-16.75,16.75c0,9.26,7.5,16.76,16.75,16.76 c9.26,0,16.76-7.5,16.76-16.76C337.62,173.056,330.067,165.595,320.86,165.595z\"><\/path><path fill=\"none\" d=\"M216.13,165.595c-9.098,0-16.75,7.37-16.75,16.75c0,9.26,7.5,16.76,16.75,16.76 c9.26,0,16.76-7.5,16.76-16.76C232.89,173.095,225.39,165.595,216.13,165.595z\"><\/path><path fill=\"#f06000\" d=\"M291.963,373.295c-2.761,0-5,2.238-5,5c0,2.762,2.239,5,5,5h133.989 c-0.391-3.317-0.786-6.674-1.177-10H291.963z\"><\/path><path fill=\"#f06000\" d=\"M359.333,243.295c2.761,0,5-2.239,5-5s-2.239-5-5-5H128.693c-0.403,3.427-0.796,6.77-1.176,10 H359.333z\"><\/path><\/svg>",
+            "link_title": "7 days of Free Returning",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "2659ad34-3dc9-45bf-9767-c3edc01ea26b": {
+          "type": "sub_title_link",
+          "settings": {
+            "sub_title_icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 512 512\" width=\"500px\" height=\"500px\"><circle cx=\"415.002\" cy=\"115.5\" r=\"35\" fill=\"#8bf2cf\"><\/circle><circle cx=\"100.002\" cy=\"450.5\" r=\"25\" fill=\"#8bf2cf\"><\/circle><path fill=\"#0082ff\" d=\"M475.992,208.85c0,30.63-7.56,20.85-11.58,37.35c-3.67,15.31,0.77,16.21-11.359,25.29 c-10.67,7.97-10.741,8.04-16.221,20.439c-10.88,24.811-5.89,31.74-6.029,38.46c-0.69,28.28-23.21,37.351-23.21,54.471 c0,34.37,7.35,20.859,7.35,41.58c0,26.399-16.5,37.56-31.53,16.84c-27.029-37.221-26.96-34.311-78.93-19.75 c-10.25,2.89-24.57,1.87-33.849,3.8c-3.071,0.64-5.591,2.84-6.551,5.82c-4.52,13.98,7.11,15.06-12.989,26.22 c-2.29,1.27-5.061,1.53-7.45,0.47c-11.62-5.14-22.831-31.05-49.69-42.2c-30.35-12.62-104.5-42.27-126.81-63.89 c-32.78-31.74-31.12-50.04-31.12-91.13c0-20.93,8.66-28.2,11.99-44.21c14.83-70.75-3.531-39.15,76.23-31.74 c0.45,0.04,0.9,0.09,1.351,0.13c20.58,30.92,57.389,53.03,84.63,90.37c21.24-29.12,48.3-48.97,68.939-70.97h0.011 c24.059,3.81,48.649,10.42,50.18,22.26c-13.871,59.46,35.75-24.89,43.11,22.72c1.159,7.51,10.159,10.77,15.939,5.83 c7.19-6.16,14.07-14.45,18.15-19.82c18.09-23.84,22.66-10.95,34.229-26.89C452.982,193.6,475.992,175.72,475.992,208.85z\"><\/path><circle cx=\"457.502\" cy=\"333\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"447.502\" cy=\"468\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"377.502\" cy=\"183\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"337.502\" cy=\"73\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"317.502\" cy=\"463\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"167.502\" cy=\"448\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"65.002\" cy=\"83\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><circle cx=\"57.502\" cy=\"393\" r=\"7.5\" fill=\"#8bf2cf\"><\/circle><path fill=\"#3aaaff\" d=\"M375.002,330.5h-30v-5c0-2.762-2.239-5-5-5c-2.761,0-5,2.238-5,5v5h-85v-20h65 c2.761,0,5-2.238,5-5s-2.239-5-5-5h-65v-10c0-2.762-2.239-5-5-5c-2.761,0-5,2.238-5,5v10h-125c-2.761,0-5,2.238-5,5 s2.239,5,5,5h125v20h-65c-2.761,0-5,2.238-5,5s2.239,5,5,5h65v50c0,2.762,2.239,5,5,5c2.761,0,5-2.238,5-5v-50h85v30 c0,2.762,2.239,5,5,5c2.761,0,5-2.238,5-5v-30h30c2.761,0,5-2.238,5-5S377.763,330.5,375.002,330.5z\"><\/path><path fill=\"#e63950\" d=\"M210.222,76.77c33.019,0,59.95,26.932,59.95,59.95c0,33.018-26.932,59.95-59.95,59.95 c-33.028,0-59.96-26.932-59.96-59.95C150.262,103.702,177.194,76.77,210.222,76.77z M243.996,136.72 c0-18.598-15.176-33.774-33.773-33.774c-18.608,0-33.774,15.176-33.774,33.774c0,18.608,15.166,33.774,33.774,33.774 C228.82,170.494,243.996,155.328,243.996,136.72z\"><\/path><path fill=\"#ff637b\" d=\"M210.222,36.5c55.35,0,100.22,44.86,100.22,100.22c0,30.27-13.17,51.2-31.27,70.48h-0.011 c-20.64,22-47.699,41.85-68.939,70.97c-39.883-54.67-100.22-76.655-100.22-141.45C110.002,81.36,154.862,36.5,210.222,36.5z M268.923,136.72c0-32.33-26.37-58.7-58.7-58.7c-32.34,0-58.71,26.37-58.71,58.7c0,32.33,26.37,58.7,58.71,58.7 C242.552,195.42,268.923,169.05,268.923,136.72z\"><\/path><\/svg>",
+            "link_title": "Free Domestic Shipping",
+            "link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "d9f22633-6e5b-45a5-856b-b74f05e37112",
+        "419d1b77-0fce-42e0-8c7b-6259b95e15d8",
+        "2659ad34-3dc9-45bf-9767-c3edc01ea26b"
+      ],
+      "settings": {
+        "display_product_block": true,
+        "background_color": "#f0f6ff",
+        "container": "1370",
+        "padding_top": 38,
+        "padding_bottom": 50,
+        "padding_top_tablet": 38,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 38,
+        "padding_bottom_mobile": 45,
+        "block_title": "Deals on your location",
+        "block_text": "",
+        "block_icon_title": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 48 48\" width=\"480px\" height=\"480px\"><path fill=\"#90caf9\" d=\"M39,26c0,8.8-7.2,16-16,16S7,34.8,7,26s7.2-16,16-16S39,17.2,39,26z\"><\/path><path fill=\"#1e88e5\" d=\"M23,43c-5,0-9-7.5-9-17c0-9.5,4-17,9-17s9,7.5,9,17C32,35.5,28,43,23,43z M23,11c-3.8,0-7,6.9-7,15 s3.2,15,7,15c3.8,0,7-6.9,7-15S26.8,11,23,11z\"><\/path><path fill=\"#1e88e5\" d=\"M36.3 19H9.7c-.6 0-1-.4-1-1s.4-1 1-1h26.7c.6 0 1 .4 1 1S36.9 19 36.3 19zM36.3 35H9.7c-.6 0-1-.4-1-1s.4-1 1-1h26.7c.6 0 1 .4 1 1S36.9 35 36.3 35zM7 25H39V27H7z\"><\/path><path fill=\"#1e88e5\" d=\"M22 10H24V42H22z\"><\/path><path fill=\"#1e88e5\" d=\"M37.8,20.1c-1.5,2.3-2.8,4.1-2.8,4.1s-7-9.2-7-13.1c0-0.1,0-0.2,0-0.2c-1.3-0.4-2.6-0.7-4-0.8 c0,0.3-0.1,0.7-0.1,1c0,4.7,5.5,12.4,7.8,15.5l3.2,4.2l3.2-4.2c0.2-0.3,0.5-0.7,0.8-1.1C38.9,23.6,38.5,21.7,37.8,20.1z\"><\/path><path fill=\"#1e88e5\" d=\"M35,14C35,14,35,14,35,14c-1.5,0-2.7-1-3-2.3C29.4,10,26.3,9,23,9C13.6,9,6,16.6,6,26 c0,9.4,7.6,17,17,17s17-7.6,17-17C40,21.3,38.1,17.1,35,14z M23,41c-8.3,0-15-6.7-15-15s6.7-15,15-15s15,6.7,15,15S31.3,41,23,41z\"><\/path><path fill=\"#ff3d00\" d=\"M35,4.1c-3.9,0-7,3.1-7,7c0,3.9,7,13,7,13s7-9.1,7-13S38.9,4.1,35,4.1z M35,14c-1.7,0-3-1.3-3-3 s1.3-3,3-3s3,1.3,3,3S36.7,14,35,14z\"><\/path><\/svg>",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "col": "narrow",
+        "block_collection": "home-9-deals-on-your-location",
+        "block_limit": 20,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "5",
+        "block_infinite_scroll": true,
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "enable_banner": false,
+        "link": "",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 134,
+        "banner_position": "left"
+      }
+    },
+    "1648778889bf4dd700": {
+      "type": "halo-banner-with-custom-link-2",
+      "blocks": {
+        "1648778889c047c2c9-0": {
+          "type": "link",
+          "settings": {
+            "link_text": "Baseball",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "1648778889c047c2c9-1": {
+          "type": "link",
+          "settings": {
+            "link_text": "Basketball",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "1648778889c047c2c9-2": {
+          "type": "link",
+          "settings": {
+            "link_text": "Bowling",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "898f04aa-09ea-4677-b616-9fda6ac89b32": {
+          "type": "link",
+          "settings": {
+            "link_text": "Ice Hockey",
+            "link": "shopify:\/\/collections\/all"
+          }
+        },
+        "1d876807-50fb-4afa-9519-e787e0691ce5": {
+          "type": "link",
+          "settings": {
+            "link_text": "Volleyball",
+            "link": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "1648778889c047c2c9-0",
+        "1648778889c047c2c9-1",
+        "1648778889c047c2c9-2",
+        "898f04aa-09ea-4677-b616-9fda6ac89b32",
+        "1d876807-50fb-4afa-9519-e787e0691ce5"
+      ],
+      "settings": {
+        "show_banner_with_custom_link": true,
+        "background_color": "#0000a4",
+        "padding_top": 50,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 0,
+        "container": "1370",
+        "style": "2",
+        "image": "shopify:\/\/shop_images\/banner-54.png",
+        "mobile_image": "shopify:\/\/shop_images\/banner-55_47585f25-b74e-449b-94ab-3bf96310deda.png",
+        "subtitle": "",
+        "title": "Best in Sports & Outdoor",
+        "description": "Browse. Buy. Experience.",
+        "label": "",
+        "link_title": "",
+        "link": "",
+        "banner_position": "right",
+        "alignment": "left",
+        "title_font": "font_2",
+        "title_font_size": 56,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "sub_title_font": "font_2",
+        "sub_title_font_size": 24,
+        "sub_title_font_weight": "400",
+        "sub_title_text_transform": "uppercase",
+        "title_color": "#ffae00",
+        "text_color": "#ffffff",
+        "btn_bg": "",
+        "btn_color": "#ffffff",
+        "btn_border_color": "#0000ff",
+        "btn_box_shadow": "none"
+      }
+    },
+    "164862400553606638": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "1648624004c2bc5929-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-26.png",
+            "title": "9.9 MEGA SALE with up to 90% OFF",
+            "text": "Nam libero tempore, cum soluta nobis est eligendi.",
+            "btn": "1",
+            "btn_text": "Learn more"
+          }
+        },
+        "1648624004c2bc5929-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-27.png",
+            "title": "Halloween Sale Event staring tomorrow",
+            "text": "Nam libero tempore, cum soluta nobis est eligendi.",
+            "btn": "1",
+            "btn_text": "Take part in"
+          }
+        }
+      },
+      "block_order": [
+        "1648624004c2bc5929-0",
+        "1648624004c2bc5929-1"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1370",
+        "padding_top": 34,
+        "padding_bottom": 20,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 20,
+        "block_title": "Special Events",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "block_mobile_layout": "grid",
+        "col": "narrow",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "3",
+        "show_featured_collection_absolute": false,
+        "transparent_button": false,
+        "show_icon_button": false,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 20,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "500",
+        "text_text_transform": "none"
+      }
+    },
+    "16493887982e4e4776": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "1649388798ae74e616-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-23.png",
+            "title": "New products in Pet Supply",
+            "text": "Nam libero tempore, cum soluta nobis est eligendi.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "1649388798ae74e616-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-24.png",
+            "title": "New products in Toys",
+            "text": "Quis autem vel eum iure reprehenderit qui in ea voluptate.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "1649388798ae74e616-4": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/banner-25.png",
+            "title": "Free Test kit order over $100",
+            "text": "Temporibus autem quibusdam et aut officiis necessitatibus.",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "1649388798ae74e616-0",
+        "1649388798ae74e616-1",
+        "1649388798ae74e616-4"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1370",
+        "padding_top": 22,
+        "padding_bottom": 20,
+        "padding_top_tablet": 22,
+        "padding_bottom_tablet": 20,
+        "padding_top_mobile": 22,
+        "padding_bottom_mobile": 20,
+        "block_title": "Even more for You",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "block_mobile_layout": "grid",
+        "col": "narrow",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "3",
+        "show_featured_collection_absolute": false,
+        "transparent_button": false,
+        "show_icon_button": true,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 20,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "500",
+        "text_text_transform": "none"
+      }
+    },
+    "16490452206c19e341": {
+      "type": "halo-categories-list",
+      "blocks": {
+        "21f68caf-f931-4bf9-9127-ae0ef87a26a4": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Gorcery",
+            "menu": "home-9-gorcery"
+          }
+        },
+        "1814cc2e-23d3-4e86-ab17-33abc7711051": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Home & Furnitures",
+            "menu": "home-9-home-furnitures"
+          }
+        },
+        "87342ecf-6fc1-4195-a725-4f4200466939": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Toys & Video Games",
+            "menu": "home-9-toys-video-games"
+          }
+        },
+        "cd96f6ef-9c8c-45e1-bc6e-c8e1fb0bbd01": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Clothing & Shoes",
+            "menu": "home-9-clothing-shoes"
+          }
+        },
+        "b90bd26c-c809-4ccc-a2f3-f8422c6a186d": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Household Essentials",
+            "menu": "home-9-household-essentials"
+          }
+        },
+        "8c9186b2-e1db-4e43-820d-d1c983030760": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Pharmacy & Wellness",
+            "menu": "home-9-pharmacy-wellness"
+          }
+        },
+        "2f121f70-2df6-4571-9366-53e803d81ca6": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Office Supply",
+            "menu": "home-9-office-supply"
+          }
+        },
+        "2bde7b9e-aee5-417d-83eb-b400698dab60": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Electronics",
+            "menu": "home-9-electronics"
+          }
+        },
+        "408ac01a-aaab-4f35-ac6b-1ea375bfc89f": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Baby",
+            "menu": "home-9-baby"
+          }
+        },
+        "2afddf8e-555a-4521-b3e7-98ba5ed3ae4f": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Pets",
+            "menu": "home-9-pets"
+          }
+        },
+        "6e4a9d46-f52f-49f3-9ebf-0d388cfabd82": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Sports & Outdoors",
+            "menu": "home-9-sports-outdoors"
+          }
+        },
+        "0dbade70-aba7-4136-a7ab-f87c2a71e29f": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Patio & Garden",
+            "menu": "home-9-patio-garden"
+          }
+        }
+      },
+      "block_order": [
+        "21f68caf-f931-4bf9-9127-ae0ef87a26a4",
+        "1814cc2e-23d3-4e86-ab17-33abc7711051",
+        "87342ecf-6fc1-4195-a725-4f4200466939",
+        "cd96f6ef-9c8c-45e1-bc6e-c8e1fb0bbd01",
+        "b90bd26c-c809-4ccc-a2f3-f8422c6a186d",
+        "8c9186b2-e1db-4e43-820d-d1c983030760",
+        "2f121f70-2df6-4571-9366-53e803d81ca6",
+        "2bde7b9e-aee5-417d-83eb-b400698dab60",
+        "408ac01a-aaab-4f35-ac6b-1ea375bfc89f",
+        "2afddf8e-555a-4521-b3e7-98ba5ed3ae4f",
+        "6e4a9d46-f52f-49f3-9ebf-0d388cfabd82",
+        "0dbade70-aba7-4136-a7ab-f87c2a71e29f"
+      ],
+      "settings": {
+        "show_categories_list": true,
+        "container": "1370",
+        "padding_top": 23,
+        "padding_bottom": 43,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Full Categories",
+        "block_text": "",
+        "block_title_align": "left",
+        "block_mobile_layout": "collapse",
+        "block_align": "left",
+        "bottom_content": "<div class=\"halo-block-header\">\n    <h3 class=\"title\">\n        <span class=\"text\">\n            About HALO\n        <\/span>\n    <\/h3>\n<\/div>\n<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent nec ultrices nunc. In hac habitasse platea dictumst. Sed volutpat, orci vel fringilla tempor, est orci commodo elit, et tincidunt mi ligula aliquam tellus. Vivamus urna ante, imperdiet et ex eu, cursus feugiat felis. Duis vulputate accumsan ante a vehicula. Donec non semper justo. Aenean pretium eros eu enim sodales, at mattis nunc cursus. Pellentesque id nisi vitae mauris ornare cursus. Interdum et malesuada fames ac ante ipsum primis in faucibus.\n<\/p>\n<h3 class=\"title\">\n    Buying\n<\/h3>\n<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?<\/p>\n<h3 class=\"title\">\n    Cashback\n<\/h3>\n<p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.<\/p>",
+        "show_categories_list_style": true,
+        "heading_font": "font_1",
+        "heading_font_size": 18,
+        "heading_font_weight": "600",
+        "heading_text_transform": "capitalize",
+        "link_font": "font_1",
+        "link_font_size": 14,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "background_color": "",
+        "heading_color": "#202020",
+        "link_color": "#202020",
+        "link_color_hover": "#0000ff"
+      }
+    }
+  },
+  "order": [
+    "1629467810f31f52e5",
+    "16492112927e1c358a",
+    "164852195347c7f2bf",
+    "1649380570ebf53ff3",
+    "16498322082b8de74a",
+    "16486033445a54080c",
+    "16486910466a05e616",
+    "164938194387d90db5",
+    "1649382588e7a272ea",
+    "1648538795451340fe",
+    "1648716339dbab2e44",
+    "164938383984ba714c",
+    "16493845720edad7b6",
+    "16485302112c9bd314",
+    "16493852940a0939b5",
+    "1649385746ac2e94db",
+    "1649386132f067af8f",
+    "1649898966276388cf",
+    "1649386563e6e882f1",
+    "16493869981406729c",
+    "1649237731d61c80f3",
+    "1648778889bf4dd700",
+    "164862400553606638",
+    "16493887982e4e4776",
+    "16490452206c19e341"
+  ]
+}

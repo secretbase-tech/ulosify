@@ -1,0 +1,413 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product-4",
+      "blocks": {
+        "2082aaba-b208-4790-8e75-9b0144432e35": {
+          "type": "vendor",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 7,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "uppercase",
+            "text_color": "#010101"
+          }
+        },
+        "4a72a273-6a8d-4965-afda-d118e102547d": {
+          "type": "title",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 10,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "capitalize",
+            "text_color": "#505050"
+          }
+        },
+        "4477e194-df07-4359-953b-2bb32fb63071": {
+          "type": "sold_in_last",
+          "settings": {
+            "sold_in_number": "3,5,6,7,8,10,12,15",
+            "sold_in_hours": "10,15,16,17,18,20,25,35",
+            "sold_in_icon": "",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#da0032"
+          }
+        },
+        "ebd7d096-1140-467e-9762-c802a8c59d61": {
+          "type": "info",
+          "settings": {
+            "show_vendor": false,
+            "show_sku": false,
+            "show_availability": true,
+            "show_product_type": true,
+            "padding_top": 8,
+            "padding_bottom": 7,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#505050",
+            "text_color_2": "#000000"
+          }
+        },
+        "38c7567b-a681-487f-8ffc-dbc695e14fd8": {
+          "type": "price",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 19
+          }
+        },
+        "0e3559f2-be2c-433b-b362-5b4535f77ab3": {
+          "type": "rating",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 21
+          }
+        },
+        "46cb7320-e50a-496a-b2ba-2e62029157b1": {
+          "type": "inventory",
+          "settings": {
+            "stock": 10,
+            "progress_height": 3,
+            "bg_color": "#d2d5d9",
+            "color": "#d12442",
+            "progress_bg_color": "linear-gradient(90deg, rgba(255, 129, 119, 1), rgba(255, 134, 122, 1) 10.5%, rgba(255, 140, 127, 1) 21%, rgba(249, 145, 133, 1) 52%, rgba(207, 85, 108, 1) 78%, rgba(177, 42, 91, 1) 100%)",
+            "padding_top": 0,
+            "padding_bottom": 21
+          }
+        },
+        "ebcd72c5-1d86-4832-9787-53461606941a": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "padding_top": 23,
+            "padding_bottom": 0,
+            "show_border_top": true,
+            "option_border_top": "dashed",
+            "picker_border_color": "#cccccc"
+          }
+        },
+        "9d6c1e83-2b05-433a-86a4-e37cec14c12e": {
+          "type": "add_to_cart_form",
+          "settings": {
+            "enable_shake_affect": false,
+            "show_dynamic_checkout": true,
+            "padding_top": 10,
+            "padding_bottom": 0,
+            "show_subtotal": true,
+            "subtotal_style": "1",
+            "show_qty": true,
+            "qty_style": "1"
+          }
+        },
+        "39165b36-2ae0-4cfd-90ba-5766bafe7c2a": {
+          "type": "notify_form",
+          "settings": {
+            "padding_top": 10,
+            "padding_bottom": 0
+          }
+        },
+        "9dd0a2dd-48e3-4b52-9ba9-14f8e6bf91f5": {
+          "type": "pickup_availability",
+          "settings": {
+            "padding_top": 10,
+            "padding_bottom": 0
+          }
+        },
+        "d70cc92b-8ba7-4ca0-bef8-ea8ed592da59": {
+          "type": "customer_viewing",
+          "settings": {
+            "customer_viewing_number": "283, 100, 59, 11, 14, 185, 193, 165, 50, 38, 99, 112, 46, 10, 125, 200, 250, 18",
+            "customer_viewing_time": 5,
+            "padding_top": 20,
+            "padding_bottom": 0,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#000000"
+          }
+        },
+        "66985623-1f83-4347-bd9e-c4da6ba91954": {
+          "type": "trust_badge",
+          "settings": {
+            "trust_badge_1": "shopify:\/\/shop_images\/security-image-1.png",
+            "trust_badge_2": "shopify:\/\/shop_images\/security-image-2.png",
+            "trust_badge_3": "shopify:\/\/shop_images\/security-image-3.png",
+            "trust_badge_4": "shopify:\/\/shop_images\/security-image-4.png",
+            "padding_top": 25,
+            "padding_bottom": 0
+          }
+        },
+        "8eec1437-6192-4d3b-8c8f-1f89eeee4a51": {
+          "type": "complementary_product",
+          "settings": {
+            "complementary_product_title": "Pairs well with",
+            "complementary_product_dots": true,
+            "complementary_product_arrows": false,
+            "complementary_product_layout": "1",
+            "complementary_product_limit": 2,
+            "complementary_image_ratio": "adapt",
+            "complementary_portrait_aspect_ratio": 133,
+            "complementary_show_add_to_cart": true,
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "complementary_product_object": "cover"
+          }
+        }
+      },
+      "block_order": [
+        "2082aaba-b208-4790-8e75-9b0144432e35",
+        "4a72a273-6a8d-4965-afda-d118e102547d",
+        "4477e194-df07-4359-953b-2bb32fb63071",
+        "ebd7d096-1140-467e-9762-c802a8c59d61",
+        "38c7567b-a681-487f-8ffc-dbc695e14fd8",
+        "0e3559f2-be2c-433b-b362-5b4535f77ab3",
+        "46cb7320-e50a-496a-b2ba-2e62029157b1",
+        "ebcd72c5-1d86-4832-9787-53461606941a",
+        "9d6c1e83-2b05-433a-86a4-e37cec14c12e",
+        "39165b36-2ae0-4cfd-90ba-5766bafe7c2a",
+        "9dd0a2dd-48e3-4b52-9ba9-14f8e6bf91f5",
+        "d70cc92b-8ba7-4ca0-bef8-ea8ed592da59",
+        "66985623-1f83-4347-bd9e-c4da6ba91954",
+        "8eec1437-6192-4d3b-8c8f-1f89eeee4a51"
+      ],
+      "settings": {
+        "colors_bg": "",
+        "show_breadcrumb": true,
+        "breadcrumb_alignment": "left",
+        "container": "1770",
+        "padding_top": 0,
+        "padding_bottom": 30,
+        "thumnail_layout": "1",
+        "show_arrow_main_image": true,
+        "show_dot_main_image": false,
+        "show_custom_cursor": true,
+        "product_image_ratio": "adapt",
+        "portrait_aspect_ratio": 148,
+        "zoomed_image": true,
+        "product_image_object_fit": "cover",
+        "product_image_popup": "fancybox",
+        "show_badge": true,
+        "show_variant_image_group": true,
+        "show_compare_color": false,
+        "add_to_cart_font": "font_1",
+        "add_to_cart_font_size": 16,
+        "add_to_cart_font_weight": "500",
+        "add_to_cart_text_transform": "uppercase",
+        "add_to_cart_bg": "#000000",
+        "add_to_cart_color": "#ffffff",
+        "add_to_cart_border": "#000000",
+        "add_to_cart_bg_hover": "#d12442",
+        "add_to_cart_color_hover": "#ffffff",
+        "add_to_cart_border_hover": "#d12442",
+        "use_available_button_style": false,
+        "btn": "1",
+        "buy_it_now_bg": "#da0032",
+        "buy_it_now_color": "#ffffff",
+        "buy_it_now_border": "#da0032",
+        "buy_it_now_bg_hover": "#ffffff",
+        "buy_it_now_color_hover": "#da0032",
+        "buy_it_now_border_hover": "#da0032",
+        "wishlist_border_radius": 0,
+        "wishlist_btn_bg": "#ffffff",
+        "wishlist_btn_color": "#000000",
+        "wishlist_btn_border": "#c7c7c7",
+        "wishlist_btn_bg_hover": "#d12442",
+        "wishlist_btn_color_hover": "#ffffff",
+        "wishlist_btn_border_hover": "#d12442",
+        "show_size_chart": false,
+        "size_chart_type": "custom_image",
+        "size_chart_image_type": "jpg",
+        "size_chart_image": "shopify:\/\/shop_images\/size-chart.jpg",
+        "show_sticky_add_to_cart": true,
+        "show_tab": true,
+        "tab_layout": "vertical",
+        "show_custom_info": true,
+        "show_question_mark_icon": true,
+        "show_share": true
+      }
+    },
+    "product-bundle": {
+      "type": "product-bundle",
+      "settings": {
+        "show_product_bundle": true,
+        "background_color": "",
+        "layout": "1",
+        "container": "1770",
+        "padding_top": 40,
+        "padding_bottom": 32,
+        "padding_top_tablet": 58,
+        "padding_bottom_tablet": 32,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 32,
+        "block_title": "Frequently Bought Together",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_dots": false,
+        "block_arrows": true,
+        "product_style": "1",
+        "block_image_ratio": "portrait",
+        "portrait_aspect_ratio": 148,
+        "bundle_discount": true,
+        "bundle_discount_text": "Get a [discount]% discount buying these products together",
+        "bundle_discount_text_color": "#808080",
+        "total_btn_bg": "#f3f1e5",
+        "total_btn_color": "#77714c",
+        "total_btn_border": "#f3f1e5",
+        "total_btn_bg_hover": "#77714c",
+        "total_btn_color_hover": "#f3f1e5",
+        "total_btn_border_hover": "#77714c"
+      }
+    },
+    "product-description": {
+      "type": "product-description",
+      "blocks": {
+        "142b4f00-c79d-4d81-899e-08e1020f3f55": {
+          "type": "image",
+          "settings": {
+            "style": "odd",
+            "image": "shopify:\/\/shop_images\/home-8-custom-description-1.jpg",
+            "link": "",
+            "title": "TRENDY & STYLE",
+            "content": "<p>Proin euismod elit at viverra condimentum. Donec ornare sodales tincidunt. Integer fringilla suscipit erat a ornare. Curabitur ullamcorper varius congue. Donec congue commodo ex in ullamcorper. Cras vitae lectus gravida, gravida nunc ut, hendrerit lorem. Donec nec mattis metus, ut posuere odio. Integer ut ultrices nibh.<\/p>",
+            "alignment": "center"
+          }
+        },
+        "8bd99658-39b9-440f-83f5-846dbb6a12cf": {
+          "type": "image",
+          "settings": {
+            "style": "even",
+            "image": "shopify:\/\/shop_images\/home-8-custom-description-2.jpg",
+            "link": "",
+            "title": "100% HANDMADE",
+            "content": "<p>Proin euismod elit at viverra condimentum. Donec ornare sodales tincidunt. Integer fringilla suscipit erat a ornare. Curabitur ullamcorper varius congue. Donec congue commodo ex in ullamcorper. Cras vitae lectus gravida, gravida nunc ut, hendrerit lorem. Donec nec mattis metus, ut posuere odio. Integer ut ultrices nibh.<\/p>",
+            "alignment": "center"
+          }
+        },
+        "9185ab2c-10ad-4bb7-aa20-8d37120d1ba2": {
+          "type": "description",
+          "settings": {
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "142b4f00-c79d-4d81-899e-08e1020f3f55",
+        "8bd99658-39b9-440f-83f5-846dbb6a12cf",
+        "9185ab2c-10ad-4bb7-aa20-8d37120d1ba2"
+      ],
+      "settings": {
+        "show_product_description": true,
+        "style_section": "1",
+        "container": "1770",
+        "padding_top": 30,
+        "padding_bottom": 0,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 0,
+        "block_title": "Product Description",
+        "block_text": "",
+        "block_title_align": "center",
+        "title_font": "font_1",
+        "title_font_size": 60,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_color": "#202020",
+        "title_color": "#202020"
+      }
+    },
+    "product-review": {
+      "type": "product-review",
+      "settings": {
+        "show_product_reivew": true,
+        "container": "1770",
+        "padding_top": 30,
+        "padding_bottom": 25,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 40,
+        "block_title": "Customer Reviews",
+        "block_text": "",
+        "block_title_align": "center",
+        "layout": "1",
+        "background_color": "linear-gradient(270deg, rgba(243, 241, 229, 1), rgba(249, 208, 163, 1) 100%)",
+        "text_color_1": "#505050",
+        "text_color_2": "#808080",
+        "title_color": "#010101"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "show_product_block": true,
+        "container": "1770",
+        "padding_top": 30,
+        "padding_bottom": 40,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 40,
+        "block_title": "Related Products",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_limit": 6,
+        "block_image_ratio": "portrait",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "product_block_per_row": "5",
+        "product_block_show": "5",
+        "product_block_dots": false,
+        "product_block_arrows": true
+      }
+    },
+    "product-recently-viewed": {
+      "type": "product-recently-viewed",
+      "settings": {
+        "show_product_block": true,
+        "container": "1770",
+        "padding_top": 30,
+        "padding_bottom": 80,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 50,
+        "block_title": "Recently Viewed Products",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_limit": 6,
+        "block_image_ratio": "portrait",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "product_recently_viewed_per_row": "5",
+        "product_recently_viewed_show": "5",
+        "product_recently_viewed_dots": false,
+        "product_recently_viewed_arrows": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-bundle",
+    "product-description",
+    "product-review",
+    "product-recommendations",
+    "product-recently-viewed"
+  ]
+}

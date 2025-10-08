@@ -1,0 +1,238 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "ddb564b9-462e-455c-8222-4785bb46288a": {
+      "type": "halo-newsletter",
+      "blocks": {
+        "sections--15387180990600__ddb564b9-462e-455c-8222-4785bb46288a-1680505109ec6f0a92-0": {
+          "type": "text",
+          "settings": {
+            "newsletter_logo": "shopify:\/\/shop_images\/LOGO-2.png",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "newsletter_heading": "Newsletters",
+            "padding_top_heading": 0,
+            "padding_bottom_heading": 0,
+            "newsletter_text": "",
+            "padding_top_text": 0,
+            "padding_bottom_text": 0
+          }
+        },
+        "sections--15387180990600__ddb564b9-462e-455c-8222-4785bb46288a-1680505109ec6f0a92-1": {
+          "type": "newsletter",
+          "settings": {
+            "show_newsletter": true,
+            "layout": "7",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "newsletter_text_2": "<p>Subscribe & Receive 30% off your first order*<\/p>",
+            "newsletter_bg": "",
+            "newsletter_color": "#ffffff",
+            "newsletter_border": "#ffffff",
+            "newsletter_btn_bg": "#fff1dc",
+            "newsletter_btn_color": "#77714c",
+            "newsletter_btn_border": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__ddb564b9-462e-455c-8222-4785bb46288a-1680505109ec6f0a92-0",
+        "sections--15387180990600__ddb564b9-462e-455c-8222-4785bb46288a-1680505109ec6f0a92-1"
+      ],
+      "settings": {
+        "show_newsletter": true,
+        "container": "1370",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "choose_style": "horizontal",
+        "show_border": false,
+        "text_align": "left",
+        "heading_font": "font_1",
+        "heading_font_size": 26,
+        "heading_font_weight": "400",
+        "heading_text_transform": "uppercase",
+        "heading_font_style": "normal",
+        "link_font": "font_1",
+        "link_font_size": 15,
+        "link_font_weight": "400",
+        "link_text_transform": "none",
+        "block_bg": "#da0032",
+        "link_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "show_newsletter_bg_img": false,
+        "newsletter_bg_position_x": "center",
+        "newsletter_bg_position_y": "center",
+        "newsletter_bg_repeat": "no-repeat",
+        "newsletter_bg_attachment": "scroll",
+        "newsletter_bg_size": "cover"
+      }
+    },
+    "36b9165a-5035-45fd-8395-987c3cca67be": {
+      "type": "footer-7",
+      "blocks": {
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "useful infomation",
+            "menu": "useful-infomation"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-1": {
+          "type": "text",
+          "settings": {
+            "heading": "store locations",
+            "subtext": "<div class=\"typography\">\n    <h4 class=\"sub_title\">\n        nearest to you\n    <\/h4>\n    <h3 class=\"title\">\n        2922 halo court. troy <br> michigan, 48083, united states.\n    <\/h3>\n    <a href=\"\/pages\/store-locations\" class=\"link text-underline\">\n    <span class=\"text\">\n        More stores location\n    <\/span>\n    <\/a>\n<\/div>"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "heading": "halo App",
+            "subtext": "<div class=\"typography\">\n    <h4 class=\"sub_title\">\n        available now\n    <\/h4>\n    <h3 class=\"title\">\n        install and get 10% discount <br>first order*\n    <\/h3>\n    <div class=\"banner_app\">\n        <a href=\"\/\" role=\"button\">\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/app-store.png?v=1646809550\" srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/app-store.png?v=1646809550\" alt=\"App Store\" title=\"App Store\" loading=\"lazy\" height=\"100%\" width=\"100%\">\n        <\/a>\n        <a href=\"\/\" role=\"button\">\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/google-play.png?v=1646809550\" srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/google-play.png?v=1646809550\" alt=\"Google Play\" title=\"Google Play\" loading=\"lazy\" height=\"100%\" width=\"100%\">\n        <\/a>\n    <\/div>\n<\/div>"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-3": {
+          "type": "text_custom",
+          "settings": {
+            "heading_1": "Halo App",
+            "subtext_1": "<div class=\"typography\">\n    <h4 class=\"sub_title\">\n        available now\n    <\/h4>\n    <h3 class=\"title\">\n        install and get 10% discount <br>first order*\n    <\/h3>\n    <div class=\"banner_app\">\n        <a href=\"\/\" role=\"button\">\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/app-store.png?v=1646809550\" srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/app-store.png?v=1646809550\" alt=\"App Store\" title=\"App Store\" loading=\"lazy\" height=\"100%\" width=\"100%\">\n        <\/a>\n        <a href=\"\/\" role=\"button\">\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/google-play.png?v=1646809550\" srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/google-play.png?v=1646809550\" alt=\"Google Play\" title=\"Google Play\" loading=\"lazy\" height=\"100%\" width=\"100%\">\n        <\/a>\n    <\/div>\n<\/div>"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-4": {
+          "type": "image",
+          "settings": {
+            "image_bottom_item": "shopify:\/\/shop_images\/banner-1_ae8ff5b9-a2f8-4b9f-9c61-0320beca81ca.jpg",
+            "link_image": "shopify:\/\/collections\/all"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-5": {
+          "type": "image",
+          "settings": {
+            "image_bottom_item": "shopify:\/\/shop_images\/footer-banner-2.jpg",
+            "link_image": "shopify:\/\/collections\/all"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-6": {
+          "type": "image",
+          "settings": {
+            "image_bottom_item": "shopify:\/\/shop_images\/banner-3_d9abe9d7-760c-486e-b9b4-eda95853bf09.jpg",
+            "link_image": "shopify:\/\/collections\/all"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-7": {
+          "type": "image",
+          "settings": {
+            "image_bottom_item": "shopify:\/\/shop_images\/footer-banner-3.jpg",
+            "link_image": "shopify:\/\/collections\/all"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-8": {
+          "type": "image",
+          "settings": {
+            "image_bottom_item": "shopify:\/\/shop_images\/banner-2_609311ec-ac4e-495f-b02f-fac94624123d.jpg",
+            "link_image": "shopify:\/\/collections\/all"
+          }
+        },
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-9": {
+          "type": "footer_bottom",
+          "settings": {
+            "show_footer_bottom": true,
+            "footer_bottom_container": "1770",
+            "footer_bottom_bg": "#ffffff",
+            "footer_bottom_des_color": "#505050",
+            "show_copyright": true,
+            "copyright_link": "https:\/\/1.envato.market\/5bq3En",
+            "copyright": "Shopify Themes & Templates by <a href=\"https:\/\/www.halothemes.com\/\">HaloThemes.Com<\/a>.",
+            "show_social": true,
+            "social_color": "#808080",
+            "social_color_hover": "#77714c",
+            "show_payment": false,
+            "payment_type": "custom",
+            "show_payment_visa": true,
+            "show_payment_master": true,
+            "show_payment_maestro": false,
+            "show_payment_american_express": true,
+            "show_payment_apple_pay": true,
+            "show_payment_bitcoin": false,
+            "show_payment_dankort": false,
+            "show_payment_diners_club": false,
+            "show_payment_discover": true,
+            "show_payment_paypal": true,
+            "show_payment_dogecoin": false,
+            "show_payment_dwolla": false,
+            "show_payment_forbrugsforeningen": false,
+            "show_payment_jcb": false,
+            "show_payment_litecoin": false,
+            "show_payment_afterpay": false,
+            "show_payment_google_pay": false,
+            "show_payment_ideal": false,
+            "show_payment_klarna": false,
+            "show_payment_klarna-pay-later": false,
+            "show_payment_shopify_pay": false,
+            "show_payment_sofort": false
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-0",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-1",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-2",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-3",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-4",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-5",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-6",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-7",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-8",
+        "sections--15387180990600__36b9165a-5035-45fd-8395-987c3cca67be-1680057059e299cad6-9"
+      ],
+      "settings": {
+        "show_footer_middle": true,
+        "footer_middle_container": "1570",
+        "footer_middle_text_align": "center",
+        "heading_font": "font_1",
+        "heading_font_size": 26,
+        "heading_font_weight": "400",
+        "heading_text_transform": "uppercase",
+        "link_font": "font_1",
+        "link_font_size": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "footer_middle_bg": "#ececec",
+        "link_color": "#505050",
+        "heading_color": "#202020",
+        "link_color_hover": "#da0032",
+        "show_footer_middle_bg_img": false,
+        "footer_middle_bg_position_x": "center",
+        "footer_middle_bg_position_y": "center",
+        "footer_middle_bg_repeat": "no-repeat",
+        "footer_middle_bg_attachment": "fixed",
+        "footer_middle_bg_size": "contain",
+        "show_footer_slide": true,
+        "footer_slide_container": "1770",
+        "footer_slide_bg": "#ffffff",
+        "footer_slide_color": "#202020",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "footer_bottom_heading": "Here’s Some Promotions Before You Go Shopping",
+        "btn_text_bottom": "See All",
+        "btn_link_bottom": "",
+        "btn_option": "1",
+        "heading_font_size_bottom": 26,
+        "heading_mobile_font_size_bottom": 20,
+        "heading_font_weight_bottom": "400",
+        "heading_text_transform_bottom": "none"
+      }
+    }
+  },
+  "order": [
+    "ddb564b9-462e-455c-8222-4785bb46288a",
+    "36b9165a-5035-45fd-8395-987c3cca67be"
+  ]
+}

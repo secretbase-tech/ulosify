@@ -1,0 +1,1094 @@
+{
+  "sections": {
+    "1651053204d2ad3677": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "1651053203d580a709-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HOME-10_BANNER-1_66f425f8-10b2-4f91-b1e1-9ec9da9bc058.png",
+            "mobile_image": "shopify:\/\/shop_images\/mobile-slider-1.jpg",
+            "title": "Swept Away By Love",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "View Wedding Dresses",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": true,
+            "transparent_button": true,
+            "background_color": "",
+            "background_overlay": "#7c655b",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 30,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "77896acc-c117-40d4-949a-9d15971898df": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HOME-10_BANNER-2_3fac0841-13cd-411d-a7e2-4d450c2e42bb.png",
+            "mobile_image": "shopify:\/\/shop_images\/mobile-slider-2.jpg",
+            "title": "Spring\/Summer ‘20",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "View Wedding Dresses",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": true,
+            "transparent_button": true,
+            "background_color": "",
+            "background_overlay": "#7c655b",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 30,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "4c2b17fd-6734-4847-baa6-521e50e3f103": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HOME-10_BANNER-3_1d151084-61c4-40c7-96ea-6935984bd15d.png",
+            "mobile_image": "shopify:\/\/shop_images\/mobile-slider-3.jpg",
+            "title": "Bridesmaid Dresses",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "View Dresses",
+            "link": "",
+            "position": "center",
+            "alignment": "center",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": true,
+            "transparent_button": true,
+            "background_color": "",
+            "background_overlay": "#7c655b",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 30,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "capitalize",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        },
+        "5d422978-944a-4354-b051-78762b571860": {
+          "type": "video",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "video_type": "mp4",
+            "video_youtube": "eTCtDW7O1aM",
+            "video_mp4": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding-4.mp4?v=1651050833",
+            "video_vimeo": "",
+            "video_height": 60,
+            "show_slideshow_style": false,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "1651053203d580a709-0",
+        "77896acc-c117-40d4-949a-9d15971898df",
+        "4c2b17fd-6734-4847-baa6-521e50e3f103",
+        "5d422978-944a-4354-b051-78762b571860"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "6",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": false,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "",
+        "block_dots_color": "#ffffff",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "1"
+      }
+    },
+    "16524044916d086a28": {
+      "type": "halo-custom-text",
+      "settings": {
+        "show_custom_text": true,
+        "container": "1570",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "layout_style": "2",
+        "show_customize_width": true,
+        "customize_width": 830,
+        "block_logo": "shopify:\/\/shop_images\/Halo_text.png",
+        "block_content": "Nam tempus turpis at metus scelerisque placerat nulla deumantos sollicitudin felis. Pellentesque diam elementum et lobortis at, mollis duto an risus. Sedcuman des faucibus sullamcorper mattis fusce de molestie elit a lorem tempus scelerisque blandit est cursus.",
+        "block_align": "center",
+        "show_custom_text_style": true,
+        "background_color": "",
+        "text_color": "#787878",
+        "title_color": "#000000",
+        "text_font": "font_2",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_font_style": "italic",
+        "text_text_transform": "none"
+      }
+    },
+    "1650877190033e981a": {
+      "type": "halo-custom-product-banner-2",
+      "blocks": {
+        "165087718969d23758-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-top-banner-1_bbeb2ff0-8241-420b-beb5-aff9744bc822.jpg",
+            "video_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding.mp4?v=1651050473",
+            "title": "Wedding Dresses",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "1",
+            "btn_text": "Discover",
+            "btn_url": "",
+            "align": "left"
+          }
+        },
+        "165087718969d23758-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-top-banner-2_cfc69195-645c-4231-ae50-1b98b400fdc1.jpg",
+            "video_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding-2.mp4?v=1651050587",
+            "title": "Wedding Dresses",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "1",
+            "btn_text": "Discover",
+            "btn_url": "",
+            "align": "left"
+          }
+        },
+        "9aa2f787-1613-476a-b54c-8f08316b50af": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-top-banner-3_68d489cd-8c56-4cc7-b7ef-7a2a4ddf5903.jpg",
+            "video_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding-3.mp4?v=1651050666",
+            "title": "Wedding Dresses",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "1",
+            "btn_text": "Discover",
+            "btn_url": "",
+            "align": "left"
+          }
+        },
+        "350072a4-9852-47ae-943c-e82a09dc6b72": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-top-banner-4_c0fa44ff-4440-4a4f-9d3f-0faf2d79cf29.jpg",
+            "video_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding-4.mp4?v=1651050833",
+            "title": "Wedding Dresses",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "1",
+            "btn_text": "Discover",
+            "btn_url": "",
+            "align": "left"
+          }
+        },
+        "46b9000c-48cd-4a02-89ef-65e5584580bb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-top-banner-5_560175d6-1dcb-4422-8cc7-8c15c477334e.jpg",
+            "video_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0300\/9884\/9928\/files\/video-wedding-2.mp4?v=1651050587",
+            "title": "Wedding Dresses",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "1",
+            "btn_text": "Discover",
+            "btn_url": "",
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "165087718969d23758-0",
+        "165087718969d23758-1",
+        "9aa2f787-1613-476a-b54c-8f08316b50af",
+        "350072a4-9852-47ae-943c-e82a09dc6b72",
+        "46b9000c-48cd-4a02-89ef-65e5584580bb"
+      ],
+      "settings": {
+        "show_product_block": true,
+        "container": "1570",
+        "padding_top": 12,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Classic Elegance",
+        "block_text": "Nullam aliquet vestibulum augue non varius. Cras cosmo congue delos melitos. Duis tristique del ante le maliquam. Praesent murna de tellus laoreet an cosmopolis.",
+        "btn_header": "1",
+        "button_title": "Shop Now",
+        "button_link": "shopify:\/\/collections\/home-10-wedding-dresses",
+        "block_title_align": "left",
+        "block_collection": "home-10-classic-elegance",
+        "block_limit": 2,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "product_dots": false,
+        "product_arrows": true,
+        "block_mobile_layout": "slider",
+        "banner_position": "left",
+        "banner_image_ratio": "adapt",
+        "portrait_banner_ratio": 133,
+        "banner_dots": true,
+        "banner_arrows": false,
+        "transparent_button": true,
+        "color_text": "#ffffff",
+        "color_title": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 60,
+        "title_mobile_font_size": 40,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "block_bg": "#000000",
+        "show_block_bg_img": true,
+        "block_bg_img": "shopify:\/\/shop_images\/home-top-banner-background.jpg",
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "fixed",
+        "block_bg_size": "cover"
+      }
+    },
+    "16511964207c1a92fd": {
+      "type": "halo-featured-brand",
+      "blocks": {
+        "16511964200c353648-0": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Layer_718.png",
+            "link": "shopify:\/\/pages\/brands"
+          }
+        },
+        "16511964200c353648-1": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Layer_539.png",
+            "link": "shopify:\/\/pages\/brands"
+          }
+        },
+        "16511964200c353648-2": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Layer_540_96251688-6aad-48ae-a0af-4cfb0e6afa62.png",
+            "link": "shopify:\/\/pages\/brands"
+          }
+        },
+        "16511964200c353648-3": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Layer_538.png",
+            "link": "shopify:\/\/pages\/brands"
+          }
+        },
+        "16511964200c353648-4": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Layer_5391_f7db9e9c-2fe1-407c-89c4-2c8c90957bca.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "16511964200c353648-0",
+        "16511964200c353648-1",
+        "16511964200c353648-2",
+        "16511964200c353648-3",
+        "16511964200c353648-4"
+      ],
+      "settings": {
+        "show_featured_brand": true,
+        "container": "1170",
+        "padding_top": 65,
+        "padding_bottom": 70,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 40,
+        "block_title": "As Seen On",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "layout_style": "1",
+        "link_title": "",
+        "link_url": "",
+        "link_color": "#808080",
+        "block_per_row": "5",
+        "block_show": "5",
+        "block_dots": false,
+        "block_arrows": true,
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112
+      }
+    },
+    "16512002306f5d168f": {
+      "type": "halo-featured-collection-4",
+      "blocks": {
+        "16512002305ed2a630-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-gallery-1.jpg",
+            "subtitle": "Most Popular",
+            "title": "Prom Night",
+            "text": "",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "16512002305ed2a630-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-gallery-2.jpg",
+            "subtitle": "Editor Pick",
+            "title": "Bridesmaids",
+            "text": "",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "16512002305ed2a630-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-gallery-3.jpg",
+            "subtitle": "New Releases",
+            "title": "Jewelry",
+            "text": "",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "16512002305ed2a630-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-gallery-4.jpg",
+            "subtitle": "Must have",
+            "title": "Accessories",
+            "text": "",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        },
+        "04caf21a-87a5-4f0e-b8e5-adbf2f6aeb04": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify:\/\/shop_images\/home-gallery-5.jpg",
+            "subtitle": "Top Picks",
+            "title": "Grooms",
+            "text": "",
+            "btn": "1",
+            "btn_text": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "16512002305ed2a630-0",
+        "16512002305ed2a630-1",
+        "16512002305ed2a630-2",
+        "16512002305ed2a630-3",
+        "04caf21a-87a5-4f0e-b8e5-adbf2f6aeb04"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "container": "1770",
+        "padding_top": 50,
+        "padding_bottom": 72,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 52,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 42,
+        "block_title": "",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "strait",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": true,
+        "block_arrows": false,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "show_featured_collection_style": true,
+        "transparent_button": true,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "700",
+        "text_text_transform": "uppercase"
+      }
+    },
+    "16510229902223f4f4": {
+      "type": "halo-product-block",
+      "settings": {
+        "display_product_block": true,
+        "container": "1570",
+        "boxed_container": true,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Featured Products",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "wide",
+        "block_collection": "home-10-featured-products",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "4",
+        "block_infinite_scroll": true,
+        "block_show": "4",
+        "block_dots": true,
+        "block_arrows": true
+      }
+    },
+    "1651206969fa28db33": {
+      "type": "halo-fixed-banner-2",
+      "blocks": {
+        "1651206969c8d71821-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-middle-banner-1.jpg",
+            "link": "shopify:\/\/collections\/all",
+            "subtitle": "Featured Collection",
+            "title": "Diamond Rings",
+            "content": "Nullam aliquet vestibulum augue non varius. Cras cosmo congue delos melitos. Duis tristique del ante le maliquam. Praesent murna de tellus laoreet an cosmopolis.",
+            "btn": "1",
+            "btn_text": "Shop Now",
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "1651206969c8d71821-0"
+      ],
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "1570",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_top_tablet": 80,
+        "padding_bottom_tablet": 80,
+        "padding_top_mobile": 70,
+        "padding_bottom_mobile": 70,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "show_customize_width": false,
+        "customize_width": 970,
+        "position": "right",
+        "layout": "2",
+        "text_color": "#787878",
+        "title_color": "#a78f6b",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "165216562091be4323": {
+      "type": "halo-fixed-banner-6",
+      "settings": {
+        "show_fixed_banner": true,
+        "container": "1570",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "layout": "1",
+        "image": "shopify:\/\/shop_images\/home-middle-banner-2.jpg",
+        "title": "Bride+Groom",
+        "text": "Pellentesque diam dolor elementum et lobortis",
+        "btn": "1",
+        "btn_text": "Discover",
+        "btn_url": "shopify:\/\/collections\/home-10-featured-products",
+        "align": "left",
+        "transparent_button": true,
+        "block_bg": "#000000",
+        "show_block_bg_img": true,
+        "block_bg_img": "shopify:\/\/shop_images\/home-middle-banner-background.jpg",
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "fixed",
+        "block_bg_size": "cover",
+        "color_text": "#ffffff",
+        "color_title": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 60,
+        "title_mobile_font_size": 40,
+        "title_font_weight": "400",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "1651121601eff826bc": {
+      "type": "halo-product-block",
+      "settings": {
+        "display_product_block": true,
+        "container": "1570",
+        "boxed_container": true,
+        "padding_top": 85,
+        "padding_bottom": 50,
+        "padding_top_tablet": 65,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 55,
+        "padding_bottom_mobile": 40,
+        "block_title": "New Products",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "col": "wide",
+        "block_collection": "home-10-new-products",
+        "block_limit": 5,
+        "block_image_ratio": "adapt",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "block_per_row": "4",
+        "block_infinite_scroll": true,
+        "block_show": "4",
+        "block_dots": true,
+        "block_arrows": true
+      }
+    },
+    "1652164741b03b5fc6": {
+      "type": "halo-categories-list-2",
+      "blocks": {
+        "1652164740520629f2-0": {
+          "type": "link_list",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-bottom-banner-1.jpg",
+            "url": "shopify:\/\/collections\/home-10-wedding-dresses",
+            "heading": "Bride",
+            "menu": "home-10-bride",
+            "align": "center"
+          }
+        },
+        "1652164740520629f2-1": {
+          "type": "link_list",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-bottom-banner-2.jpg",
+            "url": "shopify:\/\/collections\/home-10-wedding-suits",
+            "heading": "Groom",
+            "menu": "home-10-groom",
+            "align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1652164740520629f2-0",
+        "1652164740520629f2-1"
+      ],
+      "settings": {
+        "show_categories_list": true,
+        "container": "1570",
+        "padding_top": 95,
+        "padding_bottom": 100,
+        "padding_top_tablet": 75,
+        "padding_bottom_tablet": 80,
+        "padding_top_mobile": 65,
+        "padding_bottom_mobile": 70,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "left",
+        "col": "strait",
+        "layout": "1",
+        "heading_font": "font_2",
+        "heading_font_size": 70,
+        "heading_mobile_font_size": 40,
+        "heading_font_weight": "400",
+        "heading_text_transform": "uppercase",
+        "link_font": "font_1",
+        "link_font_size": 18,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "heading_color": "#a78f6b",
+        "text_color": "#787878",
+        "link_color_hover": "#a78f6b"
+      }
+    },
+    "1652417445a92c55cc": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "165241744514fc0a87-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HALO_HOME_10_BANNER_4.png",
+            "mobile_image": "shopify:\/\/shop_images\/home-lookbook-banner-mobile-1.jpg",
+            "title": "Cosmo de Milancélos",
+            "subtitle": "The Campaign SS20",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "4",
+            "btn_text": "Shop This Look",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": true,
+            "product_1": "product-10-sample-wedding-dresses-and-suits-for-sale",
+            "point_x_1": 56,
+            "point_y_1": 54,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 60,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "4cadcb6e-9c5c-412e-9ab9-83f1cd58dc53": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HALO_HOME_10_BANNER_6.png",
+            "mobile_image": "shopify:\/\/shop_images\/home-lookbook-banner-mobile-2.jpg",
+            "title": "Cosmo de Milancélos",
+            "subtitle": "The Campaign SS20",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "4",
+            "btn_text": "Shop This Look",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 60,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        },
+        "e10384f3-0bfc-49fa-baf1-78158584b50c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HALO_HOME_10_BANNER_5.png",
+            "mobile_image": "shopify:\/\/shop_images\/home-lookbook-banner-mobile-3.jpg",
+            "title": "Cosmo de Milancélos",
+            "subtitle": "The Campaign SS20",
+            "text": "Pellentesque diam dolor elementum et lobortis",
+            "btn": "4",
+            "btn_text": "Shop The Look",
+            "link": "",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_slideshow_style": true,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 60,
+            "title_mobile_font_size": 30,
+            "title_font_weight": "400",
+            "title_text_transform": "uppercase",
+            "text_font_size": 16,
+            "text_font_weight": "400",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "165241744514fc0a87-0",
+        "4cadcb6e-9c5c-412e-9ab9-83f1cd58dc53",
+        "e10384f3-0bfc-49fa-baf1-78158584b50c"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 100,
+        "padding_bottom": 55,
+        "padding_top_tablet": 45,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_logo": "shopify:\/\/shop_images\/lookbook-logo.png",
+        "block_layout": "7",
+        "block_content": "absolute",
+        "block_content_style": "2",
+        "block_fade": true,
+        "block_autoplay": false,
+        "block_autoplay_time": 5,
+        "block_dots": true,
+        "block_dots_bg": "",
+        "block_dots_color": "#ffffff",
+        "block_dots_border": "#ffffff",
+        "block_arrows": false,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_type": "popup_quickview",
+        "lookbook_style": "4"
+      }
+    },
+    "1652175637ef44312f": {
+      "type": "halo-featured-article-4",
+      "blocks": {
+        "1652175637d31f1cbe-0": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-10\/commodo-muso-magna-de-cosmopolis"
+          }
+        },
+        "1652175637d31f1cbe-1": {
+          "type": "article",
+          "settings": {
+            "article": "blog-home-10\/deumanto-sollicitudin-delo-milancelos"
+          }
+        }
+      },
+      "block_order": [
+        "1652175637d31f1cbe-0",
+        "1652175637d31f1cbe-1"
+      ],
+      "settings": {
+        "show_featured_article": true,
+        "block_bg": "#f3f0ee",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 50,
+        "container": "1570",
+        "col": "wide",
+        "block_title": "Recent Articles",
+        "block_text": "Nullam aliquet vestibulum augue non de varius. Cras cosmo congue an melitos duis tristique del ante le maliquam.",
+        "block_subtitle": "Blog",
+        "btn_header": "5",
+        "button_title": "View All Articles",
+        "button_link": "",
+        "block_title_align": "left",
+        "image_ratio": "square",
+        "portrait_aspect_ratio": 101,
+        "show_summary": true,
+        "show_author": true,
+        "show_date": true,
+        "show_read_more": true,
+        "text_align": "left",
+        "background_color": "#ffffff",
+        "text_color": "#787878",
+        "title_color": "#172532",
+        "title_font": "font_1",
+        "title_font_size": 20,
+        "title_mobile_font_size": 18,
+        "title_font_weight": "700",
+        "title_text_transform": "capitalize",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "165122126053fc3fea": {
+      "type": "halo-instagram",
+      "blocks": {
+        "1651221260e33ffb84-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-instagram-1.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1651221260e33ffb84-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-instagram-2.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1651221260e33ffb84-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-instagram-3.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "1651221260e33ffb84-3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-instagram-4.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        },
+        "cfc947c8-cb04-4b57-9767-77efdd011960": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/home-instagram-5.jpg",
+            "btn_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1651221260e33ffb84-0",
+        "1651221260e33ffb84-1",
+        "1651221260e33ffb84-2",
+        "1651221260e33ffb84-3",
+        "cfc947c8-cb04-4b57-9767-77efdd011960"
+      ],
+      "settings": {
+        "show_instagram": true,
+        "background_color": "",
+        "type": "image_gallery",
+        "container": "1770",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_top_tablet": 80,
+        "padding_bottom_tablet": 80,
+        "padding_top_mobile": 70,
+        "padding_bottom_mobile": 70,
+        "style": "1",
+        "block_title": "Style Gallery",
+        "block_icon": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "strait",
+        "block_app": "",
+        "block_action": "popup",
+        "block_btn": "2",
+        "block_view_btn": "1",
+        "block_view_btn_text": "Browse The Gallery",
+        "block_view_btn_link": "shopify:\/\/pages\/lookbook",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": true,
+        "block_arrows": false
+      }
+    }
+  },
+  "order": [
+    "1651053204d2ad3677",
+    "16524044916d086a28",
+    "1650877190033e981a",
+    "16511964207c1a92fd",
+    "16512002306f5d168f",
+    "16510229902223f4f4",
+    "1651206969fa28db33",
+    "165216562091be4323",
+    "1651121601eff826bc",
+    "1652164741b03b5fc6",
+    "1652417445a92c55cc",
+    "1652175637ef44312f",
+    "165122126053fc3fea"
+  ]
+}

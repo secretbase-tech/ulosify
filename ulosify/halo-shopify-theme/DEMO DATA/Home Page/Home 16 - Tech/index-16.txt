@@ -1,0 +1,1300 @@
+{
+  "sections": {
+    "1649380570ebf53ff3": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "image_WG9UdB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ag-tec-featured-slideshow.jpg",
+            "mobile_image": "shopify://shop_images/Slideshow_Mobile.jpg",
+            "title": "",
+            "subtitle": "",
+            "text": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "",
+            "container_content": "1570",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 60,
+            "title_mobile_font_size": 25,
+            "title_font_weight": "700",
+            "title_text_transform": "uppercase",
+            "text_font_size": 20,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "image_WG9UdB"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": false,
+        "block_dots_bg": "",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_style": "1"
+      }
+    },
+    "1649898966276388cf": {
+      "type": "halo-custom-banner",
+      "blocks": {
+        "image_with_overlay_t4byXq": {
+          "type": "image_with_overlay",
+          "settings": {
+            "image": "shopify://shop_images/custom-banner-1_dcf41b58-be6e-42a6-beb0-bdf0232c19d9.jpg",
+            "link": "",
+            "title": "ROOM BUILD-UP",
+            "text": "<p><a href=\"/collections/all\" title=\"All\">Headphone </a></p><p><a href=\"/collections\" title=\"All collections\">Keyboard </a></p><p><a href=\"/collections\" title=\"All collections\">Light </a></p><p><a href=\"/collections\" title=\"All collections\">Screen</a></p>",
+            "align": "left"
+          }
+        },
+        "image_with_overlay_PtjWaY": {
+          "type": "image_with_overlay",
+          "settings": {
+            "image": "shopify://shop_images/custom-banner-2_9a1efc94-553d-4cf3-9574-f785ccd4a7c7.jpg",
+            "link": "",
+            "title": "FOR YOUR TRAVELS",
+            "text": "<p><a href=\"/collections\" title=\"All collections\">Smart Watch </a></p><p><a href=\"/collections\" title=\"All collections\">BT Earphone </a></p><p><a href=\"/collections\" title=\"All collections\">Charger </a></p><p><a href=\"/collections\" title=\"All collections\">Bracelet</a></p>",
+            "align": "left"
+          }
+        },
+        "image_with_overlay_xWeTgX": {
+          "type": "image_with_overlay",
+          "settings": {
+            "image": "shopify://shop_images/custom-banner-3.jpg",
+            "link": "",
+            "title": "NEW EQUIPMENTS",
+            "text": "<p><a href=\"/collections\" title=\"All collections\">Filming</a> </p><p><a href=\"/collections\" title=\"All collections\">Recording </a></p><p><a href=\"/collections\" title=\"All collections\">Cable</a> </p><p><a href=\"/collections\" title=\"All collections\">Screen</a></p>",
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_overlay_t4byXq",
+        "image_with_overlay_PtjWaY",
+        "image_with_overlay_xWeTgX"
+      ],
+      "settings": {
+        "show_custom_banner": true,
+        "background_color_section": "",
+        "padding_top": 1,
+        "padding_bottom": 1,
+        "padding_top_tablet": 1,
+        "padding_bottom_tablet": 1,
+        "padding_top_mobile": 1,
+        "padding_bottom_mobile": 1,
+        "container": "full",
+        "column": "3",
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_mobile_layout": "swipe",
+        "style": "1",
+        "col": "slim",
+        "show_custom_banner_style": true,
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 40,
+        "title_mobile_font_size": 23,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "text_font_size": 24,
+        "text_mobile_font_size": 16,
+        "text_font_weight": "500",
+        "text_text_transform": "uppercase",
+        "show_hoverImage_1": false,
+        "show_hoverImage_2": true
+      }
+    },
+    "halo_marquee_promotion_ReEdM3": {
+      "type": "halo-marquee-promotion",
+      "blocks": {
+        "marquee_bmAPcJ": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "tech news",
+            "link": ""
+          }
+        },
+        "marquee_nUYUp8": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "definition",
+            "link": ""
+          }
+        },
+        "marquee_azyKi9": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "gadget",
+            "link": ""
+          }
+        },
+        "marquee_n9hMMA": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "micromachining",
+            "link": ""
+          }
+        },
+        "marquee_7V8Lxq": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "automation",
+            "link": ""
+          }
+        },
+        "marquee_JMXcXn": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "biobased materials",
+            "link": ""
+          }
+        },
+        "marquee_b8YGhM": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "interoperability",
+            "link": ""
+          }
+        },
+        "marquee_dpKij8": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "audiovisual",
+            "link": ""
+          }
+        },
+        "marquee_LWCdMK": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "text": "intention",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "marquee_bmAPcJ",
+        "marquee_nUYUp8",
+        "marquee_azyKi9",
+        "marquee_n9hMMA",
+        "marquee_7V8Lxq",
+        "marquee_JMXcXn",
+        "marquee_b8YGhM",
+        "marquee_dpKij8",
+        "marquee_LWCdMK"
+      ],
+      "settings": {
+        "show_marquee": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "marquee_speed": 25,
+        "padding_top_bottom_item": 23,
+        "padding_top_bottom_item_mobile": 15,
+        "marquee_background_color": "#000000",
+        "marquee_text_color": "#ffffff",
+        "show_border_marquee": false,
+        "marquee_font": "font_2",
+        "marquee_font_size": 23,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "600",
+        "marquee_font_style": "normal",
+        "marquee_text_transform": "uppercase"
+      }
+    },
+    "halo_featured_brand_P3z7KA": {
+      "type": "halo-featured-brand",
+      "blocks": {
+        "brand_78RKw9": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-1.jpg",
+            "link": ""
+          }
+        },
+        "brand_tcHrnp": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-2.jpg",
+            "link": ""
+          }
+        },
+        "brand_Wh36n7": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-3.jpg",
+            "link": ""
+          }
+        },
+        "brand_iGNX7a": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-4.jpg",
+            "link": ""
+          }
+        },
+        "brand_QEBrY7": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-5.jpg",
+            "link": ""
+          }
+        },
+        "brand_TjnTct": {
+          "type": "brand",
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-6.jpg",
+            "link": ""
+          }
+        },
+        "brand_nRMqqc": {
+          "type": "brand",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-7.jpg",
+            "link": ""
+          }
+        },
+        "brand_fGe74K": {
+          "type": "brand",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/home16-brand-8.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "brand_78RKw9",
+        "brand_tcHrnp",
+        "brand_Wh36n7",
+        "brand_iGNX7a",
+        "brand_QEBrY7",
+        "brand_TjnTct",
+        "brand_nRMqqc",
+        "brand_fGe74K"
+      ],
+      "settings": {
+        "show_featured_brand": true,
+        "layout_style": "1",
+        "container": "1570",
+        "padding_top": 77,
+        "padding_bottom": 30,
+        "padding_top_tablet": 47,
+        "padding_bottom_tablet": 25,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": true,
+        "block_arrows": true,
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112
+      }
+    },
+    "164862400553606638": {
+      "type": "halo-featured-collection",
+      "blocks": {
+        "1648624004c2bc5929-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/Mega_Sale.jpg",
+            "title": "4.7 MEGA SALE with up to 60% OFF",
+            "text": "Celebrating America's Independence Day, we sale off all categories",
+            "btn": "8",
+            "btn_text": "Discover"
+          }
+        },
+        "1648624004c2bc5929-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/Discount-tag.jpg",
+            "title": "Anniversary Years Sale Event",
+            "text": "Every year, the store celebrates founding day and sale off during a week up to 45%",
+            "btn": "8",
+            "btn_text": "Take part in"
+          }
+        }
+      },
+      "block_order": [
+        "1648624004c2bc5929-0",
+        "1648624004c2bc5929-1"
+      ],
+      "settings": {
+        "show_featured_collection": true,
+        "block_bg": "",
+        "container": "1570",
+        "padding_top": 34,
+        "padding_bottom": 100,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Special Event",
+        "block_text": "",
+        "btn_header": "1",
+        "button_title": "",
+        "button_link": "",
+        "block_title_align": "left",
+        "block_layout": "grid",
+        "block_mobile_layout": "grid",
+        "col": "wide",
+        "link_title": "",
+        "link_url": "",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "block_dots_mobi": false,
+        "block_arrows_mobi": true,
+        "layout_style": "3",
+        "show_featured_collection_absolute": false,
+        "transparent_button": false,
+        "show_icon_button": false,
+        "align": "left",
+        "background_color": "",
+        "text_color": "#202020",
+        "title_color": "#202020",
+        "title_font": "font_2",
+        "title_font_size": 28,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "halo_before_after_slider_zDiApU": {
+      "type": "halo-before-after-slider",
+      "settings": {
+        "show_before_after_slider": true,
+        "style": "3",
+        "container": "1570",
+        "padding_top": 66,
+        "padding_bottom": 80,
+        "padding_top_tablet": 35,
+        "padding_bottom_tablet": 50,
+        "padding_top_mobile": 25,
+        "padding_bottom_mobile": 35,
+        "background_color": "#ebebeb",
+        "image": "shopify://shop_images/Before-home16.jpg",
+        "image_2": "shopify://shop_images/After-home16.jpg",
+        "title": "PROJECTS",
+        "text": "She packed her seven versalia, put her initial into the belt and made herself on the way. When she reached the first hills of the Italic Mountains, she had a  last view back on the skyline of her hometown Bookmarksgrove, the headline of Alphabet Village and the subline of her own road, the Line Lane. A small river  named Duden flows by their place and supplies it with the necessary regelialia.",
+        "button_text": "",
+        "button_url": "",
+        "button_style": "2",
+        "transparent_button": false,
+        "button_width": 200,
+        "title_align": "left",
+        "title_font": "font_2",
+        "title_font_size": 40,
+        "title_mobile_font_size": 25,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 21,
+        "text_mobile_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "halo_home_product_tabs_i4PEnf": {
+      "type": "halo-home-product-tabs",
+      "blocks": {
+        "tab_Amp3yh": {
+          "type": "tab",
+          "settings": {
+            "title": "All",
+            "collection": "home-16-new-arrivals"
+          }
+        },
+        "tab_tYqtBU": {
+          "type": "tab",
+          "settings": {
+            "title": "Gorcery",
+            "collection": "home-16-gorcery"
+          }
+        },
+        "tab_Un9W7A": {
+          "type": "tab",
+          "settings": {
+            "title": "Electronics",
+            "collection": "home-16-electronics"
+          }
+        },
+        "tab_YdM8q3": {
+          "type": "tab",
+          "settings": {
+            "title": "Earphones",
+            "collection": "home-16-earphones"
+          }
+        }
+      },
+      "block_order": [
+        "tab_Amp3yh",
+        "tab_tYqtBU",
+        "tab_Un9W7A",
+        "tab_YdM8q3"
+      ],
+      "settings": {
+        "show_product_tabs_block": true,
+        "layout_style": "2",
+        "container": "1570",
+        "padding_top": 90,
+        "padding_bottom": 100,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 55,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 40,
+        "block_title": "New Arrivals",
+        "block_text": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_limit": 7,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "title_tab_font_size": 18,
+        "title_tab_font_weight": "600",
+        "title_tab_transform": "none",
+        "title_color": "#5b5b5b",
+        "title_color_active": "#3000ff",
+        "block_per_row": "4",
+        "block_show": "3.6",
+        "block_dots": true,
+        "block_arrows": true
+      }
+    },
+    "halo_fullwidth_banner_zfgUYh": {
+      "type": "halo-fullwidth-banner",
+      "blocks": {
+        "image_RjpfFY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Full_Width_Banner_-_Home_16_-_1.jpg",
+            "mobile_image": "shopify://shop_images/Full_Width_Banner_-_Home_16_-_2.jpg",
+            "image_behavior": "none",
+            "title": "",
+            "text": "",
+            "subtitle": "",
+            "btn": "2",
+            "btn_text": "",
+            "link": "shopify://collections",
+            "position": "center",
+            "align": "center",
+            "show_video": true,
+            "video_style": "3",
+            "video_id": "video_youtube",
+            "video_link": "_9VUPq3SxOc",
+            "video_mp4_link": "",
+            "transparent_button": false,
+            "background_color": "",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_2",
+            "title_font_size": 26,
+            "title_mobile_font_size": 20,
+            "title_font_weight": "700",
+            "title_text_transform": "none",
+            "text_font_size": 14,
+            "text_font_weight": "600",
+            "text_text_transform": "uppercase"
+          }
+        }
+      },
+      "block_order": [
+        "image_RjpfFY"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_section": 20,
+        "show_hoverImage": false
+      }
+    },
+    "halo_marquee_promotion_im4j7n": {
+      "type": "halo-marquee-promotion",
+      "blocks": {
+        "marquee_jdCert": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify://shop_images/marquee-1.png",
+            "text": "",
+            "link": ""
+          }
+        },
+        "marquee_mMEzYa": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify://shop_images/marquee-2.png",
+            "text": "",
+            "link": ""
+          }
+        },
+        "marquee_ipDY3z": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify://shop_images/marquee-3.png",
+            "text": "",
+            "link": ""
+          }
+        },
+        "marquee_XYcUPQ": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify://shop_images/marquee-4.png",
+            "text": "",
+            "link": ""
+          }
+        },
+        "marquee_pWG3Lf": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify://shop_images/marquee-5.png",
+            "text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "marquee_jdCert",
+        "marquee_mMEzYa",
+        "marquee_ipDY3z",
+        "marquee_XYcUPQ",
+        "marquee_pWG3Lf"
+      ],
+      "settings": {
+        "show_marquee": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "marquee_speed": 25,
+        "padding_top_bottom_item": 58,
+        "padding_top_bottom_item_mobile": 28,
+        "marquee_background_color": "",
+        "marquee_text_color": "#ffffff",
+        "show_border_marquee": true,
+        "marquee_font": "font_2",
+        "marquee_font_size": 24,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "700",
+        "marquee_font_style": "italic",
+        "marquee_text_transform": "none"
+      }
+    },
+    "halo_home_product_tabs_yt7nny": {
+      "type": "halo-home-product-tabs",
+      "blocks": {
+        "tab_hYzxTn": {
+          "type": "tab",
+          "settings": {
+            "title": "All",
+            "collection": "home-16-featured"
+          }
+        },
+        "tab_GFYKcj": {
+          "type": "tab",
+          "settings": {
+            "title": "Audio",
+            "collection": "home-16-audio"
+          }
+        },
+        "tab_j9bF3Q": {
+          "type": "tab",
+          "settings": {
+            "title": "Fliming",
+            "collection": "home-16-filming"
+          }
+        },
+        "tab_HH48Kz": {
+          "type": "tab",
+          "settings": {
+            "title": "Electronics",
+            "collection": "home-16-electronics"
+          }
+        }
+      },
+      "block_order": [
+        "tab_hYzxTn",
+        "tab_GFYKcj",
+        "tab_j9bF3Q",
+        "tab_HH48Kz"
+      ],
+      "settings": {
+        "show_product_tabs_block": true,
+        "layout_style": "2",
+        "container": "1570",
+        "padding_top": 80,
+        "padding_bottom": 85,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Featured",
+        "block_text": "",
+        "block_title_align": "left",
+        "block_layout": "slider",
+        "col": "narrow",
+        "block_limit": 7,
+        "block_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "show_add_to_cart": true,
+        "title_tab_font_size": 18,
+        "title_tab_font_weight": "600",
+        "title_tab_transform": "none",
+        "title_color": "#5b5b5b",
+        "title_color_active": "#3000ff",
+        "block_per_row": "4",
+        "block_show": "3.5",
+        "block_dots": true,
+        "block_arrows": true
+      }
+    },
+    "halo_fullwidth_banner_2_L3tEbV": {
+      "type": "halo-fullwidth-banner-2",
+      "blocks": {
+        "title_hza36p": {
+          "type": "title",
+          "settings": {
+            "title": "Special Offer Limited",
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "rich_text_j3BCAU": {
+          "type": "rich_text",
+          "settings": {
+            "rich_text": "<p>Finish your order with coupon to save <a href=\"/products/product-12-sample-sundry-items-for-sale\" title=\"(Product 12) Sample - Sundry Items For Sale\">EXTRA 15% OFF</a> </p><p>Hurry up, clock is couning!</p>",
+            "padding_top": 0,
+            "padding_bottom": 65
+          }
+        },
+        "countdown_VbkdcX": {
+          "type": "countdown",
+          "settings": {
+            "countdown_time": "OCT 31, 2024 18:00:00",
+            "padding_top": 0,
+            "padding_bottom": 100
+          }
+        },
+        "button_kDrfMe": {
+          "type": "button",
+          "settings": {
+            "btn": "8",
+            "btn_text": "GRAB DEALS NOW",
+            "link": "shopify://collections"
+          }
+        }
+      },
+      "block_order": [
+        "title_hza36p",
+        "rich_text_j3BCAU",
+        "countdown_VbkdcX",
+        "button_kDrfMe"
+      ],
+      "settings": {
+        "show_fullwidth_banner": true,
+        "layout_style": "2",
+        "container": "1570",
+        "padding_top": 55,
+        "padding_bottom": 5,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 5,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 5,
+        "padding_top_section": 30,
+        "image": "shopify://shop_images/Full_Width_Banner_2_-_Home_16.jpg",
+        "mobile_image": "shopify://shop_images/Full_Width_Banner_2_-_Home_16_-_Mobile.jpg",
+        "image_behavior": "ambient",
+        "position": "center",
+        "align": "center",
+        "transparent_button": false,
+        "background_color": "",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "title_font": "font_2",
+        "title_font_size": 60,
+        "title_tablet_font_size": 28,
+        "title_mobile_font_size": 20,
+        "title_font_weight": "700",
+        "title_text_transform": "uppercase",
+        "text_font_size": 18,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "countdown_background_color": "",
+        "countdown_text_color": "#ffffff",
+        "countdown_font": "font_2",
+        "countdown_font_size": 48,
+        "countdown_font_weight": "400",
+        "countdown_text_transform": "capitalize",
+        "marquee_position": "absolute",
+        "marquee_background_color": "#092124",
+        "marquee_text_color": "#ffffff",
+        "marquee_font": "font_2",
+        "marquee_font_size": 24,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "700",
+        "marquee_font_style": "italic",
+        "marquee_text_transform": "none"
+      }
+    },
+    "halo_testimonial_3_PEtHKB": {
+      "type": "halo-testimonial-3",
+      "blocks": {
+        "testimonial_FyKkHX": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Miran Hasune Kimonkai",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo maecenas accumsan lacus vel facilisis.",
+            "rating": "star5",
+            "subtext": "Marketer"
+          }
+        },
+        "testimonial_UDKU3A": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Annie Lee",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo maecenas accumsan lacus vel facilisis.",
+            "rating": "star5",
+            "subtext": "Officer"
+          }
+        },
+        "testimonial_VXbnQf": {
+          "type": "testimonial",
+          "settings": {
+            "name": "John Smith",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.",
+            "rating": "star5",
+            "subtext": "Staff"
+          }
+        },
+        "testimonial_wGwyKQ": {
+          "type": "testimonial",
+          "settings": {
+            "name": "David Nhu",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum",
+            "rating": "star5",
+            "subtext": "Leader"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_FyKkHX",
+        "testimonial_UDKU3A",
+        "testimonial_VXbnQf",
+        "testimonial_wGwyKQ"
+      ],
+      "settings": {
+        "show_testimonial": true,
+        "style": "3",
+        "container": "full",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_top_tablet": 60,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Top Reviews",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_dots": true,
+        "block_arrows": true,
+        "text_font": "font_2",
+        "text_font_size": 18,
+        "text_mobile_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "capitalize",
+        "text_color": "#2d2d2d",
+        "subtext_color": "#3000ff"
+      }
+    },
+    "halo_popular_categories_Kfgdch": {
+      "type": "halo-popular-categories",
+      "blocks": {
+        "collection_gYMg4q": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-1.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "Immersive audio. Advanced intelligence.",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "Hot Deals",
+            "label_bg_color": "#ff0000",
+            "label_color": "#ffffff"
+          }
+        },
+        "collection_jAnmfG": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-2.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "",
+            "label_bg_color": "#FFFFFF",
+            "label_color": "#808080"
+          }
+        },
+        "collection_XXxTpq": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-3.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "Trending",
+            "label_bg_color": "#0e61ff",
+            "label_color": "#ffffff"
+          }
+        },
+        "collection_ym8HHi": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-4.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "Customer Choice",
+            "label_bg_color": "#ffcc00",
+            "label_color": "#ffffff"
+          }
+        },
+        "collection_3iyXGa": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-5.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "",
+            "label_bg_color": "#FFFFFF",
+            "label_color": "#808080"
+          }
+        },
+        "collection_NRn6HV": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "image": "shopify://shop_images/popular-image-3.jpg",
+            "link": "",
+            "block_title": "Banner Title",
+            "text": "",
+            "link_title": "",
+            "url_title": "",
+            "label_text": "Trending",
+            "label_bg_color": "#0e61ff",
+            "label_color": "#ffffff"
+          }
+        },
+        "marquee_RKNghz": {
+          "type": "marquee",
+          "settings": {
+            "marquee_direction_style": "1",
+            "marquee_speed": 50,
+            "marquee_background_color": "",
+            "marquee_text_color": "#ebebeb",
+            "marquee_font": "font_2",
+            "marquee_font_size": 120,
+            "marquee_mobile_font_size": 60,
+            "marquee_font_weight": "700",
+            "marquee_font_style": "normal",
+            "marquee_text_transform": "uppercase",
+            "text_1": "CREATIVE",
+            "link_1": "",
+            "text_style_1": "1",
+            "text_2": "Article",
+            "link_2": "",
+            "text_style_2": "2",
+            "text_3": "Modern",
+            "link_3": "",
+            "text_style_3": "1",
+            "text_4": "Tecnological",
+            "link_4": "",
+            "text_style_4": "2",
+            "padding_top": 32,
+            "padding_bottom": 0
+          }
+        },
+        "marquee_LqKRCE": {
+          "type": "marquee",
+          "settings": {
+            "marquee_direction_style": "2",
+            "marquee_speed": 50,
+            "marquee_background_color": "",
+            "marquee_text_color": "#ebebeb",
+            "marquee_font": "font_2",
+            "marquee_font_size": 120,
+            "marquee_mobile_font_size": 60,
+            "marquee_font_weight": "700",
+            "marquee_font_style": "normal",
+            "marquee_text_transform": "uppercase",
+            "text_1": "CREATIVE",
+            "link_1": "",
+            "text_style_1": "1",
+            "text_2": "Article",
+            "link_2": "",
+            "text_style_2": "2",
+            "text_3": "Modern",
+            "link_3": "",
+            "text_style_3": "1",
+            "text_4": "Tecnological",
+            "link_4": "",
+            "text_style_4": "2",
+            "padding_top": 0,
+            "padding_bottom": 47
+          }
+        }
+      },
+      "block_order": [
+        "collection_gYMg4q",
+        "collection_jAnmfG",
+        "collection_XXxTpq",
+        "collection_ym8HHi",
+        "collection_3iyXGa",
+        "collection_NRn6HV",
+        "marquee_RKNghz",
+        "marquee_LqKRCE"
+      ],
+      "settings": {
+        "layout_style": "2",
+        "container": "1570",
+        "padding_top": 8,
+        "padding_bottom": 0,
+        "padding_top_tablet": 6,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 4,
+        "padding_bottom_mobile": 0,
+        "block_title": "Popular Categories",
+        "block_text": "Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit  quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posuere  imperdiet, leo.",
+        "block_title_align": "left",
+        "btn_text": "Sign up for new discount and premium voucher FREE, straight to your inbox.",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "grid_style": "1",
+        "grid_col": "narrow",
+        "item_per_row": "3",
+        "block_show": "4",
+        "block_arrows": false,
+        "block_arrows_mobi": false,
+        "pagination_type": "progress",
+        "enable_pagination_type": "all",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "show_collection_product_count": false,
+        "show_featured_collection_absolute": true,
+        "align": "left",
+        "bg_color": "#000",
+        "color_background_progress": "#FFFFFF",
+        "text_color": "#ffffff",
+        "title_color": "#ffffff",
+        "link_color": "#ffffff",
+        "title_font": "font_1",
+        "title_font_size": 17,
+        "title_font_weight": "600",
+        "title_text_transform": "none",
+        "content_font_size": 22,
+        "content_font_weight": "400",
+        "content_text_transform": "none",
+        "text_font_size": 14,
+        "text_font_weight": "600",
+        "text_text_transform": "uppercase",
+        "padding_top_content": 0,
+        "padding_top_tablet_content": 0,
+        "padding_top_mobile_content": 0
+      }
+    },
+    "halo_collapsible_content_2_eiFmkE": {
+      "type": "halo-collapsible-content-2",
+      "blocks": {
+        "tab_NXTY7c": {
+          "type": "tab",
+          "settings": {
+            "title": "Preferential policy  for customers",
+            "icon": "<svg viewbox=\"0 0 192.05 233.83\" id=\"icon-shield\">\n        <g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path d=\"M191.84,53c0-5.42-2.29-9.1-7.11-11.47C157.32,28.06,130,14.36,102.4,1.29a17.1,17.1,0,0,0-13,0C62,14.2,34.89,27.79,7.65,41.12,2.35,43.71,0,47.69.05,53.64.23,67,.1,80.3.1,93.63c0,11.36-.26,22.73.06,34.09.78,28,12.34,50.64,35,67,17.16,12.41,35,23.91,52.38,36,5.78,4,11,4.14,16.84.07,17.37-12.11,35.13-23.69,52.34-36,21.71-15.59,33.76-37.18,34.78-63.8C192.54,105,191.76,79,191.84,53Zm-56.39,50.41c-9.54,9.9-19.38,19.52-29.09,29.25-4.17,4.17-8.22,8.46-12.55,12.45-5.77,5.31-11.22,5.47-16.79.17q-10.68-10.16-20.74-20.93c-4.87-5.21-4.81-11.49-.46-15.81s10.69-4.22,15.83.59c4.45,4.17,8.5,8.76,13.51,14l29.75-29.88c1.7-1.7,3.33-3.47,5.12-5.06,5.43-4.86,11.36-5.2,15.85-1C140.54,91.5,140.63,98,135.45,103.41Z\"></path></g></g>\n    </svg>",
+            "question_1": "Prizes for members with high cumulative points",
+            "answer_1": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_2": "Discount coupons, preferential purchases for members of all levels",
+            "answer_2": "<p>Once you are a member, discount codes will be sent directly to your email and shopping account, which you can use at checkout. Not only that, the higher \nthe value of the products, the higher the gift will be for your next purchases. (Discount code is only applicable to individual accounts and cannot be used \nfor other accounts)</p>",
+            "question_3": "What kitchen equipments do you offer?",
+            "answer_3": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_4": "Do you charge for consultations?",
+            "answer_4": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_5": "",
+            "answer_5": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>"
+          }
+        },
+        "tab_eNH36i": {
+          "type": "tab",
+          "settings": {
+            "title": "Profesional Customer Service",
+            "icon": "<svg viewbox=\"0 0 464.67 511.97\" id=\"icon-headphone\">\n        <defs></defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M118.68,370.47a51.07,51.07,0,0,1-2.77,16.65,49,49,0,0,1-76.65,22.55c-.63-.49-1.22-1.47-2.06-1.1s-.44,1.49-.45,2.27q0,23.87,0,47.74a15.07,15.07,0,0,0,14.48,15c15.9.59,31.82.09,47.73.28,2.41,0,3-1.42,3.73-3.16,4.79-11.62,13.55-18.42,26-19.1a522.75,522.75,0,0,1,53.7,0,30,30,0,0,1,28.21,29.55,30.4,30.4,0,0,1-30.08,30.81c-16.75.05-33.49,0-50.24,0a19.06,19.06,0,0,1-4.48-.23c-11.12-2.69-19.41-8.81-23.44-19.86a2.74,2.74,0,0,0-3.1-2.07q-23.13.11-46.24,0c-5.38,0-10.65-.87-15.41-3.49-11-6-16.82-15.27-16.83-27.94q0-34.25,0-68.48c0-2.36-.6-3.23-3.06-3.15h-.17A16.4,16.4,0,0,1,.65,370.29C.78,335.2,0,258.91,0,257.45.09,245-.17,232.63.23,220.22A231.48,231.48,0,0,1,6.05,175a220.91,220.91,0,0,1,16.86-47.26A230.94,230.94,0,0,1,121.18,26.19a217,217,0,0,1,38.09-15.93,211.76,211.76,0,0,1,32-7.38A288.28,288.28,0,0,1,225.55,0c6.65-.17,24.28.21,30.94.79a241.53,241.53,0,0,1,34.43,5.49A216,216,0,0,1,334,21.53a226.09,226.09,0,0,1,55.33,37,230.7,230.7,0,0,1,44,53.87,224.75,224.75,0,0,1,28.2,78,249,249,0,0,1,3,39.05c.08,9.41.05,18.83,0,28.24,0,1.29.6,77.72-.83,112.86-.37,9-10.74,16.13-19.76,16.18h-.16a3,3,0,0,0-3.27,2.24,48.76,48.76,0,0,1-61.16,28.65C359.19,411,346,392.38,345.9,371q-.16-48.5,0-97a49.92,49.92,0,0,1,2.8-16.39,48.9,48.9,0,0,1,72-25.64c.58.35,1.1,1.24,1.95.77s.59-1.49.57-2.28c-.13-5.41-.23-10.83-.48-16.23a160.28,160.28,0,0,0-3.26-24.71,186.24,186.24,0,0,0-135-142.31,182.34,182.34,0,0,0-37.4-5.71c-16-.79-42.94.47-58.64,3.72a180.05,180.05,0,0,0-31.83,9.84A186.09,186.09,0,0,0,55.37,156.12a178.81,178.81,0,0,0-9.71,31.1c-1.35,6.35-2.35,12.73-3.13,19.18-1,8.21-.94,16.45-1.21,24.68-.06,1.88.6,2.14,2.23,1.12a47.53,47.53,0,0,1,21.73-7.34c14.89-1.21,27.76,3.32,38.46,13.59,10,9.56,14.78,21.54,14.91,35.29.14,16.17,0,32.33,0,48.49S118.69,354.39,118.68,370.47Z\"></path></g></g>\n    </svg>",
+            "question_1": "Question",
+            "answer_1": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_2": "Question",
+            "answer_2": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_3": "Question",
+            "answer_3": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_4": "Question",
+            "answer_4": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_5": "Question",
+            "answer_5": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>"
+          }
+        },
+        "tab_TLKDrn": {
+          "type": "tab",
+          "settings": {
+            "title": "Preferential policy  for customers",
+            "icon": "<svg viewbox=\"0 0 490.65 491.39\" id=\"icon-return\">\n        <defs></defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M231.35,490.94c-7.58-.5-15.09-1.65-22.61-2.79a239.41,239.41,0,0,1-122.45-56c-43.55-37.31-71-84.31-81.85-140.63C1.6,276.75,1,261.51,0,246.45a15,15,0,0,1,15.23-16.22c8.8-.07,15.26,6.63,15.46,16,1.42,66.24,27,121.22,77.52,164.08,31.93,27.09,69.12,42.82,110.77,48.1,102.24,12.95,200.14-49.16,230.34-147.67,25.29-82.53,6.39-156.08-53.93-217.95-32.56-33.4-72.95-53.15-119.13-59.42C208.74,24.2,149.49,43,99,89c-.7.64-1.31,1.38-2.58,2.75,2.45.11,4.18.25,5.91.25,16.63,0,33.26,0,49.9,0,6.5,0,11.65,2.64,14.7,8.52a14.55,14.55,0,0,1-.66,15.19c-2.72,4.32-6.69,7-11.93,7-31.27.07-62.54.15-93.81,0-8.78,0-14.67-7.07-14.69-16.77q-.06-41.69,0-83.35c0-2.33-.07-4.66,0-7C46.26,6.8,53.09,0,61.51.13S76.6,7,76.64,16c.07,16.77,0,33.55,0,51.35,1.87-1.49,3.13-2.37,4.27-3.4Q137.15,12.83,212.39,2.33C337.8-15.31,458.32,69,484.8,192.86c2.42,11.33,3.42,23,5.11,34.44a228.46,228.46,0,0,1,0,37c-1.23,9.2-1.9,18.51-3.7,27.59q-16.65,84.35-82,140.37a238.71,238.71,0,0,1-122.32,55.86c-7.51,1.11-15,2.28-22.57,2.78A215.43,215.43,0,0,1,231.35,490.94Z\"></path><path class=\"cls-1\" d=\"M383.3,253.45q0,32.94,0,65.87c0,10.59-2.79,14.67-12.61,18.36Q312,359.73,253.33,381.75a21.45,21.45,0,0,1-16,0q-58.89-22.26-117.85-44.29c-9-3.38-12.15-7.65-12.16-17.14q-.08-67.12,0-134.24c0-9.31,3.11-13.74,11.71-17q59.15-22.21,118.29-44.43a21.23,21.23,0,0,1,15.9,0q58.86,22.23,117.81,44.19c9.19,3.44,12.18,7.79,12.2,17.68Q383.36,220,383.3,253.45ZM229.42,345.72a14.88,14.88,0,0,0,.38-1.84c0-33.26,0-66.52.14-99.78,0-3.1-1.67-3.8-4-4.66-14.92-5.54-29.8-11.2-44.7-16.79-14.1-5.29-28.22-10.55-42.63-15.93-.16,1.41-.37,2.36-.37,3.31,0,32.59,0,65.19-.11,97.78,0,3.52,1.75,4.49,4.41,5.48,17.71,6.58,35.39,13.26,53.09,19.88C206.76,337.33,217.9,341.44,229.42,345.72ZM352.17,206.84c-1.74.57-2.84.89-3.91,1.29-27.62,10.37-55.2,20.82-82.88,31-3.62,1.33-4.71,3-4.7,6.73.15,31.59.08,63.18.1,94.77,0,1.56.19,3.13.31,5,1.53-.49,2.47-.74,3.38-1.08,27.94-10.46,55.87-21,83.86-31.33,3.18-1.18,4.18-2.79,4.17-6.16-.13-31.92-.08-63.84-.09-95.76C352.41,210,352.28,208.71,352.17,206.84Zm-185-22.8a25.51,25.51,0,0,0,2.44,1.36c24.37,9.13,48.73,18.29,73.16,27.26a9.59,9.59,0,0,0,6.07-.24c16.66-6.11,33.25-12.4,49.86-18.64L324,184.22c-26.42-9.9-51.72-19.39-77-28.81a5.06,5.06,0,0,0-3.26,0C218.43,164.83,193.14,174.31,167.16,184Z\"></path></g></g>\n    </svg>",
+            "question_1": "Question",
+            "answer_1": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_2": "Question",
+            "answer_2": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_3": "Question",
+            "answer_3": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_4": "Question",
+            "answer_4": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>",
+            "question_5": "Question",
+            "answer_5": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_NXTY7c",
+        "tab_eNH36i",
+        "tab_TLKDrn"
+      ],
+      "settings": {
+        "show_collapsible_content": true,
+        "background_color": "#000",
+        "style": "2",
+        "container": "1370",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 60,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 30,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "title_tab_font_size": 22,
+        "title_tab_font_size_mobile": 15,
+        "title_tab_font_weight": "600",
+        "title_tab_transform": "uppercase",
+        "title_color": "#ffffff",
+        "title_color_active": "#000000",
+        "title_content_font_size": 16,
+        "title_content_font_weight": "600",
+        "title_content_transform": "uppercase",
+        "title_content_color": "#ffffff",
+        "icon_color": "#ffffff",
+        "bg_icon_color": "#000000",
+        "icon_color_active": "#ffffff",
+        "bg_icon_color_active": "#000000"
+      }
+    },
+    "1648778889bf4dd700": {
+      "type": "halo-banner-with-custom-link-2",
+      "blocks": {
+        "1648778889c047c2c9-0": {
+          "type": "link",
+          "settings": {
+            "link_text": "Smart Watch",
+            "link": "shopify://collections/all"
+          }
+        },
+        "1648778889c047c2c9-1": {
+          "type": "link",
+          "settings": {
+            "link_text": "Keyboard",
+            "link": "shopify://collections/all"
+          }
+        },
+        "1648778889c047c2c9-2": {
+          "type": "link",
+          "settings": {
+            "link_text": "Headphone",
+            "link": "shopify://collections/all"
+          }
+        },
+        "898f04aa-09ea-4677-b616-9fda6ac89b32": {
+          "type": "link",
+          "settings": {
+            "link_text": "Bluetooth Speaker",
+            "link": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "1648778889c047c2c9-0",
+        "1648778889c047c2c9-1",
+        "1648778889c047c2c9-2",
+        "898f04aa-09ea-4677-b616-9fda6ac89b32"
+      ],
+      "settings": {
+        "show_banner_with_custom_link": true,
+        "background_color": "#000000",
+        "padding_top": 40,
+        "padding_bottom": 45,
+        "padding_top_tablet": 30,
+        "padding_bottom_tablet": 25,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 15,
+        "container": "1570",
+        "style": "4",
+        "image": "shopify://shop_images/banner-full.jpg",
+        "mobile_image": "shopify://shop_images/banner-full.jpg",
+        "subtitle": "",
+        "title": "New technology  every day",
+        "description": "Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur  ligula sapien, tincidunt non, euismod vitae, posuere imperdiet, leo. Neque porro quisquam  est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non  numquam eius modi tempora incidunt ut labore et dolore magnam quaerat voluptatem.",
+        "label": "",
+        "link_title": "",
+        "link": "",
+        "button_style": "link",
+        "transparent_button": false,
+        "button_width": 300,
+        "banner_position": "full",
+        "alignment": "left",
+        "title_font": "font_2",
+        "title_font_size": 60,
+        "title_mobile_font_size": 22,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase",
+        "sub_title_font": "font_2",
+        "sub_title_font_size": 24,
+        "sub_title_font_weight": "400",
+        "sub_title_text_transform": "uppercase",
+        "link_font_size": 24,
+        "link_font_size_mobile": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "title_color": "#ffffff",
+        "text_color": "#ffffff",
+        "btn_bg": "",
+        "btn_color": "#ffffff",
+        "btn_border_color": "rgba(0,0,0,0)",
+        "btn_box_shadow": "none"
+      }
+    }
+  },
+  "order": [
+    "1649380570ebf53ff3",
+    "1649898966276388cf",
+    "halo_marquee_promotion_ReEdM3",
+    "halo_featured_brand_P3z7KA",
+    "164862400553606638",
+    "halo_before_after_slider_zDiApU",
+    "halo_home_product_tabs_i4PEnf",
+    "halo_fullwidth_banner_zfgUYh",
+    "halo_marquee_promotion_im4j7n",
+    "halo_home_product_tabs_yt7nny",
+    "halo_fullwidth_banner_2_L3tEbV",
+    "halo_testimonial_3_PEtHKB",
+    "halo_popular_categories_Kfgdch",
+    "halo_collapsible_content_2_eiFmkE",
+    "1648778889bf4dd700"
+  ]
+}

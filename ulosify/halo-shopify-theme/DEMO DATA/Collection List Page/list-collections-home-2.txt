@@ -1,0 +1,205 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-1_c33fe61c-b036-4be6-a53c-f8c58f290fff.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "new arrivals",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-2_798337a3-19b7-420a-ab08-19d0ea0fa12a.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "new arrivals",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banner-3_f18ba60d-1c91-426c-a697-3ebd5b6cb64c.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "swimwears",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "9344b705-95a2-4905-9198-f17a8c607b33": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banner-4_0f0522bc-21d4-4f8f-9bc6-ca2b40ba8670.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "coats",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-5_55bc4c77-fa1c-4fd7-bc91-132debb1a105.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Suits",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/banner-6_d00b663d-f801-4f77-bce8-4aca9b9236f4.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "coats",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/banner-7_29ad9f43-3ec2-40dc-961c-be84dd6f70e3.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "sleepwears",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "808eb38c-75f3-490b-ac13-086dc2c4a002": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-8_92ea86ef-cf39-4045-8428-a333ce5bf8ed.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Tops",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "11c1d052-b512-4b75-86e2-fc099d9468e3": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/banner-9_339f35bf-3b76-4110-9083-d40265eaa3b7.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Shoes",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "0cdbe777-94b0-4cd4-b085-9da0fe5317db": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/banner-10_fff3b912-7394-4045-99cc-83a46d0373d9.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "accessories",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "f98fd74d-7081-46d2-b83d-fe334b57306d": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/banner-11_2afc7f26-b255-41c9-a7b0-e6235b38a0a5.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "25c31201-b22b-4e5d-83ca-b5afe86f9494": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/banner-12_a7749327-ef16-4e9a-8f8c-1b1edc18753b.png",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "",
+            "link_title": "",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e",
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5",
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f",
+        "9344b705-95a2-4905-9198-f17a8c607b33",
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82",
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13",
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff",
+        "808eb38c-75f3-490b-ac13-086dc2c4a002",
+        "11c1d052-b512-4b75-86e2-fc099d9468e3",
+        "0cdbe777-94b0-4cd4-b085-9da0fe5317db",
+        "f98fd74d-7081-46d2-b83d-fe334b57306d",
+        "25c31201-b22b-4e5d-83ca-b5afe86f9494"
+      ],
+      "settings": {
+        "layout": "grid",
+        "show_breadcrumb": true,
+        "breadcrumb_alignment": "left",
+        "show_page_title": true,
+        "page_title_alignment": "center",
+        "container": "1770",
+        "padding_top": 0,
+        "padding_bottom": 54,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 34,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 34,
+        "type": "custom",
+        "item_per_row": "4",
+        "masonry_col": "strait",
+        "grid_style": "1",
+        "sort": "alphabetical",
+        "grid_col": "strait",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "content_style": "2",
+        "show_collection_title": false,
+        "show_collection_product_count": false,
+        "align": "center",
+        "bg_color": "rgba(0,0,0,0)",
+        "text_color": "#808080",
+        "title_color": "#000000",
+        "title_font": "font_1",
+        "title_font_size": 20,
+        "title_font_weight": "900",
+        "title_text_transform": "uppercase"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

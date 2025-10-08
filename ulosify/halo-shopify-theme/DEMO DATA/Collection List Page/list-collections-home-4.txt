@@ -1,0 +1,165 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/collection-list-1_2be7b42f-b699-410a-99b5-e4be51a86e67.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "new arrivals",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/collection-list-2_933df6ce-6cfb-4532-8380-abf937e413dd.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "makeup",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/collection-list-3_e604cecd-bb43-426c-895d-ed9c65d64988.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "skincare",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "9344b705-95a2-4905-9198-f17a8c607b33": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/collection-list-4_181b9efb-c082-4e91-8361-72ebcd50851a.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "hair",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82": {
+          "type": "collection",
+          "settings": {
+            "collection": "amet-pretium-magna",
+            "image": "shopify:\/\/shop_images\/collection-list-5_97fb1b86-3e04-4c77-946b-e5fe14153f96.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "fragrance",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13": {
+          "type": "collection",
+          "settings": {
+            "collection": "vivamus-mollis",
+            "image": "shopify:\/\/shop_images\/collection-list-6_bbaf8bf1-bbb8-46f9-ae56-1563d19d069c.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "tools & brushes",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff": {
+          "type": "collection",
+          "settings": {
+            "collection": "finibus-luctus",
+            "image": "shopify:\/\/shop_images\/collection-list-7_9510171c-01b4-4219-af86-7a1193e91aa1.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "bath & body",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "808eb38c-75f3-490b-ac13-086dc2c4a002": {
+          "type": "collection",
+          "settings": {
+            "collection": "aenean-at-purus",
+            "image": "shopify:\/\/shop_images\/collection-list-8_2464ff7b-4c51-459d-9e89-9fa84c338e3e.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "gift sets",
+            "link_title": "",
+            "url_title": ""
+          }
+        },
+        "11c1d052-b512-4b75-86e2-fc099d9468e3": {
+          "type": "collection",
+          "settings": {
+            "collection": "pretium-condimentum",
+            "image": "shopify:\/\/shop_images\/collection-list-9_23794d75-e03c-484c-9e65-cd7e34d675a8.jpg",
+            "link": "shopify:\/\/pages\/new-arrivals",
+            "sub_title": "",
+            "block_title": "Cosmetic",
+            "link_title": "",
+            "url_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "cd24f24a-2c6e-49a9-98e5-8ecafa73794e",
+        "991b2fc3-1273-482b-a158-6ee1caf0b9a5",
+        "d0e54d6e-3086-4287-b6e2-f700c1e6eb6f",
+        "9344b705-95a2-4905-9198-f17a8c607b33",
+        "6254ce7a-700f-486e-8a6f-ebdfdd898e82",
+        "7dc17394-3bd9-4559-b9cb-ef06dcbfba13",
+        "2c4ede8c-b870-41a6-baaa-60ada19d91ff",
+        "808eb38c-75f3-490b-ac13-086dc2c4a002",
+        "11c1d052-b512-4b75-86e2-fc099d9468e3"
+      ],
+      "settings": {
+        "colors_bg": "",
+        "layout": "grid",
+        "show_breadcrumb": false,
+        "breadcrumb_alignment": "left",
+        "show_page_title": true,
+        "page_title_alignment": "center",
+        "container": "1370",
+        "padding_top": 51,
+        "padding_bottom": 67,
+        "padding_top_tablet": 51,
+        "padding_bottom_tablet": 67,
+        "padding_top_mobile": 41,
+        "padding_bottom_mobile": 57,
+        "type": "custom",
+        "item_per_row": "3",
+        "masonry_col": "strait",
+        "grid_style": "1",
+        "sort": "alphabetical",
+        "grid_col": "wide",
+        "image_ratio": "adapt",
+        "portrait_aspect_ratio": 112,
+        "content_style": "2",
+        "show_collection_title": false,
+        "show_collection_product_count": false,
+        "align": "center",
+        "bg_color": "#ffffff",
+        "text_color": "#808080",
+        "title_color": "#010101",
+        "title_font": "body_font",
+        "title_font_size": 15,
+        "title_font_weight": "600",
+        "title_text_transform": "uppercase"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

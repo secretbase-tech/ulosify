@@ -1,0 +1,203 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "62ba7027-5256-4015-945e-a295bb0d6bc7": {
+      "type": "halo-newsletter",
+      "blocks": {
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-0": {
+          "type": "text",
+          "settings": {
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "newsletter_heading": "Stay connected",
+            "padding_top_heading": 0,
+            "padding_bottom_heading": 0,
+            "newsletter_text": "",
+            "padding_top_text": 0,
+            "padding_bottom_text": 0
+          }
+        },
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-1": {
+          "type": "newsletter",
+          "settings": {
+            "show_newsletter": true,
+            "layout": "2",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "newsletter_text_2": "",
+            "newsletter_bg": "#000000",
+            "newsletter_color": "#ffffff",
+            "newsletter_border": "#c7c7c7",
+            "newsletter_btn_bg": "",
+            "newsletter_btn_color": "#202020",
+            "newsletter_btn_border": "#505050"
+          }
+        },
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-2": {
+          "type": "icon",
+          "settings": {
+            "choose_icon": "social-icon",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "show_social": true,
+            "choose_style_social": "2",
+            "choose_social_align": "right",
+            "social_bg": "",
+            "social_color": "#000000",
+            "social_bg_hover": "#000",
+            "social_color_hover": "#ffffff",
+            "show_icon_with_text": true,
+            "icon_with_text_heading": "Member's benifits",
+            "icon_with_text_icon": "",
+            "icon_with_text_text": "Accusamus et iusto odio lorem voluptatum.",
+            "icon_with_text_link_text": "Register now",
+            "icon_with_text_link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-0",
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-1",
+        "sections--15387180990600__62ba7027-5256-4015-945e-a295bb0d6bc7-1680489995ec512769-2"
+      ],
+      "settings": {
+        "show_newsletter": true,
+        "container": "1570",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "choose_style": "horizontal",
+        "show_border": false,
+        "text_align": "left",
+        "heading_font": "font_1",
+        "heading_font_size": 23,
+        "heading_font_weight": "700",
+        "heading_text_transform": "uppercase",
+        "heading_font_style": "normal",
+        "link_font": "font_1",
+        "link_font_size": 15,
+        "link_font_weight": "400",
+        "link_text_transform": "none",
+        "block_bg": "linear-gradient(90deg, rgba(115, 255, 172, 1), rgba(212, 255, 63, 1) 100%)",
+        "link_color": "#202020",
+        "heading_color": "#202020",
+        "show_newsletter_bg_img": false,
+        "newsletter_bg_position_x": "center",
+        "newsletter_bg_position_y": "center",
+        "newsletter_bg_repeat": "no-repeat",
+        "newsletter_bg_attachment": "scroll",
+        "newsletter_bg_size": "cover"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "footer"
+          }
+        },
+        "d214f3b2-0aee-43b9-9dfa-73991e36badc": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Information",
+            "menu": "information"
+          }
+        },
+        "bb3a86b3-4683-4b46-b6b6-65d6aef6fa4d": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Quick links",
+            "menu": "footer"
+          }
+        },
+        "87eae35d-3b4e-471c-abc6-db4ed7d19b47": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Customer Service",
+            "menu": "customer-service"
+          }
+        },
+        "6ed74620-a7ab-4d00-bc84-a2495034e4a7": {
+          "type": "footer_bottom",
+          "settings": {
+            "show_footer_bottom": true,
+            "show_separate_line": true,
+            "separate_line_color": "#efefef",
+            "footer_bottom_container": "1770",
+            "footer_bottom_bg": "#000000",
+            "footer_bottom_color": "#808080",
+            "show_copyright": true,
+            "copyright_link": "",
+            "copyright": "Shopify Themes & Templates by HaloThemes.Com.",
+            "show_payment": true,
+            "payment_type": "custom",
+            "show_payment_visa": true,
+            "show_payment_master": true,
+            "show_payment_maestro": false,
+            "show_payment_american_express": true,
+            "show_payment_apple_pay": true,
+            "show_payment_bitcoin": false,
+            "show_payment_dankort": false,
+            "show_payment_diners_club": false,
+            "show_payment_discover": true,
+            "show_payment_paypal": true,
+            "show_payment_dogecoin": false,
+            "show_payment_dwolla": false,
+            "show_payment_forbrugsforeningen": false,
+            "show_payment_jcb": false,
+            "show_payment_litecoin": false,
+            "show_payment_afterpay": false,
+            "show_payment_google_pay": false,
+            "show_payment_ideal": false,
+            "show_payment_klarna": false,
+            "show_payment_klarna-pay-later": false,
+            "show_payment_shopify_pay": false,
+            "show_payment_sofort": false
+          }
+        }
+      },
+      "block_order": [
+        "footer-0",
+        "d214f3b2-0aee-43b9-9dfa-73991e36badc",
+        "bb3a86b3-4683-4b46-b6b6-65d6aef6fa4d",
+        "87eae35d-3b4e-471c-abc6-db4ed7d19b47",
+        "6ed74620-a7ab-4d00-bc84-a2495034e4a7"
+      ],
+      "settings": {
+        "style": "2",
+        "show_footer_middle": true,
+        "footer_middle_container": "1370",
+        "footer_middle_text_align": "left",
+        "heading_font": "font_1",
+        "heading_font_size": 18,
+        "heading_font_weight": "700",
+        "heading_text_transform": "uppercase",
+        "link_font": "font_1",
+        "link_font_size": 16,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "footer_middle_bg": "#000000",
+        "link_color": "#bfbfbf",
+        "heading_color": "#efefef",
+        "link_color_hover": "#ffffff",
+        "show_footer_middle_bg_img": false,
+        "footer_middle_bg_position_x": "center",
+        "footer_middle_bg_position_y": "top",
+        "footer_middle_bg_repeat": "no-repeat",
+        "footer_middle_bg_attachment": "fixed",
+        "footer_middle_bg_size": "contain"
+      }
+    }
+  },
+  "order": [
+    "62ba7027-5256-4015-945e-a295bb0d6bc7",
+    "footer"
+  ]
+}

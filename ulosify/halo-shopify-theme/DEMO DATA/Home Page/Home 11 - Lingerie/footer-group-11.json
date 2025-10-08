@@ -1,0 +1,116 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "9dd6f731-29d8-4fa9-839c-aa8e0521b5a4": {
+      "type": "footer-10",
+      "blocks": {
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-0": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "home-11-shop"
+          }
+        },
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Information",
+            "menu": "information"
+          }
+        },
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-2": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Help",
+            "menu": "customer-service"
+          }
+        },
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-3": {
+          "type": "newsletter",
+          "settings": {
+            "heading": "Join Our Mailing List",
+            "sub_heading": "Receive early access, wishlist on discount and more.",
+            "show_newsletter": true,
+            "newsletter_color": "#ffffff",
+            "newsletter_border": "#ffffff",
+            "show_social": true,
+            "social_color": "#ffffff",
+            "social_color_hover": "#e994a5"
+          }
+        },
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-4": {
+          "type": "footer_bottom",
+          "settings": {
+            "show_footer_bottom": true,
+            "show_separate_line": true,
+            "separate_line_color": "#ffffff",
+            "footer_bottom_container": "1770",
+            "footer_bottom_bg": "#7d1933",
+            "footer_bottom_color": "#ffffff",
+            "show_copyright": true,
+            "copyright_link": "",
+            "copyright": "Shopify Themes & Templates by HaloThemes.Com.",
+            "show_payment": true,
+            "payment_type": "custom",
+            "show_payment_visa": true,
+            "show_payment_master": true,
+            "show_payment_maestro": false,
+            "show_payment_american_express": true,
+            "show_payment_apple_pay": true,
+            "show_payment_bitcoin": false,
+            "show_payment_dankort": false,
+            "show_payment_diners_club": false,
+            "show_payment_discover": true,
+            "show_payment_paypal": true,
+            "show_payment_dogecoin": false,
+            "show_payment_dwolla": false,
+            "show_payment_forbrugsforeningen": false,
+            "show_payment_jcb": false,
+            "show_payment_litecoin": false,
+            "show_payment_afterpay": false,
+            "show_payment_google_pay": false,
+            "show_payment_ideal": false,
+            "show_payment_klarna": false,
+            "show_payment_klarna-pay-later": false,
+            "show_payment_shopify_pay": false,
+            "show_payment_sofort": false
+          }
+        }
+      },
+      "block_order": [
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-0",
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-1",
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-2",
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-3",
+        "sections--15387180990600__9dd6f731-29d8-4fa9-839c-aa8e0521b5a4-1680000885d199b49b-4"
+      ],
+      "settings": {
+        "show_footer_middle": true,
+        "footer_middle_container": "1770",
+        "footer_middle_text_align": "left",
+        "heading_font": "font_2",
+        "heading_font_size": 24,
+        "heading_font_weight": "400",
+        "heading_text_transform": "capitalize",
+        "link_font": "font_1",
+        "link_font_size": 14,
+        "link_font_weight": "400",
+        "link_text_transform": "capitalize",
+        "footer_middle_bg": "#7d1933",
+        "link_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "link_color_hover": "#ffffff",
+        "show_footer_middle_bg_img": false,
+        "footer_middle_bg_position_x": "center",
+        "footer_middle_bg_position_y": "center",
+        "footer_middle_bg_repeat": "no-repeat",
+        "footer_middle_bg_attachment": "fixed",
+        "footer_middle_bg_size": "contain"
+      }
+    }
+  },
+  "order": [
+    "9dd6f731-29d8-4fa9-839c-aa8e0521b5a4"
+  ]
+}

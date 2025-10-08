@@ -1,0 +1,1145 @@
+{
+  "sections": {
+    "312c6700-3789-4bee-9ff2-ce383edb6069": {
+      "type": "halo-slideshow",
+      "blocks": {
+        "template--15340364136584__312c6700-3789-4bee-9ff2-ce383edb6069-16729007411f1b4679-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/slideshow-banner_d6b66175-609f-4513-8e11-4de35faeb53a.png",
+            "mobile_image": "shopify:\/\/shop_images\/slideshow-banner-mobi_91a6f768-db75-4824-9521-be3c600379dc.jpg",
+            "title": "Evolution Ebike",
+            "subtitle": "Riding an electric bike feels like a superpower!",
+            "text": "",
+            "btn": "6",
+            "btn_text": "Explore now",
+            "link": "\/",
+            "container_content": "1770",
+            "position": "left",
+            "alignment": "left",
+            "lookbook": false,
+            "product_1": "",
+            "point_x_1": 10,
+            "point_y_1": 10,
+            "product_2": "",
+            "point_x_2": 10,
+            "point_y_2": 10,
+            "product_3": "",
+            "point_x_3": 10,
+            "point_y_3": 10,
+            "product_4": "",
+            "point_x_4": 10,
+            "point_y_4": 10,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10,
+            "show_background_overlay": false,
+            "transparent_button": false,
+            "background_color": "",
+            "background_overlay": "#000000",
+            "text_color": "#ffffff",
+            "title_color": "#ffffff",
+            "title_font": "font_1",
+            "title_font_size": 60,
+            "title_mobile_font_size": 40,
+            "title_font_weight": "800",
+            "title_text_transform": "uppercase",
+            "text_font_size": 20,
+            "text_font_weight": "700",
+            "text_text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__312c6700-3789-4bee-9ff2-ce383edb6069-16729007411f1b4679-0"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "1",
+        "block_content": "absolute",
+        "block_content_style": "1",
+        "block_fade": true,
+        "block_autoplay": true,
+        "block_autoplay_time": 5,
+        "block_dots": false,
+        "block_dots_bg": "",
+        "block_dots_color": "",
+        "block_dots_border": "",
+        "block_arrows": true,
+        "block_arrows_bg": "",
+        "block_arrows_color": "",
+        "block_arrows_border": "",
+        "lookbook_style": "1"
+      }
+    },
+    "2a83ceeb-ee88-4fb3-b5b5-18c3aae817eb": {
+      "type": "halo-marquee-promotion",
+      "blocks": {
+        "template--15340364136584__2a83ceeb-ee88-4fb3-b5b5-18c3aae817eb-1672911268278114ac-0": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/1_cfdcb078-7005-4452-90fc-020d9177b0a3.png",
+            "text": "MULTITASKING SUPERHERO",
+            "link": "\/"
+          }
+        },
+        "fb413aaa-e5d2-4ad0-9b56-93114ca61211": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/2_8545bed5-9a0b-40f4-9b48-7849388d9e24.png",
+            "text": "PROFESSIONAL VEIN SPOTTER",
+            "link": "\/"
+          }
+        },
+        "035f1e12-09b0-4c6a-a525-d39d03c88060": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/3_9f7591f1-f601-4871-b017-38b0748dde17.png",
+            "text": "DEFAULT HEART THERAPIST",
+            "link": "\/"
+          }
+        },
+        "ac715c65-e7f3-4730-9ae8-2a9061a09450": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/4_9041c63b-0984-41a9-b661-94a00a497018.png",
+            "text": "MASTER OFF-ROAD RIDER",
+            "link": "\/"
+          }
+        },
+        "b05537b2-476a-4ec6-95c5-6f58c4df43fe": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/5_2f147513-cf46-4305-96ff-7016a60cf8cd.png",
+            "text": "ACE ACRONYM EXPERT",
+            "link": "\/"
+          }
+        },
+        "1d8de150-f1f0-4e3e-998e-364f2155b1d3": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "text",
+            "image": "shopify:\/\/shop_images\/6_846c6906-6d87-457e-9965-c1b1741d6d64.png",
+            "text": "LEGENDARY HUG GIVER",
+            "link": "\/"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__2a83ceeb-ee88-4fb3-b5b5-18c3aae817eb-1672911268278114ac-0",
+        "fb413aaa-e5d2-4ad0-9b56-93114ca61211",
+        "035f1e12-09b0-4c6a-a525-d39d03c88060",
+        "ac715c65-e7f3-4730-9ae8-2a9061a09450",
+        "b05537b2-476a-4ec6-95c5-6f58c4df43fe",
+        "1d8de150-f1f0-4e3e-998e-364f2155b1d3"
+      ],
+      "settings": {
+        "show_marquee": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "marquee_speed": 25,
+        "marquee_background_color": "#000000",
+        "marquee_text_color": "#95ff6b",
+        "show_border_marquee": true,
+        "marquee_font": "font_2",
+        "marquee_font_size": 24,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "800",
+        "marquee_font_style": "italic",
+        "marquee_text_transform": "uppercase"
+      }
+    },
+    "7525649d-8c32-4c12-9ea0-5073513f4726": {
+      "type": "halo-before-after-slider",
+      "settings": {
+        "show_before_after_slider": true,
+        "style": "1",
+        "padding_top": 56,
+        "padding_bottom": 40,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "container": "1570",
+        "image": "shopify:\/\/shop_images\/Tradition.jpg",
+        "image_2": "shopify:\/\/shop_images\/Conqueror.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Tradition_Mobile.jpg",
+        "mobile_image_2": "shopify:\/\/shop_images\/Conqueror_Mobile.jpg",
+        "title": "We Are Thousand Fell: Join Our Closed Loop Future",
+        "text": "Fueled by curiosity. Driven by innovation. Inspired by community. The future is closed loop — turning old products into new — and we make  everyday sneakers that are recyclable and accessible to all. This is full circle footwear.",
+        "button_text": "",
+        "button_url": "",
+        "button_style": "2",
+        "transparent_button": false,
+        "button_width": 300,
+        "title_align": "center",
+        "title_font": "font_1",
+        "title_font_size": 60,
+        "title_mobile_font_size": 30,
+        "title_font_weight": "700",
+        "title_text_transform": "capitalize"
+      }
+    },
+    "f485df7f-1e8d-4910-92f3-9ecd2cba9d17": {
+      "type": "halo-lookbook-image-product",
+      "blocks": {
+        "b853a28e-5d44-4ee1-adfb-c54ed6bc870e": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/lookbook_345accfd-354c-4a6b-8116-e67235443f43.png",
+            "mobile_image": "shopify:\/\/shop_images\/Left_Side_View.png",
+            "lookbook": true,
+            "product_1": "product-1-sample-bike-accessories-for-sale",
+            "point_x_1": 57,
+            "point_y_1": 41,
+            "product_2": "product-1-sample-bike-accessories-for-sale",
+            "point_x_2": 16,
+            "point_y_2": 64,
+            "product_3": "product-1-sample-bike-accessories-for-sale",
+            "point_x_3": 30,
+            "point_y_3": 5,
+            "product_4": "product-1-sample-bike-accessories-for-sale",
+            "point_x_4": 67,
+            "point_y_4": 7,
+            "product_5": "",
+            "point_x_5": 10,
+            "point_y_5": 10
+          }
+        }
+      },
+      "block_order": [
+        "b853a28e-5d44-4ee1-adfb-c54ed6bc870e"
+      ],
+      "settings": {
+        "show_lookbook_image_product": true,
+        "container": "1570",
+        "padding_top": 48,
+        "padding_bottom": 0,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Shape The Future",
+        "block_text": "It’s not about speed or as little effort as possible. It’s about inclusion and participation. It’s about equality and sharing.",
+        "block_title_align": "center",
+        "show_bg_image": true,
+        "bg_image": "shopify:\/\/shop_images\/Background-Shape_of_future.png",
+        "bg_bottom": 41,
+        "lookbook_style": "6",
+        "show_price_lookbook": false,
+        "colors_lookbook_button": "linear-gradient(90deg, rgba(115, 255, 172, 1), rgba(212, 255, 63, 1) 100%)"
+      }
+    },
+    "4a547f2f-4e1a-461f-8ce9-2ed423e5aee6": {
+      "type": "halo-icon-with-text-2",
+      "blocks": {
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-0": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 1049.13 734.36\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"><defs><style>.cls-1{fill:url(#linear-gradient);}<\/style>\n<lineargradient id=\"linear-gradient\" y1=\"367.18\" x2=\"1049.13\" y2=\"367.18\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#73ffac\"><\/stop><stop offset=\"1\" stop-color=\"#d4ff3f\"><\/stop><\/lineargradient><\/defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M719.77,352.47c-11.49-21.85-22.94-43.63-34.57-65.73l-1.51,2.69Q616,412.7,548.34,536c-4.1,7.47-10.06,12.82-18.78,14.3a43.3,43.3,0,0,1-7.21.43q-50.73,0-101.45,0c-2.36,0-3.26.56-3.64,3a223.75,223.75,0,0,1-12.78,47.83,211.78,211.78,0,0,1-32.24,55.73,203.45,203.45,0,0,1-67.76,54.92A191.16,191.16,0,0,1,245.32,731a346.15,346.15,0,0,1-34.75,3.32c-8.19.33-16.46-.6-24.65-1.45a210.61,210.61,0,0,1-55.54-13.57,205.08,205.08,0,0,1-55.66-32.84c-24.47-20.17-42.89-44.9-56-73.7A212.94,212.94,0,0,1,1.91,552.94a207,207,0,0,1-.34-53.51c2.91-23.55,9-46.15,19.32-67.53a200.92,200.92,0,0,1,44.76-61,211.53,211.53,0,0,1,47.65-33.49,204.23,204.23,0,0,1,59.6-19.95,301.25,301.25,0,0,1,33.17-3.82c7.91-.41,16,.6,23.87,1.49a245.92,245.92,0,0,1,50.12,11.29c.44-.83.84-1.54,1.2-2.26q20.3-41.28,40.61-82.53a3.94,3.94,0,0,0-.12-4.33Q298.31,198.37,275,159.4a3.75,3.75,0,0,0-3.72-2.13c-28.74.06-57.48.12-86.21,0-7.82,0-15.16-2-20.88-7.9A24.2,24.2,0,0,1,158,136.25c-1.59-9.2.51-17.51,7.21-24.29,3.91-4,9-5.67,14.31-6.45a70.21,70.21,0,0,1,10-.54c32.24,0,64.47.09,96.7-.07,11.6-.06,20.05,4.74,26,14.58,17.64,29.2,35.4,58.32,53,87.53a5.33,5.33,0,0,0,5.29,2.94q135.06-.1,270.12-.06h3.67c-.51-1-.85-1.73-1.22-2.43q-40.5-76.32-81-152.65a4,4,0,0,0-4.21-2.49q-29,.13-58,0a31.79,31.79,0,0,1-16-4.07c-6.55-3.77-9.8-9.89-11-17-1.61-9.2.54-17.52,7.26-24.29C484,3,489.05,1.33,494.39.57A73.85,73.85,0,0,1,504.59,0Q536,0,567.31,0a42.27,42.27,0,0,1,16.36,2.85c7.17,3,13,7.64,16.78,14.32,7.49,13.34,14.58,26.92,21.68,40.47Q692.48,191.79,762.72,326c.92,1.75,1.76,1.83,3.47,1.37,11.45-3.1,22.82-6.73,34.44-8.94a202.83,202.83,0,0,1,59.65-2.22,225.54,225.54,0,0,1,55.94,13,204.3,204.3,0,0,1,58,33.69c24.49,20.14,42.91,44.88,56,73.67a213.3,213.3,0,0,1,16.86,59.79,198.16,198.16,0,0,1,1.53,42.09c-2.79,36.18-12.91,70.05-32.6,100.75a200.8,200.8,0,0,1-45.31,50.18,207,207,0,0,1-86.57,40.16c-19.23,4-38.67,5.82-58.29,4.38-28-2-54.87-8.51-80.12-20.9-27.91-13.68-51.79-32.47-71.07-57a206.63,206.63,0,0,1-40.13-86.31,219.49,219.49,0,0,1-4.46-60.28A196.22,196.22,0,0,1,648.24,438a222.23,222.23,0,0,1,28.2-44.63,228,228,0,0,1,41.74-39.61C718.71,353.39,719.19,353,719.77,352.47Zm24.62,47.63C683.3,445.52,661.25,535.23,705,607.19c43.65,71.78,134.17,94.5,206.86,57.36,76.79-39.25,103.4-128.13,72.27-202-34.85-82.7-125.43-111-194-87,.37.74.73,1.47,1.11,2.19q35,66.75,70,133.49c3.06,5.84,5.19,12.06,3.89,18.7-3,15.42-17.62,22.74-32.25,20.32-8.44-1.39-13.6-7.2-17.38-14.42q-31.05-59.23-62.06-118.5ZM255.71,373.9a140.36,140.36,0,0,0-27.38-5.69,162.39,162.39,0,0,0-39.1.44,159,159,0,0,0-41.83,11C119.22,391.56,96.93,410.88,79,435.39,62.42,458,54.05,483.68,51.25,511.3c-1.57,15.52-.2,30.89,3,46.13a152,152,0,0,0,14.57,40.45c7.5,14,17.33,26.41,28.56,37.67,21.28,21.3,46.36,35.77,75.86,42.31,12.55,2.78,25.24,4.54,38.1,4.12a168.24,168.24,0,0,0,45.6-7.66,157.53,157.53,0,0,0,70.11-45.12c17.82-19.63,29.51-42.51,36-68.12.86-3.35,1.62-6.73,2.49-10.36H362q-69.47,0-138.92,0a57,57,0,0,1-9.69-.65c-10.15-1.78-18.16-6.78-22.77-16.32-4.93-10.2-4.53-20.47.45-30.49q23.53-47.36,47.25-94.61C244.09,397.11,249.86,385.6,255.71,373.9Zm382-111.46H398.14L522.88,472.37ZM478.83,498.5c-41.17-68.56-82.07-136.69-123.26-205.3L252.1,498.5Z\"><\/path><\/g><\/g><\/svg>",
+            "heading": "FUTURE EXPERIENCE REFERENCE",
+            "desc": "Nam tempus turpis at metus scelerisque placerat nulla deumantos"
+          }
+        },
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 839.32 839.23\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"><defs>\n<style>\n.cls-1{fill:url(#linear-gradient);}.cls-2{fill:url(#linear-gradient-2);}.cls-3{fill:url(#linear-gradient-3);}\n<\/style>\n<lineargradient id=\"linear-gradient\" x1=\"-9.11\" y1=\"419.61\" x2=\"834.89\" y2=\"419.61\" gradientunits=\"userSpaceOnUse\">\n<stop offset=\"0\" stop-color=\"#73ffac\"><\/stop><stop offset=\"1\" stop-color=\"#d4ff3f\"><\/stop>\n<\/lineargradient>\n<lineargradient id=\"linear-gradient-2\" x1=\"-9.11\" y1=\"420.63\" x2=\"834.89\" y2=\"420.63\" xlink:href=\"#linear-gradient\"><\/lineargradient>\n<lineargradient id=\"linear-gradient-3\" x1=\"-9.11\" y1=\"419.59\" x2=\"834.89\" y2=\"419.59\" xlink:href=\"#linear-gradient\"><\/lineargradient><\/defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M734.49,603.08c0,7.5,0,14.65,0,21.8a106.7,106.7,0,0,1-3,27.21c-11.23,42.85-38.35,69.61-81.56,79.83a106.26,106.26,0,0,1-25.28,2.45c-7.06,0-14.11,0-21.45,0v3.48q0,36.85,0,73.71c0,7.7-1.61,15.06-7.54,20.46-7.83,7.13-17.15,8.8-27.2,5.73-9.83-3-15.24-9.94-16.8-20a46.21,46.21,0,0,1-.57-6.95q-.06-36.48,0-73v-3.35H445.77v3.13c0,24.65,0,49.3,0,74,0,7.53-1.57,14.74-7.23,20.1-7.79,7.36-17.16,9.12-27.33,6.09-10-3-15.44-9.94-17-20.08a46.16,46.16,0,0,1-.55-6.94q-.06-36.48,0-73v-3.31H288.34v3.2q0,36.85,0,73.71c0,8.07-1.73,15.72-8.17,21.19-7.9,6.7-17.09,8.18-26.92,5-9.59-3.08-14.87-9.93-16.44-19.73a44.91,44.91,0,0,1-.57-6.94q-.08-36.48,0-73v-3.64h-3c-9.83-.14-19.68.16-29.47-.5-24.47-1.65-46-10.66-64.12-27.31s-29.07-37.16-33.11-61.38c-2.07-12.39-1.52-24.9-1.55-37.37,0-1.48,0-2.95,0-4.73h-3.45c-24.49,0-49,.06-73.46-.06a39.63,39.63,0,0,1-10.56-1.46C7.7,598.77,2.5,591.83.63,582.13c-2.21-11.48,3-25.89,16.68-29.64A42,42,0,0,1,28.11,551c24.41-.13,48.81-.07,73.22-.07h3.38V445.66h-3.29c-24.41,0-48.81.06-73.22-.06a40.54,40.54,0,0,1-10.8-1.47C7.23,441.21,2,433.83.5,423.7c-1.27-8.67.79-16.61,7.06-22.94,5.48-5.53,12.57-7.23,20.13-7.23q36.86,0,73.71,0h3.34V288.25h-3.15q-37,0-74,0c-8,0-15.57-1.78-20.94-8.14-7.46-8.82-8.46-19-4.1-29.46,4-9.71,12.18-14.09,22.13-14.33,18.39-.44,36.81-.18,55.21-.21h25c0-1.19,0-2.08,0-3,.13-9.66-.16-19.35.5-29,2-29.92,14.45-54.81,37.35-74.32a100,100,0,0,1,56-23.94c11.22-1.12,22.6-.78,33.91-1.09,1.06,0,2.13,0,3.54,0V27.71c0-6.11,1.18-11.92,4.59-17.08,5.26-8,16.58-12.2,26.69-10.09,12.78,2.68,20.15,11.15,20.73,24.19.27,5.82.13,11.65.14,17.48q0,29.49,0,59v3.42H393.61v-3.2c0-24.49-.05-49,.07-73.46a39.08,39.08,0,0,1,1.39-10.32C398,7.23,405.37,1.69,415.75.41c16.9-2.08,29.17,7.94,29.9,24.84.29,6.57.11,13.15.11,19.73q0,28.25,0,56.47v3.16H551V27.67c0-6.11,1.19-11.92,4.61-17.08,5.29-8,16.62-12.17,26.71-10,12.79,2.71,20.12,11.17,20.69,24.22.27,6.07.13,12.16.14,18.24q0,29.22,0,58.46v3.21c1.09,0,2,.11,2.85.13,9.48.15,19,0,28.46.5a101,101,0,0,1,48.81,15c24,14.91,40.11,35.84,47.38,63.31A117.23,117.23,0,0,1,734.48,213c0,7.57,0,15.15,0,23.14h3.28q37,0,74,0c7.84,0,15.21,1.73,20.61,7.77,7.16,8,8.53,17.4,5.33,27.49-3,9.43-9.77,14.56-19.31,16.25a41.18,41.18,0,0,1-7.18.6q-36.61.06-73.22,0h-3.33V393.52h3.18q36.86,0,73.71,0c8.28,0,16.05,1.9,21.51,8.58,6.69,8.17,7.86,17.56,4.38,27.46-3.17,9-9.9,13.89-19.13,15.48a44.33,44.33,0,0,1-7.19.59q-36.48.06-73,0H734.7V550.93h3.19q37,0,74,0c8,0,15.54,1.88,20.91,8.22,6.84,8.06,8.1,17.41,4.79,27.38-3.06,9.21-9.74,14.18-19,15.89a41.21,41.21,0,0,1-7.44.62q-36.6.08-73.21,0ZM157.26,419.59q0,103.44,0,206.88a95.31,95.31,0,0,0,.52,11c1.88,15.94,9.7,28.25,23.19,36.9,9.21,5.9,19.48,7.7,30.25,7.7q207.65-.06,415.28,0a93.27,93.27,0,0,0,11.46-.56c15.73-2,27.9-9.79,36.43-23.1,5.84-9.11,7.73-19.29,7.73-30q0-208.64,0-417.26a78.44,78.44,0,0,0-.51-9.2c-1.83-15.76-9.44-28-22.68-36.69-9.27-6.08-19.68-8-30.66-8q-207.63.08-415.28.06a102.82,102.82,0,0,0-11,.5,48.58,48.58,0,0,0-34.27,19.16c-7.63,9.81-10.5,21.11-10.49,33.36Q157.3,314.9,157.26,419.59Z\"><\/path><path class=\"cls-1\" d=\"M432.64,551.07c-11.46-.41-19.54-5.48-24-16q-7.29-17.34-14.28-34.8a3,3,0,0,0-3.3-2.19q-49.35.07-98.69,0a3.13,3.13,0,0,0-3.32,2.22c-4.88,10.92-9.8,21.83-14.85,32.67-2.75,5.9-6.49,11.13-12.37,14.28-8.33,4.47-17,4.88-25.22.1-8.76-5.11-13.8-12.78-13.43-23.39a35,35,0,0,1,3-13Q271,408.72,315.83,306.45c4.71-10.71,13.3-16.29,25.23-16.27s20.37,5.6,25,16.2q45.36,103.11,90.26,206.42c6.42,14.82,1.33,28.29-13.37,35.89C439.94,550.26,436.11,550.32,432.64,551.07ZM313.05,445.71h57.5L341,380Z\"><\/path><path class=\"cls-1\" d=\"M577.06,419.6c0,34.38.05,68.77,0,103.16,0,7.66-1.62,15.06-7.48,20.52-8,7.47-17.56,8.94-27.84,5.7-10.1-3.19-15.07-10.66-16.5-20.78a57.1,57.1,0,0,1-.49-8q0-101.91,0-203.82c0-7.56,1.54-14.89,7.3-20.34,8-7.62,17.64-9.15,28-5.88,10.08,3.19,15.09,10.64,16.5,20.78a57,57,0,0,1,.49,7.95Q577.09,369.27,577.06,419.6Z\"><\/path><\/g><\/g><\/svg>",
+            "heading": "AI SUPPORT SYSTEM",
+            "desc": "Nam tempus turpis at metus scelerisque placerat nulla deumantos"
+          }
+        },
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 786.71 839.21\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"><defs><style>.cls-1{fill:url(#linear-gradient);}.cls-2{fill:url(#linear-gradient-2);}<\/style>\n<lineargradient id=\"linear-gradient\" x1=\"-22.18\" y1=\"419.6\" x2=\"786.21\" y2=\"419.6\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#73ffac\"><\/stop><stop offset=\"1\" stop-color=\"#d4ff3f\"><\/stop><\/lineargradient><lineargradient id=\"linear-gradient-2\" x1=\"-22.18\" y1=\"410.75\" x2=\"786.21\" y2=\"410.75\" xlink:href=\"#linear-gradient\"><\/lineargradient><\/defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M786.71,221.58c-1.62,22.57-2.89,43.68-4.7,64.73a815.11,815.11,0,0,1-16.12,105.42C755.93,437,742,481,722.76,523.22c-12.27,26.95-27,52.49-43,77.4-18.4,28.78-37.92,56.76-59.74,83.07-18.2,21.95-37.45,43-58.9,61.77-34.87,30.57-72.47,57.26-113.95,78.21a158.86,158.86,0,0,1-38.6,14c-13.79,2.92-27.31,1.56-40.64-2.47-20.69-6.27-39.73-16.14-58.15-27.24-25.49-15.34-50.1-32-72.82-51.24a546,546,0,0,1-67.19-68.64c-32.26-39-60-81-85-124.95a556,556,0,0,1-37.24-80.27A610.26,610.26,0,0,1,23,400.74c-4.45-20.11-8.67-40.3-11.8-60.64-3.35-21.85-5.81-43.86-7.7-65.88C1.65,252.83.38,231.36,0,209.9c-.47-28,11.66-49.83,35.4-65C46.22,138,58.31,133.85,70,129Q216.15,68,362.29,7.17c8.63-3.6,17.39-6.52,26.86-7,9.94-.54,19.71.42,28.91,4.14,26.05,10.54,52,21.36,77.95,32.16Q616.92,86.8,737.8,137.26c15.72,6.57,28.75,16.68,37.82,31.35a65.49,65.49,0,0,1,9.72,27.29C786.33,204.87,786.34,214,786.71,221.58Zm-52.35,1.27-.18,0c0-3.08-.23-6.18,0-9.24.64-7.22-2-13.63-5.11-19.76-2.67-5.26-8.06-7.49-13.24-9.65q-155-64.6-310-129.2a31.72,31.72,0,0,0-25.44,0q-89,37.14-178,74.21C158.23,147.61,114,165.91,69.81,184.51c-12.77,5.38-18,14.36-17.74,26.29s.93,24,1.77,35.92c1,14.52,1.9,29.07,3.71,43.51Q61.3,320,66.4,349.64a611,611,0,0,0,17.4,72.67,589.89,589.89,0,0,0,31,81.52c13.93,29.46,30.5,57.45,48.15,84.81,21.3,33,44.91,64.26,71.85,92.93,24.51,26.08,52,48.7,81.06,69.43,17.38,12.4,35.38,23.74,55.53,31.24,11.95,4.44,24,6.18,36.64,2.72,14.61-4,27.93-10.74,40.74-18.55,27.32-16.68,52-36.86,75.73-58.23,23.87-21.51,45-45.62,64.51-71.16,23.84-31.21,44.67-64.37,63.93-98.57a571.8,571.8,0,0,0,42.39-94.31,594.19,594.19,0,0,0,23.92-91.05c3.91-22.33,7.44-44.77,10.06-67.29C731.75,264.9,732.74,243.84,734.36,222.85Z\"><\/path><path class=\"cls-1\" d=\"M350,461.38c13.73-14.17,27.26-28.55,41.24-42.47q56.82-56.6,114-112.88c4.58-4.53,9.56-8.75,16.24-8.94,14.47-.43,26.42,7.53,28.6,22.43,1.39,9.5-2,17.23-8.63,23.85q-34.4,34.33-68.73,68.71Q421.4,463.4,370.08,514.71c-3.14,3.14-6.48,6-10.67,7.65-9.48,3.67-18.27,2.54-26.15-4.05-1.91-1.6-3.68-3.38-5.44-5.14q-41.35-41.32-82.69-82.66c-4.85-4.83-8.66-10.26-9-17.28-.58-11.25,4.74-22.87,17.47-26.47,11.41-3.23,21-.37,29.32,8q31.89,32.06,64,63.91a25.51,25.51,0,0,1,1.73,2.13Z\"><\/path><\/g><\/g><\/svg>",
+            "heading": "AUTOMATIC LEVELING SYSTEM",
+            "desc": "Nam tempus turpis at metus scelerisque placerat nulla deumantos"
+          }
+        },
+        "0687e255-cec5-470a-a326-d0c2e4f26c75": {
+          "type": "icon_text",
+          "settings": {
+            "icon_svg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewbox=\"0 0 835.44 713.93\" style=\"max-width: 72px;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\"><defs><style>.cls-1{fill:url(#linear-gradient);}<\/style>\n<lineargradient id=\"linear-gradient\" y1=\"356.96\" x2=\"835.44\" y2=\"356.96\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#73ffac\"><\/stop><stop offset=\"1\" stop-color=\"#d4ff3f\"><\/stop><\/lineargradient><\/defs><g id=\"Layer_2\" data-name=\"Layer 2\"><g id=\"Layer_1-2\" data-name=\"Layer 1\"><path class=\"cls-1\" d=\"M417,88c1-1.47,1.8-3.2,3.09-4.38,13.32-12.23,26.08-25.18,40.25-36.34A213.85,213.85,0,0,1,544.5,7.12C573.34.32,602.53-2,632,1.86c52.66,6.87,97.75,29.36,135.18,66.77,30.32,30.29,51.38,66.25,61.3,108.13a259.44,259.44,0,0,1,6.53,74A268.59,268.59,0,0,1,824.2,315c-9.54,31.39-24.86,59.78-47.07,83.76C758,419.38,737.41,438.69,717,458.05c-46.58,44.06-93.47,87.79-140.24,131.65q-55.62,52.18-111.24,104.4c-16.4,15.43-35.66,22.2-58,19.09-14.1-2-26.07-8.52-36.4-18.29-15.56-14.71-31.24-29.31-46.87-43.95L208.34,542.37q-65.16-61.1-130.29-122.23c-23.87-22.49-43.21-48.39-56.82-78.31a211.71,211.71,0,0,1-18-63C1.51,264.77,0,250.55,0,236.39c0-50.77,13.39-97.69,43.63-139C66.07,66.8,93.85,42.12,128.05,25A233.36,233.36,0,0,1,196.2,2.67C224-1.73,251.75-.42,279.38,5A228.12,228.12,0,0,1,368.21,42.7c16.11,11.37,30.26,24.92,43.15,39.82,1.27,1.46,2.61,2.85,3.95,4.25.16.18.48.2.73.3Zm-.87,72.43c-1.37-1.3-2.47-2.32-3.54-3.37C393.41,138.17,374.47,119,355,100.41a171.83,171.83,0,0,0-70.23-40.83c-22.93-6.85-46.33-8.41-70.07-6.14a185.89,185.89,0,0,0-45.89,10.31,174.94,174.94,0,0,0-71.66,48.44,178.52,178.52,0,0,0-35.6,59.26C48.32,208.27,47,245.88,55.24,284c7.65,35.37,24.18,66.14,49.89,91.36,29.58,29,60.18,57,90.44,85.33Q248.69,510.37,302,559.9q52.13,48.65,104.24,97.3c7.09,6.61,16,6.57,23,0q57.57-53.74,115.13-107.51,79.86-74.52,159.7-149.06c11.68-11,23.27-22.09,33.9-34,16.24-18.24,27.7-39.48,35.34-62.69A207.47,207.47,0,0,0,783,252.41c1.55-23.37-.21-46.46-6.6-68.91-9.8-34.47-27.35-64.34-55-87.83a176,176,0,0,0-60.68-33.93,192.79,192.79,0,0,0-75.59-8.54,168.23,168.23,0,0,0-58.06,15.36c-20.22,9.48-37.73,22.77-53.83,38.15C454.48,124.65,435.44,142.32,416.14,160.46Z\"><\/path><\/g><\/g><\/svg>",
+            "heading": "HEALTH CARE ASSISTANT",
+            "desc": "Nam tempus turpis at metus scelerisque placerat nulla deumantos"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-0",
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-1",
+        "template--15340364136584__4a547f2f-4e1a-461f-8ce9-2ed423e5aee6-16728081067b3e8670-2",
+        "0687e255-cec5-470a-a326-d0c2e4f26c75"
+      ],
+      "settings": {
+        "show_icon_with_text": true,
+        "container": "1570",
+        "padding_top": 32,
+        "padding_bottom": 50,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_layout": "grid",
+        "block_mobile_layout": "slider",
+        "col": "wide",
+        "alignment": "center",
+        "block_per_row": "4",
+        "block_show": "4",
+        "block_dots": false,
+        "block_arrows": true,
+        "btn_footer": "1",
+        "button_title": "",
+        "button_link": "",
+        "label_title": "",
+        "label_link": "",
+        "layout_style": "2",
+        "background_color": "rgb(0,0,0,0)",
+        "text_color": "#505050",
+        "svg_color": "#efefef",
+        "title_color": "#101010",
+        "title_font": "font_1",
+        "title_font_size": 18,
+        "title_mobile_font_size": 18,
+        "title_font_weight": "700",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "show_bg_img": false,
+        "block_bg_position_x": "center",
+        "block_bg_position_y": "center",
+        "block_bg_repeat": "no-repeat",
+        "block_bg_attachment": "scroll",
+        "block_bg_size": "cover"
+      }
+    },
+    "7ee97c2c-2406-4c58-812f-82e413cc52a3": {
+      "type": "halo-product-specification",
+      "blocks": {
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-0": {
+          "type": "text",
+          "settings": {
+            "product_type": "info",
+            "featured_product": "product-1-sample-bike-accessories-for-sale",
+            "heading": "High-Performance Technology",
+            "text": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.",
+            "link_title": "EXPLORE NOW",
+            "link": "shopify:\/\/collections\/all",
+            "button_style": "6",
+            "transparent_button": false,
+            "button_width": 250
+          }
+        },
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-1": {
+          "type": "image",
+          "settings": {
+            "image_block": "shopify:\/\/shop_images\/fixed-banner-11-1-1_0cd45b6d-43c6-444b-ae1e-b54d776d9ed3.jpg",
+            "link_block": "shopify:\/\/collections\/all"
+          }
+        },
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-2": {
+          "type": "image",
+          "settings": {
+            "image_block": "shopify:\/\/shop_images\/fixed-banner-11-1-2_74198b8a-17ab-4133-80f1-d99493d8d689.jpg",
+            "link_block": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-0",
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-1",
+        "template--15340364136584__7ee97c2c-2406-4c58-812f-82e413cc52a3-16734303235261f32f-2"
+      ],
+      "settings": {
+        "show_product_specification": true,
+        "container": "1770",
+        "padding_top": 47,
+        "padding_bottom": 54,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "title_align": "center",
+        "show_reverse": false,
+        "background_color": "rgb(0,0,0,0)",
+        "text_color": "#0d0a00",
+        "title_color": "#000000",
+        "align": "left",
+        "title_font": "font_1",
+        "title_font_size": 38,
+        "title_mobile_font_size": 25,
+        "title_font_weight": "800",
+        "text_font_style": "italic",
+        "title_text_transform": "uppercase",
+        "text_font_size": 18,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "image": "shopify:\/\/shop_images\/Background-Specification.png",
+        "mobile_image": "shopify:\/\/shop_images\/fixed-banner-mobi-11-1.jpg",
+        "enable_parallax": false
+      }
+    },
+    "bbdcac80-3384-4157-85f4-b448dfd3ff93": {
+      "type": "halo-product-specification",
+      "blocks": {
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-0": {
+          "type": "text",
+          "settings": {
+            "product_type": "metafield",
+            "featured_product": "product-1-sample-bike-accessories-for-sale",
+            "heading": "Perfect fit made",
+            "text": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.",
+            "link_title": "SHOP ALL",
+            "link": "",
+            "button_style": "link",
+            "transparent_button": false,
+            "button_width": 300
+          }
+        },
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-1": {
+          "type": "image",
+          "settings": {
+            "image_block": "shopify:\/\/shop_images\/fixed-banner-11-1-3_55ed0160-29ea-45d9-ad54-8dfc49c5d10e.jpg",
+            "link_block": "shopify:\/\/collections\/all"
+          }
+        },
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-2": {
+          "type": "image",
+          "settings": {
+            "image_block": "shopify:\/\/shop_images\/fixed-banner-11-1-4_7d21fc7d-fe6e-4547-8128-e73294844d94.jpg",
+            "link_block": "shopify:\/\/collections\/all"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-0",
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-1",
+        "template--15340364136584__bbdcac80-3384-4157-85f4-b448dfd3ff93-16734306976b1b7361-2"
+      ],
+      "settings": {
+        "show_product_specification": true,
+        "container": "1570",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "block_title": "",
+        "block_text": "",
+        "title_align": "center",
+        "show_reverse": true,
+        "background_color": "rgb(0,0,0,0)",
+        "text_color": "#0d0a00",
+        "title_color": "#000000",
+        "align": "left",
+        "title_font": "font_1",
+        "title_font_size": 38,
+        "title_mobile_font_size": 25,
+        "title_font_weight": "800",
+        "text_font_style": "italic",
+        "title_text_transform": "uppercase",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "image": "shopify:\/\/shop_images\/Background-Specification-2.png",
+        "mobile_image": "shopify:\/\/shop_images\/fixed-banner-mobi-11-2.jpg",
+        "enable_parallax": false
+      }
+    },
+    "b9c6c74f-0eb6-4b58-828d-01c1795ffcf6": {
+      "type": "halo-collapsible-content-2",
+      "blocks": {
+        "template--15340364136584__b9c6c74f-0eb6-4b58-828d-01c1795ffcf6-16739306835a49820e-0": {
+          "type": "tab",
+          "settings": {
+            "title": "- General",
+            "question_1": "How can I find spare parts that fit my e-bike drive?",
+            "answer_1": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_2": "Can I change my order afterwards?",
+            "answer_2": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_3": "Which VAT will be charged on my purchase?",
+            "answer_3": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_4": "Do you offer advice by phone?",
+            "answer_4": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_5": "",
+            "answer_5": ""
+          }
+        },
+        "4eba6bf5-f007-42ef-9482-d3c934fb141b": {
+          "type": "tab",
+          "settings": {
+            "title": "- Collection",
+            "question_1": "Which VAT will be charged on my purchase?",
+            "answer_1": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_2": "Question",
+            "answer_2": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_3": "Do you offer advice by phone?",
+            "answer_3": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": ""
+          }
+        },
+        "2233afe6-96de-4da9-8379-4c6866d23a5a": {
+          "type": "tab",
+          "settings": {
+            "title": "- Repair",
+            "question_1": "How can I find spare parts that fit my e-bike drive?",
+            "answer_1": "<p>Use overlay text to give your customers insight into your brand. Select image and text that relates to your style and story.<\/p>",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": ""
+          }
+        },
+        "e4e42abc-a16b-4abd-b44a-2eeb83bb5f88": {
+          "type": "tab",
+          "settings": {
+            "title": "- Delivery",
+            "question_1": "Can I change my order afterwards?",
+            "answer_1": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_2": "Do you offer advice by phone?",
+            "answer_2": "<p>We offer spare parts for all common e-bike drives. You can find them in the category \"E-bike \nspare parts\" and \"E-bike batteries\". You can precisely filter the matching parts for your drive. \nAll products in the selected category fit your drive system. Of course, you can also use the \"Filter\" \nfunction on the left side of the website.<\/p>",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__b9c6c74f-0eb6-4b58-828d-01c1795ffcf6-16739306835a49820e-0",
+        "4eba6bf5-f007-42ef-9482-d3c934fb141b",
+        "2233afe6-96de-4da9-8379-4c6866d23a5a",
+        "e4e42abc-a16b-4abd-b44a-2eeb83bb5f88"
+      ],
+      "settings": {
+        "show_collapsible_content": true,
+        "container": "1370",
+        "padding_top": 25,
+        "padding_bottom": 40,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Frequently Questions",
+        "block_text": "Phasellus lorem an malesuada ligula pulvinar commodo maecenas.",
+        "block_title_align": "center",
+        "title_tab_font_size": 18,
+        "title_tab_font_weight": "800",
+        "title_tab_transform": "uppercase",
+        "title_color": "#7f7f7f",
+        "title_color_active": "#000000",
+        "title_content_font_size": 18,
+        "title_content_font_weight": "700",
+        "title_content_transform": "uppercase",
+        "title_content_color": "#000000",
+        "icon_color": "#ffffff",
+        "bg_icon_color": "#000000",
+        "icon_color_active": "#919191",
+        "bg_icon_color_active": "#919191"
+      }
+    },
+    "8ffa6f1d-ad92-43ed-a0ec-1807d586f209": {
+      "type": "halo-custom-featured-product-2",
+      "blocks": {
+        "a445b297-eafc-40ac-9a52-0f86d9e35dd6": {
+          "type": "title",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 4,
+            "font_family": "font_1",
+            "font_size": 38,
+            "font_weight": "700",
+            "text_transform": "uppercase",
+            "text_color": "#202020"
+          }
+        },
+        "5aad1ace-1a85-4e61-8f24-1fc4c8e28e6a": {
+          "type": "promotion",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 3,
+            "show_sold_in_last": true,
+            "sold_in_number": "3,5,6,7,8,10,12,15",
+            "sold_in_hours": "10,15,16,17,18,20,25,35",
+            "sold_in_icon": "",
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#fc561d",
+            "show_rating": true
+          }
+        },
+        "d6ebdca0-4891-4bdc-b283-d16b44726e0a": {
+          "type": "text",
+          "settings": {
+            "text": "Nam tempus turpis at metus scelerisque placerat nulla deumantos solicitud felis. Pellentesque diam dolor melementum etos lobortis des mollis de risus.",
+            "padding_top": 22,
+            "padding_bottom": 17,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#1c1c1c"
+          }
+        },
+        "8a97ee8c-d407-4b40-aad5-86fdfc70570f": {
+          "type": "info",
+          "settings": {
+            "show_vendor": false,
+            "show_sku": false,
+            "show_availability": true,
+            "show_product_type": false,
+            "padding_top": 0,
+            "padding_bottom": 12,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "500",
+            "text_transform": "none",
+            "text_color": "#000000",
+            "text_color_2": "#000000"
+          }
+        },
+        "8ea72c00-9daf-4beb-b52d-7170b60b033f": {
+          "type": "price",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 15
+          }
+        },
+        "3ab0acc8-19d9-434f-88b2-f21c15131661": {
+          "type": "inventory",
+          "settings": {
+            "stock": 10,
+            "progress_height": 3,
+            "bg_color": "#f6f6f6",
+            "color": "#202020",
+            "progress_bg_color": "linear-gradient(90deg, rgba(115, 255, 172, 1), rgba(212, 255, 63, 1) 100%)",
+            "padding_top": 15,
+            "padding_bottom": 18
+          }
+        },
+        "4aa44f35-01c6-4428-aabf-bbe8989128d3": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "padding_top": 10,
+            "padding_bottom": 0,
+            "show_border_top": false,
+            "option_border_top": "dashed",
+            "picker_border_color": "#cccccc"
+          }
+        },
+        "fb12e75d-d255-46d7-a0be-b6115c66cd8d": {
+          "type": "add_to_cart_form",
+          "settings": {
+            "enable_shake_affect": false,
+            "show_dynamic_checkout": true,
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "show_subtotal": false,
+            "subtotal_style": "1",
+            "show_qty": true,
+            "qty_style": "3"
+          }
+        },
+        "b49c8cf2-7fdf-4e66-8d5b-ddea590b810d": {
+          "type": "notify_form",
+          "settings": {
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "330e8dfe-de3d-4629-880d-51a089a7d4a8": {
+          "type": "customer_viewing",
+          "settings": {
+            "customer_viewing_number": "283, 100, 59, 11, 14, 185, 193, 165, 50, 38, 99, 112, 46, 10, 125, 200, 250, 18",
+            "customer_viewing_time": 5,
+            "padding_top": 19,
+            "padding_bottom": 22,
+            "font_family": "font_1",
+            "font_size": 16,
+            "font_weight": "400",
+            "text_transform": "none",
+            "text_color": "#000000"
+          }
+        },
+        "bc491428-fd24-4664-b5d4-c8b032613b3c": {
+          "type": "trust_badge",
+          "settings": {
+            "trust_badge_1": "shopify:\/\/shop_images\/security-image-1_94df624d-3b54-4a18-8799-30e2936f7041.png",
+            "trust_badge_2": "shopify:\/\/shop_images\/security-image-2_3d1fc4dd-9169-43fb-b473-cf324a632128.png",
+            "trust_badge_3": "shopify:\/\/shop_images\/security-image-4_322a116d-7bc6-4c9d-a576-281c7bed2119.png",
+            "trust_badge_4": "shopify:\/\/shop_images\/security-image-3_0a8617de-c841-4b69-988a-8b5c71271c6b.png",
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "a445b297-eafc-40ac-9a52-0f86d9e35dd6",
+        "5aad1ace-1a85-4e61-8f24-1fc4c8e28e6a",
+        "d6ebdca0-4891-4bdc-b283-d16b44726e0a",
+        "8a97ee8c-d407-4b40-aad5-86fdfc70570f",
+        "8ea72c00-9daf-4beb-b52d-7170b60b033f",
+        "3ab0acc8-19d9-434f-88b2-f21c15131661",
+        "4aa44f35-01c6-4428-aabf-bbe8989128d3",
+        "fb12e75d-d255-46d7-a0be-b6115c66cd8d",
+        "b49c8cf2-7fdf-4e66-8d5b-ddea590b810d",
+        "330e8dfe-de3d-4629-880d-51a089a7d4a8",
+        "bc491428-fd24-4664-b5d4-c8b032613b3c"
+      ],
+      "settings": {
+        "show_custom_featured_product": true,
+        "container": "1570",
+        "padding_top": 36,
+        "padding_bottom": 50,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "block_title": "Shop Now",
+        "block_text": "Phasellus lorem an malesuada ligula pulvinar commodo maecenas.",
+        "block_title_align": "center",
+        "featured_product": "product-1-sample-bike-accessories-for-sale",
+        "thumnail_layout": "2",
+        "show_arrow_main_image": true,
+        "show_dot_main_image": false,
+        "product_image_ratio": "square",
+        "portrait_aspect_ratio": 133,
+        "product_image_object_fit": "cover",
+        "zoomed_image": true,
+        "product_image_popup": true,
+        "show_badge": true,
+        "show_variant_image_group": false,
+        "add_to_cart_font": "font_1",
+        "add_to_cart_font_size": 16,
+        "add_to_cart_font_weight": "700",
+        "add_to_cart_text_transform": "uppercase",
+        "add_to_cart_bg": "#000000",
+        "add_to_cart_color": "#ffffff",
+        "add_to_cart_border": "#000000",
+        "add_to_cart_bg_hover": "#D12442",
+        "add_to_cart_color_hover": "#ffffff",
+        "add_to_cart_border_hover": "#d12442",
+        "use_available_button_style": true,
+        "btn": "6",
+        "buy_it_now_bg": "#DA0032",
+        "buy_it_now_color": "#ffffff",
+        "buy_it_now_border": "#da0032",
+        "buy_it_now_bg_hover": "#b60b32",
+        "buy_it_now_color_hover": "#ffffff",
+        "buy_it_now_border_hover": "#b60b32",
+        "buy_it_now_button_gradient": true,
+        "buy_it_now_border_radius": 50,
+        "button_gradient_color": "#ffffff",
+        "button_gradient_bg": "#000000",
+        "button_gradient_border": "linear-gradient(90deg, rgba(115, 255, 172, 1), rgba(212, 255, 63, 1) 100%)",
+        "button_gradient_color_hover": "#000000",
+        "wishlist_border_radius": 50,
+        "wishlist_btn_bg": "#121212",
+        "wishlist_btn_color": "#ffffff",
+        "wishlist_btn_border": "#121212",
+        "wishlist_btn_bg_hover": "#73FFAC",
+        "wishlist_btn_color_hover": "#000000",
+        "wishlist_btn_border_hover": "#73ffac"
+      }
+    },
+    "593411f8-9675-44ca-9972-6e0efbc965a3": {
+      "type": "halo-customer-review-2",
+      "settings": {
+        "show_product_reivew": true,
+        "container": "1570",
+        "padding_top": 25,
+        "padding_bottom": 9,
+        "padding_top_tablet": 25,
+        "padding_bottom_tablet": 9,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 0,
+        "customer_review": "sample-product-1-clothing-and-accessory-boutiques-for-sale",
+        "block_title": "What Our Trusted Clients Say",
+        "block_text": "",
+        "show_read_all": true,
+        "block_title_align": "center",
+        "layout": "3",
+        "background_color": "#FFFFFF",
+        "text_color_1": "#101010",
+        "text_color_2": "#808080",
+        "title_color": "#101010"
+      }
+    },
+    "87ac619c-2bc0-40c3-be34-1fea09a12d65": {
+      "type": "halo-featured-article-6",
+      "blocks": {
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-0": {
+          "type": "article",
+          "settings": {
+            "article": "life-style\/conquer-the-gravel-off-road"
+          }
+        },
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-1": {
+          "type": "article",
+          "settings": {
+            "article": "life-style\/granguanche-with-nadia-and-cento"
+          }
+        },
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-2": {
+          "type": "article",
+          "settings": {
+            "article": "life-style\/e-bike-motors-explained-mid-drive-vs-hub-drive"
+          }
+        },
+        "8a79b7ee-4a29-4521-928b-0d8aa2460385": {
+          "type": "article",
+          "settings": {
+            "article": "life-style\/11-questions-about-the-ebike-battery"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-0",
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-1",
+        "template--15340364136584__87ac619c-2bc0-40c3-be34-1fea09a12d65-1672970960daea7a92-2",
+        "8a79b7ee-4a29-4521-928b-0d8aa2460385"
+      ],
+      "settings": {
+        "show_featured_article": true,
+        "padding_top": 56,
+        "padding_bottom": 100,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 40,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30,
+        "container": "1570",
+        "col": "narrow",
+        "block_layout": "slider",
+        "block_mobile_layout": "slider",
+        "block_title": "Lattest News",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_per_row": "3",
+        "block_show": "3",
+        "block_dots": false,
+        "block_arrows": true,
+        "image_ratio": "portrait",
+        "portrait_aspect_ratio": 145,
+        "show_subtitle": false,
+        "show_summary": true,
+        "show_author": false,
+        "show_date": false,
+        "show_read_more": true,
+        "button_style": "4",
+        "transparent_button": false,
+        "button_width": 180,
+        "text_align": "left",
+        "show_background_overlay": true,
+        "background_overlay": "#000000",
+        "background_color": "#e5e5e5",
+        "text_color": "#efefef",
+        "title_color": "#efefef",
+        "title_font": "font_1",
+        "title_font_size": 28,
+        "title_mobile_font_size": 19,
+        "title_font_weight": "700",
+        "title_text_transform": "none",
+        "text_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none"
+      }
+    },
+    "2eb75bf1-6275-4a24-8d36-ca5ec2e42ba8": {
+      "type": "halo-banner-tab",
+      "blocks": {
+        "template--15340364136584__2eb75bf1-6275-4a24-8d36-ca5ec2e42ba8-167533342181f73fc6-0": {
+          "type": "video",
+          "settings": {
+            "title": "Iguana slug plate",
+            "select_bg": "image",
+            "link": "shopify:\/\/products\/product-1-sample-bike-accessories-for-sale",
+            "video": "",
+            "mobile_video": "",
+            "image": "shopify:\/\/shop_images\/banner-video-tab.png",
+            "mobile_image": "shopify:\/\/shop_images\/Left_Side_View_mobi.jpg"
+          }
+        },
+        "74d62115-322b-43cc-a5f3-cbd41e79420e": {
+          "type": "video",
+          "settings": {
+            "title": "Engine",
+            "select_bg": "video",
+            "link": "shopify:\/\/collections",
+            "video": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/6696a37c66a24817b03ff3bf4c31c6ac.mp4",
+            "mobile_video": ""
+          }
+        },
+        "9d9c41ae-764a-46b1-a940-d98e0b5931e6": {
+          "type": "video",
+          "settings": {
+            "title": "Multi-cruise",
+            "select_bg": "video",
+            "link": "shopify:\/\/collections\/all",
+            "video": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/28486bd960d14579ae486682ff88266d.mp4",
+            "mobile_video": ""
+          }
+        },
+        "3e5d51be-acf7-4fed-a22e-2b174fe67101": {
+          "type": "video",
+          "settings": {
+            "title": "Waterproof",
+            "select_bg": "video",
+            "link": "shopify:\/\/collections",
+            "video": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/81d0513798e14235bd877306d584a5c2.mp4",
+            "mobile_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__2eb75bf1-6275-4a24-8d36-ca5ec2e42ba8-167533342181f73fc6-0",
+        "74d62115-322b-43cc-a5f3-cbd41e79420e",
+        "9d9c41ae-764a-46b1-a940-d98e0b5931e6",
+        "3e5d51be-acf7-4fed-a22e-2b174fe67101"
+      ],
+      "settings": {
+        "show_slideshow": true,
+        "container": "full",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "max_height": 900,
+        "max_height_mobile": 600,
+        "image_ratio": "portrait",
+        "portrait_aspect_ratio": 150,
+        "position": "left",
+        "alignment": "left",
+        "title_color": "#333333",
+        "title_color_active": "#f6f6f8",
+        "title_font": "font_2",
+        "title_font_size": 38,
+        "title_mobile_font_size": 25,
+        "title_font_weight": "800",
+        "title_text_transform": "uppercase"
+      }
+    },
+    "6abc0541-1f32-4025-8b8e-dcda7450ca5f": {
+      "type": "halo-marquee-promotion",
+      "blocks": {
+        "template--15340364136584__6abc0541-1f32-4025-8b8e-dcda7450ca5f-1672915617452f1dc0-0": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/1_272b3ebc-f0a2-4f82-9c54-38acb530eca8.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "0654d68c-f546-4d7b-8319-7b3f53e49e8b": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/2_eed7d84e-c601-4b56-9188-856e5a481b67.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "a7fcc15e-ce5e-4b19-9822-56f8b6cbbf1d": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/3_65fe7551-c0e2-45ab-84ef-111e5d0f79be.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "fad9b1c6-66e3-4ceb-af06-e05f842c97f8": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/4_630af46e-f829-4c1a-a29e-92c6cd4f106b.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "09999612-0b58-4be7-a3aa-d668bb8e33f1": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/5_9a4fcf63-3d80-4777-8d6d-747558fdffd2.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "1540bfe4-ccba-4437-bdb1-62985dc4e2c2": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/6.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "c180e877-79a7-4cd4-b272-963fa0d26877": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/7_42a05bb8-d347-4c03-addf-c8a961062e34.png",
+            "text": "",
+            "link": "\/"
+          }
+        },
+        "905a4913-bd50-48dd-a8c2-2f3096a22fb5": {
+          "type": "marquee",
+          "settings": {
+            "options_marquee": "image",
+            "image": "shopify:\/\/shop_images\/8_56431b15-375e-4fd3-86fd-2278b686cf67.png",
+            "text": "",
+            "link": "\/"
+          }
+        }
+      },
+      "block_order": [
+        "template--15340364136584__6abc0541-1f32-4025-8b8e-dcda7450ca5f-1672915617452f1dc0-0",
+        "0654d68c-f546-4d7b-8319-7b3f53e49e8b",
+        "a7fcc15e-ce5e-4b19-9822-56f8b6cbbf1d",
+        "fad9b1c6-66e3-4ceb-af06-e05f842c97f8",
+        "09999612-0b58-4be7-a3aa-d668bb8e33f1",
+        "1540bfe4-ccba-4437-bdb1-62985dc4e2c2",
+        "c180e877-79a7-4cd4-b272-963fa0d26877",
+        "905a4913-bd50-48dd-a8c2-2f3096a22fb5"
+      ],
+      "settings": {
+        "show_marquee": true,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_tablet": 0,
+        "padding_bottom_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "marquee_speed": 12,
+        "marquee_background_color": "#000000",
+        "marquee_text_color": "#ffffff",
+        "show_border_marquee": true,
+        "marquee_font": "font_2",
+        "marquee_font_size": 24,
+        "marquee_mobile_font_size": 18,
+        "marquee_font_weight": "700",
+        "marquee_font_style": "italic",
+        "marquee_text_transform": "none"
+      }
+    },
+    "1654574000e5b7d356": {
+      "type": "halo-testimonial-3",
+      "blocks": {
+        "16545740000c5a4434-0": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer-2-1.png",
+            "name": "MAYCHAN KITSURU",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        },
+        "16545740000c5a4434-1": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer-2-2.png",
+            "name": "JOHNSON D. HAMKIN",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        },
+        "16545740000c5a4434-2": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Customer-1.jpg",
+            "name": "Allison",
+            "content": "Phasellus eleifend a nibh ut fringilla. Ut a auctor libero. Donec rutrum enim ut lorem vestibulum porttitor. Aliquam mattis nulla sollicitudin dui placerat venenatis...",
+            "rating": "star5"
+          }
+        }
+      },
+      "block_order": [
+        "16545740000c5a4434-0",
+        "16545740000c5a4434-1",
+        "16545740000c5a4434-2"
+      ],
+      "settings": {
+        "show_testimonial": true,
+        "style": "2",
+        "container": "1570",
+        "padding_top": 53,
+        "padding_bottom": 56,
+        "padding_top_tablet": 40,
+        "padding_bottom_tablet": 45,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 35,
+        "block_title": "Top Reviews",
+        "block_text": "",
+        "block_title_align": "center",
+        "block_show": "3",
+        "block_dots": true,
+        "block_arrows": false,
+        "text_font": "font_2",
+        "text_font_size": 18,
+        "text_mobile_font_size": 16,
+        "text_font_weight": "400",
+        "text_text_transform": "none",
+        "text_color": "#000000"
+      }
+    }
+  },
+  "order": [
+    "312c6700-3789-4bee-9ff2-ce383edb6069",
+    "2a83ceeb-ee88-4fb3-b5b5-18c3aae817eb",
+    "7525649d-8c32-4c12-9ea0-5073513f4726",
+    "f485df7f-1e8d-4910-92f3-9ecd2cba9d17",
+    "4a547f2f-4e1a-461f-8ce9-2ed423e5aee6",
+    "7ee97c2c-2406-4c58-812f-82e413cc52a3",
+    "bbdcac80-3384-4157-85f4-b448dfd3ff93",
+    "b9c6c74f-0eb6-4b58-828d-01c1795ffcf6",
+    "8ffa6f1d-ad92-43ed-a0ec-1807d586f209",
+    "593411f8-9675-44ca-9972-6e0efbc965a3",
+    "87ac619c-2bc0-40c3-be34-1fea09a12d65",
+    "2eb75bf1-6275-4a24-8d36-ca5ec2e42ba8",
+    "6abc0541-1f32-4025-8b8e-dcda7450ca5f",
+    "1654574000e5b7d356"
+  ]
+}
